@@ -6,6 +6,7 @@ import { ui } from "./copy";
 import { FilmCard } from "./Experience";
 import { releaseV61 } from "./release-mode";
 import { festivalTrailerId, festivalTrailerUrl } from "./festival-trailer";
+import { FestivalPartners } from "./FestivalPartners";
 
 const copy = {
   preview: l(
@@ -57,16 +58,6 @@ const copy = {
       "Redaktion und Gastfreundschaft",
     ),
   ],
-  historic: l(
-    "2026 festival partners",
-    "Partner del festival 2026",
-    "Festivalpartner 2026",
-  ),
-  sponsor: l(
-    "2026 main sponsor",
-    "Sponsor principale 2026",
-    "Hauptsponsor 2026",
-  ),
   deck: l(
     "Partnership presentation",
     "Presentazione per i partner",
@@ -221,16 +212,7 @@ export function PartnersPreview({ locale }: { locale: Locale }) {
           </article>
         ))}
       </div>
-      <section>
-        <h2>{copy.historic[locale]}</h2>
-        <p>TaxiDrivers · INSURGENCE ({copy.sponsor[locale]})</p>
-        <a
-          className="editorial-link"
-          href="https://www.italyshortfilmdays.com/en/about"
-        >
-          {ui.source[locale]} <ArrowUpRight size={16} />
-        </a>
-      </section>
+      <FestivalPartners locale={locale} />
       <section className="v3-chapter-card">
         <h2>{copy.deck[locale]}</h2>
         {partnerDeck ? (

@@ -503,7 +503,7 @@ export function App({
             </p>
             <FilmDiscovery data={data} locale={locale} cinematicPilot />
             <GenreExplorer data={data} locale={locale} />
-            <section>
+            <section id="line-up">
               <h2>{t(ui.lineup)}</h2>
               <FilmList
                 films={data.films.filter((f) => f.edition === 2026)}

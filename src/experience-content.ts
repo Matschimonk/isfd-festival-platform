@@ -202,7 +202,7 @@ export const experience = {
     "Le iscrizioni non sono ancora aperte. Orari e dettagli per i gruppi seguiranno.",
     "Die Anmeldung ist noch geschlossen. Uhrzeiten und Informationen für Gruppen folgen.",
   ),
-  social: l("Away from the screen", "Oltre la sala", "Abseits der Leinwand"),
+  social: l("Beyond the Screen", "Oltre lo schermo", "Jenseits der Leinwand"),
   map: l("Festival Map", "Mappa del festival", "Festivalkarte"),
   mapIntro: l(
     "The 2027 map will take shape as venues are confirmed. Explore the verified venues from 2026 in the meantime.",
