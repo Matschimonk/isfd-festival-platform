@@ -1,0 +1,508 @@
+{
+  "films": {
+    "bellissima": {
+      "company": "",
+      "evidence": ""
+    },
+    "matilde": {
+      "company": "",
+      "evidence": ""
+    },
+    "anime-vive": {
+      "company": "",
+      "evidence": ""
+    },
+    "parru": {
+      "company": "",
+      "evidence": ""
+    },
+    "randaghi": {
+      "company": "",
+      "evidence": ""
+    },
+    "piantone": {
+      "company": "",
+      "evidence": ""
+    },
+    "a-domani": {
+      "company": "Pathos Distribution",
+      "evidence": "https://pathosdistribution.com/2025/02/07/a-domani/"
+    },
+    "playing-god": {
+      "company": "Sayonara Film",
+      "evidence": "https://www.sayonarafilm.com/project/playing-god-di-matteo-burani-e-arianna-gheller/"
+    },
+    "confessione": {
+      "company": "Nieminen Film Distribution",
+      "evidence": "https://www.daviddidonatello.it/motore-di-ricerca/schedasola.php?idfilm=15973"
+    },
+    "aspis": {
+      "company": "",
+      "evidence": ""
+    },
+    "fiori": {
+      "company": "",
+      "evidence": ""
+    },
+    "teresina": {
+      "company": "",
+      "evidence": ""
+    },
+    "afternoon-call": {
+      "company": "",
+      "evidence": ""
+    },
+    "plutone": {
+      "company": "",
+      "evidence": ""
+    },
+    "marcello": {
+      "company": "",
+      "evidence": ""
+    },
+    "mur-du-son": {
+      "company": "",
+      "evidence": ""
+    },
+    "quand-tu-dors": {
+      "company": "",
+      "evidence": ""
+    },
+    "majoneze": {
+      "company": "",
+      "evidence": ""
+    },
+    "maestrale": {
+      "company": "Tramp Limited",
+      "evidence": "https://filmitalia.org/en/film/167961/"
+    },
+    "fiji": {
+      "company": "Lights On",
+      "evidence": "https://www.lightsonfilm.com/fiji.html"
+    },
+    "fantasmi": {
+      "company": "Circuito Totale · Outta Hillsdale · One Shot Production",
+      "evidence": "https://filmitalia.org/it/film/216751/"
+    },
+    "pinocchio": {
+      "company": "",
+      "evidence": ""
+    },
+    "domenica": {
+      "company": "",
+      "evidence": ""
+    },
+    "tempi": {
+      "company": "",
+      "evidence": ""
+    },
+    "ciao-varsavia": {
+      "company": "",
+      "evidence": ""
+    },
+    "marina": {
+      "company": "",
+      "evidence": ""
+    },
+    "juggernaut": {
+      "company": "",
+      "evidence": ""
+    },
+    "cane-gatto": {
+      "company": "",
+      "evidence": ""
+    },
+    "1799-diario": {
+      "company": "",
+      "evidence": ""
+    }
+  },
+  "portraits": [
+    {
+      "film": "bellissima",
+      "name": "Alessandro Capitani",
+      "asset": "archive-person-01",
+      "credit": ""
+    },
+    {
+      "film": "randaghi",
+      "name": "Enrico Motti",
+      "asset": "archive-person-02",
+      "credit": ""
+    },
+    {
+      "film": "randaghi",
+      "name": "Emanuele Motti",
+      "asset": "archive-person-03",
+      "credit": ""
+    },
+    {
+      "film": "piantone",
+      "name": "Antonio Rezza & Flavia Mastrella",
+      "asset": "archive-person-04",
+      "credit": ""
+    },
+    {
+      "film": "playing-god",
+      "name": "Matteo Burani",
+      "asset": "archive-person-05",
+      "credit": ""
+    },
+    {
+      "film": "confessione",
+      "name": "Nicola Sorcinelli",
+      "asset": "archive-person-06",
+      "credit": "Alessandro Cantarini"
+    },
+    {
+      "film": "aspis",
+      "name": "Antonio Romagnoli",
+      "asset": "archive-person-07",
+      "credit": ""
+    },
+    {
+      "film": "fiori",
+      "name": "Ludovica Galletta",
+      "asset": "archive-person-08",
+      "credit": ""
+    },
+    {
+      "film": "teresina",
+      "name": "Irene Belluzzi",
+      "asset": "archive-person-09",
+      "credit": ""
+    },
+    {
+      "film": "afternoon-call",
+      "name": "Maddalena Cellerino",
+      "asset": "portrait-cellerino",
+      "credit": "Vasyl Protsiuk"
+    },
+    {
+      "film": "plutone",
+      "name": "Alessandro Padovani",
+      "asset": "archive-person-11",
+      "credit": ""
+    },
+    {
+      "film": "marcello",
+      "name": "Maurizio Lombardi",
+      "asset": "archive-person-12",
+      "credit": ""
+    },
+    {
+      "film": "mur-du-son",
+      "name": "Antonio La Camera",
+      "asset": "archive-person-13",
+      "credit": "Alice Durigatto"
+    },
+    {
+      "film": "quand-tu-dors",
+      "name": "Fratelli Rosa",
+      "asset": "archive-person-14",
+      "credit": ""
+    },
+    {
+      "film": "majoneze",
+      "name": "Giulia Grandinetti",
+      "asset": "archive-person-15",
+      "credit": "Arianna Del Grosso"
+    },
+    {
+      "film": "maestrale",
+      "name": "Nico Bonomolo",
+      "asset": "archive-person-16",
+      "credit": ""
+    },
+    {
+      "film": "fiji",
+      "name": "Andrea Lamedica",
+      "asset": "archive-person-17",
+      "credit": ""
+    },
+    {
+      "film": "fantasmi",
+      "name": "Federico Papagna",
+      "asset": "archive-person-18",
+      "credit": ""
+    },
+    {
+      "film": "pinocchio",
+      "name": "Matteo Cirillo",
+      "asset": "archive-person-19",
+      "credit": ""
+    },
+    {
+      "film": "domenica",
+      "name": "Matteo Tortone",
+      "asset": "archive-person-20",
+      "credit": ""
+    },
+    {
+      "film": "ciao-varsavia",
+      "name": "Diletta Di Nicolantonio",
+      "asset": "archive-person-21",
+      "credit": ""
+    },
+    {
+      "film": "marina",
+      "name": "Paoli De Luca",
+      "asset": "archive-person-22",
+      "credit": ""
+    },
+    {
+      "film": "cane-gatto",
+      "name": "Alessandro Prato",
+      "asset": "archive-person-23",
+      "credit": ""
+    },
+    {
+      "film": "1799-diario",
+      "name": "Fulvio Risuleo",
+      "asset": "archive-person-24",
+      "credit": ""
+    },
+    {
+      "film": "",
+      "name": "Carlotta Gamba",
+      "asset": "archive-person-25",
+      "credit": ""
+    },
+    {
+      "film": "",
+      "name": "Valentina Lodovini",
+      "asset": "archive-person-26",
+      "credit": ""
+    },
+    {
+      "film": "",
+      "name": "Antonio Bannò",
+      "asset": "archive-person-27",
+      "credit": "Luca Carlino"
+    },
+    {
+      "film": "",
+      "name": "Sara Serraiocco",
+      "asset": "archive-person-28",
+      "credit": "Dirk Vogel"
+    }
+  ],
+  "assets": {
+    "archive-person-01-480.webp": [
+      378,
+      672
+    ],
+    "archive-person-01-1120.webp": [
+      750,
+      1334
+    ],
+    "archive-person-02-480.webp": [
+      480,
+      600
+    ],
+    "archive-person-02-1120.webp": [
+      1120,
+      1400
+    ],
+    "archive-person-03-480.webp": [
+      480,
+      517
+    ],
+    "archive-person-03-1120.webp": [
+      1100,
+      1184
+    ],
+    "archive-person-04-480.webp": [
+      480,
+      320
+    ],
+    "archive-person-04-1120.webp": [
+      1120,
+      747
+    ],
+    "archive-person-05-480.webp": [
+      480,
+      672
+    ],
+    "archive-person-05-1120.webp": [
+      1120,
+      1568
+    ],
+    "archive-person-06-480.webp": [
+      480,
+      320
+    ],
+    "archive-person-06-1120.webp": [
+      1120,
+      747
+    ],
+    "archive-person-07-480.webp": [
+      480,
+      321
+    ],
+    "archive-person-07-1120.webp": [
+      1120,
+      748
+    ],
+    "archive-person-08-480.webp": [
+      480,
+      360
+    ],
+    "archive-person-08-1120.webp": [
+      1120,
+      840
+    ],
+    "archive-person-09-480.webp": [
+      480,
+      480
+    ],
+    "archive-person-09-1120.webp": [
+      1066,
+      1066
+    ],
+    "archive-person-11-480.webp": [
+      480,
+      407
+    ],
+    "archive-person-11-1120.webp": [
+      1120,
+      950
+    ],
+    "archive-person-12-480.webp": [
+      480,
+      600
+    ],
+    "archive-person-12-1120.webp": [
+      1120,
+      1400
+    ],
+    "archive-person-13-480.webp": [
+      448,
+      672
+    ],
+    "archive-person-13-1120.webp": [
+      1046,
+      1568
+    ],
+    "archive-person-14-480.webp": [
+      480,
+      478
+    ],
+    "archive-person-14-1120.webp": [
+      1120,
+      1115
+    ],
+    "archive-person-15-480.webp": [
+      480,
+      385
+    ],
+    "archive-person-15-1120.webp": [
+      1120,
+      897
+    ],
+    "archive-person-16-480.webp": [
+      480,
+      655
+    ],
+    "archive-person-16-1120.webp": [
+      1120,
+      1528
+    ],
+    "archive-person-17-480.webp": [
+      480,
+      343
+    ],
+    "archive-person-17-1120.webp": [
+      1120,
+      800
+    ],
+    "archive-person-18-480.webp": [
+      480,
+      487
+    ],
+    "archive-person-18-1120.webp": [
+      1120,
+      1137
+    ],
+    "archive-person-19-480.webp": [
+      480,
+      320
+    ],
+    "archive-person-19-1120.webp": [
+      1120,
+      746
+    ],
+    "archive-person-20-480.webp": [
+      300,
+      300
+    ],
+    "archive-person-20-1120.webp": [
+      300,
+      300
+    ],
+    "archive-person-21-480.webp": [
+      462,
+      672
+    ],
+    "archive-person-21-1120.webp": [
+      1079,
+      1568
+    ],
+    "archive-person-22-480.webp": [
+      480,
+      480
+    ],
+    "archive-person-22-1120.webp": [
+      1120,
+      1120
+    ],
+    "archive-person-23-480.webp": [
+      309,
+      672
+    ],
+    "archive-person-23-1120.webp": [
+      721,
+      1568
+    ],
+    "archive-person-24-480.webp": [
+      480,
+      442
+    ],
+    "archive-person-24-1120.webp": [
+      1120,
+      1032
+    ],
+    "archive-person-25-480.webp": [
+      444,
+      672
+    ],
+    "archive-person-25-1120.webp": [
+      589,
+      892
+    ],
+    "archive-person-26-480.webp": [
+      448,
+      672
+    ],
+    "archive-person-26-1120.webp": [
+      1046,
+      1568
+    ],
+    "archive-person-27-480.webp": [
+      480,
+      321
+    ],
+    "archive-person-27-1120.webp": [
+      1024,
+      684
+    ],
+    "archive-person-28-480.webp": [
+      448,
+      672
+    ],
+    "archive-person-28-1120.webp": [
+      1046,
+      1568
+    ]
+  }
+}
