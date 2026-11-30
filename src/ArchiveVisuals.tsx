@@ -1,3 +1,4 @@
+import { cinematicReview, cinematicReviewUrl } from "./CinematicMedia";
 import dimensions from "./site-review-media.json";
 import archiveMedia from "./archive-media.json";
 import { EditorialPicture } from "./EditorialPicture";
@@ -96,9 +97,10 @@ function PortraitGallery({ items, films, locale }: { items: ArchivePortrait[]; f
   </div>;
 }
 
-export function ArchiveDirectorGallery({ films, locale }: { films: Film[]; locale: Locale }) {
+export function ArchiveDirectorGallery({ films, locale, except = [] }: { films: Film[]; locale: Locale; except?: string[] }) {
   const published = films.filter((film) => film.edition === 2026 && visible(film));
-  const items = archiveMedia.portraits.filter((person) => published.some((film) => film.id === person.film));
+  const items = archiveMedia.portraits.filter((person) => !except.includes(person.name) &&
+    published.some((film) => film.id === person.film));
   if (!releaseV61 || !items.length) return null;
   return <section className="archive-directors">
     <h3>{directorLabel[locale]}</h3>
@@ -123,5 +125,15 @@ export function ArchiveVenueVisual({ id, locale }: { id: string; locale: Locale 
   const frame = venueFrames[id];
   if (!frame) return null;
   const recap = l("2026 festival closing recap", "Video di chiusura del festival 2026", "Festivalrückblick 2026");
-  return <ArchiveVisual asset={frame.asset} alt={frame.name} credit={`${recap[locale]} · ${frame.time}`} />;
+  const credit = `${recap[locale]} · ${frame.time} · ISFD / TaxiDrivers`;
+  if (cinematicReview) {
+    const name = frame.asset;
+    return <figure className="archive-visual v8-restored-venue">
+      <img src={cinematicReviewUrl(`${name}-1120.webp`)}
+        srcSet={`${cinematicReviewUrl(`${name}-480.webp`)} 480w, ${cinematicReviewUrl(`${name}-1120.webp`)} 1120w`}
+        sizes="(max-width: 760px) 90vw, 33vw" width={1120} height={630} alt={frame.name} loading="lazy" decoding="async" />
+      <figcaption>{recap[locale]} · ISFD / TaxiDrivers · {l("Local media review", "Revisione media locale", "Lokale Medienvorschau")[locale]}</figcaption>
+    </figure>;
+  }
+  return <ArchiveVisual asset={frame.asset} alt={frame.name} credit={credit} />;
 }

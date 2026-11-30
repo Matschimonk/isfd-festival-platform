@@ -1,0 +1,200 @@
+main[data-section="my-festival"] .page-body { padding-top: 28px; }
+main[data-section="my-festival"] .page-body > h1 {
+  font-size: clamp(2.5rem, 5vw, 4.25rem);
+  margin-bottom: 14px;
+}
+.my-festival.planner { padding: 0 0 36px; margin: 0; gap: 0; min-width: 0; }
+.my-festival-heading, .my-festival-toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; flex-wrap: wrap; min-width: 0;
+}
+.my-festival-heading > div { min-width: 0; }
+.my-festival-heading h2 {
+  font: 400 clamp(1.65rem, 3vw, 2.65rem)/1.15 Baskerville, Georgia, serif;
+  margin: 0; overflow-wrap: anywhere;
+}
+.my-festival-heading p[role="status"] {
+  display: inline-flex; margin: 10px 0 0; padding: 4px 10px;
+  border: 1px solid var(--v3-border); border-radius: 24px;
+  font-size: .8rem; color: var(--muted);
+}
+.my-festival-heading > a {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 6px 12px; border: 1px solid var(--v3-border);
+  border-radius: 24px; font-size: .85rem; flex-shrink: 0;
+}
+.my-festival-toolbar {
+  padding: 14px 0; border-block: 1px solid var(--v3-border);
+  margin: 18px 0 20px;
+}
+.my-festival-toolbar p { max-width: 57ch; font-size: .8rem; color: var(--muted); margin: 0; }
+.my-festival-scroll { overflow-x: auto; min-width: 0; padding-bottom: 12px; }
+.my-festival-days { gap: 10px; align-items: start; }
+.my-festival-calendar { display: grid; grid-template-columns: repeat(7, minmax(152px, 1fr)); }
+.my-festival .my-festival-day {
+  min-width: 0; padding: 0; margin: 0; border: 0;
+  border-top: 1px solid var(--v3-border); background: transparent;
+}
+.my-festival-day > h3 { font-size: .85rem; margin: 12px 2px; }
+.my-festival-no-events { padding: 12px 3px; color: var(--muted); font-size: .78rem; }
+.my-festival-no-events p { margin: 0 0 12px; font-size: inherit; }
+.my-festival-no-events a { display: inline-flex; align-items: center; min-height: 44px; font-size: .78rem; color: inherit; }
+.my-festival-card {
+  margin: 0 0 10px; padding: 10px;
+  border: 1px solid var(--v3-border); border-radius: 12px;
+  background: linear-gradient(125deg, #b6c1d71c, #e9edf305);
+}
+.my-festival-card .planner-card-top { align-items: center; gap: 4px; }
+.my-festival-card .planner-badge { font-size: .65rem; line-height: 1.3; color: var(--muted); }
+.my-festival-card h4 { font: 400 1.15rem/1.23 Baskerville, Georgia, serif; margin: 8px 0; overflow-wrap: anywhere; }
+.my-festival-card h4 a { color: inherit; text-decoration: none; }
+.my-festival-card p { font-size: .8rem; margin: .5rem 0; }
+.my-festival-category { color: var(--muted); }
+.my-festival .planner-save {
+  flex-shrink: 0; width: 44px; min-height: 44px; padding: 0;
+  border-radius: 50%; border-color: transparent;
+}
+.my-festival .planner-save[aria-pressed="true"] {
+  color: var(--v3-action); border-color: color-mix(in srgb, var(--v3-action) 35%, transparent);
+  background: color-mix(in srgb, var(--v3-action) 12%, transparent);
+}
+.my-festival .planner-save:is(:hover, :focus-visible) {
+  color: var(--v3-action-ink); background: var(--v3-action); border-color: var(--v3-action);
+}
+.my-festival-card:is(:hover, :focus-within) { border-color: var(--v3-action); box-shadow: 0 0 18px #c4cedc24; }
+.my-festival-card > .editorial-link { display: inline-flex; align-items: center; min-height: 36px; font-size: .8rem; }
+.my-festival-scheduling { margin: 8px 0 0; font-size: .77rem; color: var(--muted); }
+.my-festival-scheduling summary { min-height: 36px; align-content: center; cursor: pointer; }
+.my-festival-scheduling p { margin: 6px 0; font-size: inherit; }
+.my-festival-conflict { border-left: 2px solid var(--v3-action); padding-left: 10px; }
+.my-festival-list { display: grid; gap: 20px; }
+.my-festival-list .my-festival-card { padding: 14px 18px; margin: 0 0 10px; }
+.my-festival-list .planner-card-top { float: right; display: flex; gap: 12px; }
+.my-festival-list .my-festival-card h4 { margin: 0 0 8px; padding-right: 70px; font-size: 1.35rem; }
+.my-festival-list .my-festival-card p { display: inline-block; margin: 0 20px 8px 0; }
+.my-festival-list .my-festival-scheduling { margin: 0; }
+.my-festival-list .my-festival-card > .editorial-link { display: flex; width: fit-content; }
+.my-festival-empty {
+  max-width: 720px; margin: 20px auto; padding: clamp(24px, 4vw, 48px);
+  border: 1px solid var(--v3-border); border-radius: var(--isfd-radius-editorial);
+  background: linear-gradient(125deg, #bbc7db18, #ffffff04);
+}
+.my-festival-empty h3 { font: 400 2rem/1.2 Baskerville, Georgia, serif; }
+.my-festival-explore { display: inline-flex; margin-top: 16px; }
+.my-festival :focus-visible { outline: 2px solid var(--v3-action); outline-offset: 3px; }
+.planner-shortlist { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; padding: 10px 14px; border: 1px solid var(--v3-border); border-radius: 24px; color: inherit; }
+@media (max-width: 1100px) and (min-width: 601px) {
+  .my-festival-calendar { grid-template-columns: repeat(7, minmax(180px, 1fr)); }
+}
+@media (max-width: 600px) {
+  .my-festival-calendar { grid-template-columns: minmax(0, 1fr); }
+  .my-festival-scroll { overflow-x: visible; }
+  .my-festival-toolbar { align-items: start; }
+  .my-festival-card { padding: 14px; }
+  .my-festival-card h4 { font-size: 1.35rem; }
+  .my-festival-day[data-empty="true"] { padding-bottom: 4px; }
+  .my-festival-no-events { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 0; }
+  .my-festival-no-events p { margin: 0; }
+  .my-festival-list .planner-card-top { float: none; }
+  .my-festival-list .my-festival-card h4 { margin-top: 8px; padding: 0; }
+}
+.my-festival-card .planner-card-top { display: flex; flex-wrap: nowrap; justify-content: space-between; }
+.my-festival-card .planner-badge { padding: 0; border: 0; background: transparent; max-width: calc(100% - 48px); }
+/* The unified calendar owns neutral interaction tokens; global brand coral is unchanged. */
+.unified-programme {
+  --v3-action: #bfc8d3;
+  --v3-action-ink: #171b20;
+  --calendar-silver: #c8d0dc;
+}
+:root[data-festival-theme="day"] .unified-programme {
+  --v3-action: #596575;
+  --v3-action-ink: #fff;
+  --calendar-silver: #788698;
+}
+.unified-programme button { border-radius: 10px; }
+.unified-programme button[aria-pressed="true"],
+.unified-programme button[aria-checked="true"],
+.unified-programme button[aria-checked="mixed"] {
+  color: #222831; border-color: #bfc9d7;
+  background: linear-gradient(125deg, #f3f5f8, #b4bfce 65%, #dce2e9);
+  box-shadow: inset 0 1px 0 #ffffff85, 0 2px 10px #a3b4cf18;
+}
+.unified-programme .planner-save[aria-pressed="true"] {
+  color: var(--v3-ink); border-color: var(--calendar-silver);
+  background: linear-gradient(135deg, #c6d0df35, #c6d0df12);
+}
+.unified-programme .planner-save:is(:hover, :focus-visible) { background: #c6d0df40; color: var(--v3-ink); }
+.unified-programme .my-festival-card { transition: opacity 280ms ease, border-color 180ms ease, box-shadow 180ms ease; }
+.unified-programme .my-festival-card[data-selected="true"] {
+  border-color: var(--calendar-silver);
+  box-shadow: 0 0 14px #bdcde222, inset 0 1px 0 #ffffff12;
+}
+.unified-programme .my-festival-card[data-dissolving="true"] { opacity: 0; pointer-events: none; }
+.unified-modes { gap: 4px; padding: 4px; border: 1px solid var(--v3-border); border-radius: 14px; }
+.unified-modes button { text-transform: uppercase; letter-spacing: .04em; font-size: .75rem; }
+.unified-filters { display: flex; align-items: end; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 12px; min-width: 0; }
+.unified-filters > label { display: grid; gap: 5px; font-size: .75rem; min-width: 0; max-width: 100%; }
+.unified-filters select { width: 210px; max-width: 100%; border-radius: 10px; padding: 6px 10px; }
+.unified-filters .planner-period { gap: 4px; margin: 0; }
+.unified-programme .unified-clear { margin-left: auto; font-weight: 400; background: transparent; }
+.unified-hint, .unified-count { font-size: .76rem; color: var(--muted); margin: 0 0 10px; }
+.unified-count { margin-bottom: 16px; }
+.unified-day-heading { display: flex; align-items: center; justify-content: space-between; gap: 4px; margin: 6px 0; min-width: 0; }
+.unified-day-heading h3 { margin: 0; font-size: .85rem; overflow-wrap: anywhere; }
+.unified-day-heading > div { display: flex; align-items: center; gap: 2px; }
+.unified-day-heading span { font-size: .65rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.unified-day-heading button { width: 36px; min-height: 44px; padding: 0; border-color: transparent; background: transparent; }
+.unified-day-heading button[aria-checked="mixed"] { background: #bcc8d32a; color: var(--v3-ink); }
+.unified-programme .my-festival-no-events button { padding: 0; border: 0; background: transparent; color: var(--muted); font-weight: 400; text-align: left; font-size: .78rem; justify-content: start; }
+.unified-confirm { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding: 12px; margin-bottom: 12px; border: 1px solid var(--calendar-silver); border-radius: 12px; }
+.unified-confirm p { font-size: .85rem; margin: 0; }
+.unified-programme .planner-days { margin-bottom: 14px; }
+@media(max-width:600px) {
+  .unified-modes { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .unified-modes button { padding-inline: 6px; font-size: .7rem; }
+  .unified-filters { gap: 10px; }
+  .unified-filters > label { width: 100%; }
+  .unified-filters select { width: 100%; }
+  .unified-programme .unified-clear { margin-left: 0; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .unified-programme .my-festival-card { transition: none; }
+}
+.unified-programme { scroll-margin-top: 110px; }
+.unified-filters .unified-optional-filter select { width: 180px; }
+.unified-filters select:disabled { opacity: .65; }
+@media(max-width:600px) {
+  .unified-optional-filter:has(select:disabled) { display: none; }
+}
+/* Final V8.1 readability pass: shared by Programme and personal selection. */
+main[data-section="my-festival"] .page-body > h1,
+main[data-section="programme"] .page-body > h1 {
+  font-size: clamp(3rem, 6.25vw, 6rem);
+  line-height: 1;
+}
+.my-festival-heading h2 {
+  font-size: clamp(2rem, 4vw, 3.75rem);
+  line-height: 1.12;
+}
+.unified-day-heading { flex-wrap: wrap; }
+.unified-day-heading h3 { font-size: clamp(1.0625rem, 1.25vw, 1.125rem); line-height: 1.3; }
+.unified-day-heading > div { margin-left: auto; }
+.unified-day-heading span { font-size: .75rem; }
+.unified-programme .my-festival-card h4 { font-size: clamp(1.25rem, 1.45vw, 1.375rem); line-height: 1.28; }
+.unified-programme .my-festival-card p,
+.unified-programme .my-festival-scheduling { font-size: clamp(.875rem, 1vw, .9375rem); line-height: 1.5; }
+.unified-programme .my-festival-scheduling p { font-size: inherit; }
+.unified-programme .my-festival-card > .editorial-link { font-size: clamp(.9375rem, 1.1vw, 1rem); min-height: 40px; }
+.unified-programme :is(button, select) { font-size: clamp(.9375rem, 1.1vw, 1rem); line-height: 1.35; }
+.unified-programme .unified-modes button { letter-spacing: .015em; font-size: clamp(.875rem, 1.05vw, 1rem); }
+.unified-filters > label,
+.my-festival-toolbar p,
+.my-festival-heading p[role="status"],
+.unified-hint, .unified-count { font-size: .875rem; line-height: 1.5; }
+.unified-programme .my-festival-no-events,
+.unified-programme .my-festival-no-events button { font-size: .875rem; line-height: 1.5; }
+.unified-programme .planner-badge { font-size: .75rem; line-height: 1.4; }
+@media(max-width:600px) {
+  .unified-programme .unified-modes button { font-size: .875rem; }
+  .unified-programme .my-festival-card h4 { font-size: 1.375rem; }
+}

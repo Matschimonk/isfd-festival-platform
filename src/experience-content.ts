@@ -1,4 +1,5 @@
 import { l } from "./content";
+import { softLandingTitle } from "./soft-landing";
 
 export const festivalWeek = [
   {
@@ -74,11 +75,7 @@ export const festivalWeek = [
     ),
   },
   {
-    title: l(
-      "SoftLanding — Sunday Brunch",
-      "SoftLanding — Brunch della domenica",
-      "SoftLanding — Sonntagsbrunch",
-    ),
+    title: softLandingTitle,
     line: l(
       "Good films end. Great conversations continue.",
       "I bei film finiscono. Le belle conversazioni continuano.",
@@ -108,9 +105,14 @@ export const experience = {
   ),
   discover: l("Explore by genre", "Esplora per genere", "Nach Genre entdecken"),
   genreHelp: l(
-    "Select one or more genres. Results match any selected genre and use verified tags.",
-    "Seleziona uno o più generi. I risultati corrispondono a uno dei generi scelti e usano etichette verificate.",
-    "Wähle ein oder mehrere Genres. Die Ergebnisse entsprechen mindestens einem gewählten Genre und beruhen auf bestätigten Zuordnungen.",
+    "Select one or more genres.",
+    "Seleziona uno o più generi.",
+    "Wähle ein oder mehrere Genres.",
+  ),
+  genreUnavailable: l(
+    "Genre filters will be available once verified genre information is added. You can still browse all films below.",
+    "I filtri per genere saranno disponibili quando saranno aggiunte informazioni verificate sui generi. Puoi continuare a esplorare tutti i film qui sotto.",
+    "Die Genrefilter sind verfügbar, sobald bestätigte Genreangaben vorliegen. Alle Filme findest du weiterhin unten.",
   ),
   genreEmpty: l(
     "No films have verified tags for this selection.",
@@ -301,16 +303,6 @@ export const socialHighlights = [
       "A place to carry the evening’s conversations beyond the last screening.",
       "Un luogo per continuare le conversazioni della serata dopo l’ultima proiezione.",
       "Ein Ort, um die Gespräche des Abends nach der letzten Vorführung fortzusetzen.",
-    ),
-  },
-  {
-    id: "brunch",
-    day: 6,
-    title: festivalWeek[6].title,
-    description: l(
-      "One last table for the people and stories of the week.",
-      "Un’ultima tavola per le persone e le storie della settimana.",
-      "Ein letzter gemeinsamer Tisch für die Menschen und Geschichten der Woche.",
     ),
   },
 ];

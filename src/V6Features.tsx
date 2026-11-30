@@ -1,12 +1,13 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight, Play, Square } from "lucide-react";
+import { allowsVideoPreview, claimPlayback, releasePlayback } from "./video-playback";
 import { ArchiveTrailer } from "./ArchiveTrailer";
 import { ArchiveFilmVisual, ArchiveVisual } from "./ArchiveVisuals";
 import { localMedia, MediaDialog, reviewCopy } from "./LocalReview";
 import { matchFilmFrame } from "./v6-motion";
 import { playingGodTrailer } from "./TaxiDriversReading";
 import { l, visible, type EditorialImage, type Film, type Locale, type Screening } from "./content";
-import { pages, ui } from "./copy";
+import { pages, taxiDriversAward, ui } from "./copy";
 import { experience } from "./experience-content";
 import { link } from "./routes";
 import { releaseV61 } from "./release-mode";
@@ -31,7 +32,6 @@ const copy = {
   loading: l("Loading trailer player…", "Caricamento del player…", "Trailer-Player wird geladen …"),
   unavailableImage: l("Film still unavailable", "Fotogramma non disponibile", "Filmbild nicht verfügbar"),
   short: l("The original trailer", "Il trailer originale", "Der Originaltrailer"),
-  award: l("The TaxiDrivers award", "Il premio TaxiDrivers", "Der TaxiDrivers-Preis"),
   asSeen: l("Lichtblick Kino · 2026 closing recap, 00:19", "Lichtblick Kino · video di chiusura 2026, 00:19", "Lichtblick Kino · Festivalrückblick 2026, 00:19"),
   crowd: l("People gather outside Lichtblick Kino", "Persone riunite davanti al Lichtblick Kino", "Menschen vor dem Lichtblick Kino"),
   trophy: l("The golden trophy beside the TaxiDrivers wordmark", "Il trofeo dorato accanto al logo TaxiDrivers", "Die goldene Trophäe neben dem TaxiDrivers-Schriftzug"),
@@ -87,6 +87,7 @@ export function V6FilmFrame({ image, locale }: { image: EditorialImage; locale: 
 
 function TrophyExcerpt({ locale }: { locale: Locale }) {
   const stage = useRef<HTMLDivElement>(null);
+  const excerpt = useRef<HTMLVideoElement>(null);
   const dwell = useRef<number | undefined>(undefined);
   const visible = useRef(false);
   const [active, setActive] = useState<"hover" | "manual" | undefined>();
@@ -96,6 +97,7 @@ function TrophyExcerpt({ locale }: { locale: Locale }) {
 
   function stop() {
     window.clearTimeout(dwell.current);
+    if (excerpt.current) releasePlayback(excerpt.current);
     setActive(undefined);
     setPlaying(false);
   }
@@ -127,7 +129,7 @@ function TrophyExcerpt({ locale }: { locale: Locale }) {
       <div className="v6-trophy-media" id={id} ref={stage}
         onPointerEnter={(event) => {
           if (active || failed || !visible.current || event.pointerType !== "mouse" ||
-            !matchMedia(`(hover: hover) and (pointer: fine) and ${motionPreference}`).matches) return;
+            !allowsVideoPreview()) return;
           dwell.current = window.setTimeout(() => setActive("hover"), 420);
         }}
         onPointerLeave={() => {
@@ -136,7 +138,8 @@ function TrophyExcerpt({ locale }: { locale: Locale }) {
         }}>
         <img src={trophyPoster} alt={copy.trophy[locale]} width={960} height={540} loading="lazy" decoding="async" />
         {active && (
-          <video src={trophyExcerpt} playsInline muted autoPlay aria-hidden="true"
+          <video ref={excerpt} src={trophyExcerpt} playsInline muted autoPlay aria-hidden="true"
+            data-video-mode={active === "hover" ? "preview" : "manual"}
             data-playing={playing || undefined}
             onPlaying={() => setPlaying(true)}
             onEnded={stop}
@@ -212,7 +215,7 @@ export function V6Archive({ locale }: { locale: Locale }) {
         </section>
         <section className="v6-reveal">
           <div className="v6-award-heading">
-            <h3>{copy.award[locale]}</h3>
+            <h3>{taxiDriversAward}</h3>
             <img src="/images/v59/taxidrivers-cameraman.webp" alt={copy.artwork[locale]}
               width={256} height={600} loading="lazy" decoding="async" />
           </div>
@@ -261,42 +264,91 @@ export function V6RelatedFilms({ film, films, screenings, locale }: {
 }
 
 export function V6Trailer({ film, image, locale }: { film: Film; image?: EditorialImage; locale: Locale }) {
+  const stage = useRef<HTMLDivElement>(null);
   const [opener, setOpener] = useState<HTMLButtonElement | null>(null);
+  const [preview, setPreview] = useState(false);
   const [player, setPlayer] = useState<"loading" | "ready">();
-  const fallback = useRef<HTMLAnchorElement>(null);
   const title = `${film.title} · ${ui.trailer[locale]}`;
+  const embed = "https://player.vimeo.com/video/999583855?dnt=1&autoplay=1";
+
+  function stopPreview() {
+    if (!preview) return;
+    setPreview(false);
+    if (stage.current) releasePlayback(stage.current);
+  }
+
+  function startPreview(pointer: boolean) {
+    const node = stage.current;
+    if (!node || opener || preview || !allowsVideoPreview(pointer)) return;
+    if (claimPlayback(node, "preview", () => setPreview(false))) setPreview(true);
+  }
+
+  function open(trigger: HTMLButtonElement) {
+    const node = stage.current;
+    if (!node) return;
+    setPreview(false);
+    claimPlayback(node, "manual", () => setPlayer(undefined));
+    setOpener(trigger);
+    setPlayer("loading");
+  }
+
+  function close() {
+    if (stage.current) releasePlayback(stage.current);
+    setOpener(null);
+    setPlayer(undefined);
+  }
+
+  useEffect(() => {
+    const node = stage.current;
+    if (node) return () => releasePlayback(node);
+  }, []);
+
+  useEffect(() => {
+    const node = stage.current;
+    if (!preview || !node) return;
+    const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    function suspend() {
+      if (!motion.matches || !node) return;
+      releasePlayback(node);
+      setPreview(false);
+    }
+    motion.addEventListener("change", suspend);
+    suspend();
+    return () => motion.removeEventListener("change", suspend);
+  }, [preview]);
+
   return (
     <>
-      <button className="v6-excerpt-button v6-film-trailer-button" type="button" aria-haspopup="dialog"
-        onClick={(event) => setOpener(event.currentTarget)}>
-        <Play size={16} aria-hidden="true" /> {ui.trailer[locale]}
-      </button>
+      <div className="v8-film-trailer-card" ref={stage} onPointerEnter={(event) => {
+        if (event.pointerType === "mouse") startPreview(true);
+      }} onPointerLeave={stopPreview} onFocusCapture={(event) => {
+        if (event.target.matches(":focus-visible")) startPreview(false);
+      }} onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) stopPreview();
+      }}>
+        {image && <img src={image.src} alt="" width={image.width} height={image.height} loading="lazy" decoding="async" />}
+        {preview && <iframe src={embed + "&muted=1&controls=0"} title={title}
+          aria-hidden="true" tabIndex={-1} allow="autoplay" referrerPolicy="strict-origin-when-cross-origin" />}
+        <button className="v8-media-button v6-film-trailer-button" type="button" aria-haspopup="dialog"
+          aria-label={title} title={ui.trailer[locale]} onClick={(event) => open(event.currentTarget)}>
+          <Play size={18} aria-hidden="true" />
+        </button>
+      </div>
       {opener && (
-        <MediaDialog title={title} opener={opener} locale={locale} onClose={() => {
-          setOpener(null);
-          setPlayer(undefined);
-        }}>
+        <MediaDialog title={title} opener={opener} locale={locale} onClose={close}>
           <div className="v6-trailer-screen">
             {image && <img src={image.src} alt="" width={image.width} height={image.height} />}
-            {!player && (
-              <button className="v6-excerpt-button" type="button" onClick={() => {
-                setPlayer("loading");
-                fallback.current?.focus({ preventScroll: true });
-              }}>
-                <Play size={18} aria-hidden="true" /> {copy.loadPlayer[locale]}
-              </button>
-            )}
+            {!player && <button className="v6-excerpt-button" type="button" onClick={() => open(opener)}>
+              <Play size={18} aria-hidden="true" /> {copy.loadPlayer[locale]}
+            </button>}
             {player === "loading" && <p className="v6-trailer-loading" role="status">{copy.loading[locale]}</p>}
-            {player && (
-              <iframe src="https://player.vimeo.com/video/999583855?dnt=1&autoplay=0"
-                title={title} allow="fullscreen; picture-in-picture" allowFullScreen
-                referrerPolicy="strict-origin-when-cross-origin"
-                data-ready={player === "ready" || undefined}
-                onLoad={() => setPlayer("ready")} />
-            )}
+            {player && <iframe src={embed}
+              title={title} allow="autoplay; fullscreen; picture-in-picture" allowFullScreen
+              referrerPolicy="strict-origin-when-cross-origin"
+              data-ready={player === "ready" || undefined} onLoad={() => setPlayer("ready")} />}
           </div>
           <p className="v6-trailer-credit">
-            {playingGodTrailer.credit} · <a className="editorial-link" href={playingGodTrailer.url} ref={fallback}
+            {playingGodTrailer.credit} · <a className="editorial-link" href={playingGodTrailer.url}
               target="_blank" rel="noopener noreferrer">{copy.openVimeo[locale]} <ArrowUpRight size={16} aria-hidden="true" /></a>
           </p>
         </MediaDialog>

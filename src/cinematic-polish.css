@@ -1,0 +1,18 @@
+.genre-help {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+}
+.genre-help svg { flex: none; }
+#genres .editorial-filters button:disabled { opacity: .62; cursor: default; }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  :is(.festival-header, main, footer) :is(a[href], button, summary):not(:disabled, [aria-disabled="true"]),
+  .cinematic-card-float :is(a[href], button):not(:disabled, [aria-disabled="true"]) {
+    cursor: url("/images/v62/cursor-active.svg") 11 11, pointer;
+  }
+  :is(.cinematic-card-art, .trophy-stage) {
+    cursor: url("/images/v62/cursor.svg") 11 11, auto;
+  }
+  .cinema-rail-track[data-dragging] * { cursor: grabbing; }
+}

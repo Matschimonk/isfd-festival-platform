@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-festival-theme="day">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,8 +7,7 @@
     <script>
       try {
         const theme = localStorage.getItem("isfd-theme");
-        if (theme === "night" || theme === "day")
-          document.documentElement.dataset.festivalTheme = theme;
+        document.documentElement.dataset.festivalTheme = theme === "night" ? "night" : "day";
       } catch {}
     </script>
     <link rel="icon" type="image/webp" href="/images/hero.webp" />

@@ -1,3 +1,4 @@
+import { releasePlayback } from "./video-playback";
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { createPortal } from "react-dom";
 import { ArrowUpRight, Maximize2, Play } from "lucide-react";
@@ -47,26 +48,33 @@ type CardProps = {
   image?: EditorialImage;
   trailer?: { url: string; credit: string };
   railMoving?: boolean;
+  eager?: boolean;
   onFloatingWheel?: (event: WheelEvent) => void;
 };
 
 const finePointer = "(hover: hover) and (pointer: fine)";
 const animatedPointer = `${finePointer} and (prefers-reduced-motion: no-preference)`;
 
-function FilmArtwork({ image, locale, preview }: Pick<CardProps, "image" | "locale"> & { preview?: string }) {
+function FilmArtwork({ image, locale, preview, eager = false }: Pick<CardProps, "image" | "locale" | "eager"> & { preview?: string }) {
+  const [failedSource, setFailedSource] = useState<string>();
+  const video = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const node = video.current;
+    if (node) return () => releasePlayback(node);
+  }, [preview]);
   const allowedImage = image && (image.rights === "approved" ||
     (import.meta.env.DEV && import.meta.env.VITE_ISFD_LOCAL_REVIEW === "1" && image.src.startsWith("/__isfd_local_review/")));
   return (
     <div className="cinematic-card-art">
-      {allowedImage && image ? (
+      {allowedImage && image && failedSource !== image.src ? (
         <img src={image.src} alt={image.alt[locale]} width={image.width} height={image.height}
           srcSet={image.variants?.map(({ src, width }) => `${src} ${width}w`).join(", ")}
-          sizes="(max-width: 620px) 78vw, 460px" loading="lazy" decoding="async" draggable={false} />
+          sizes="(max-width: 620px) 78vw, 460px" loading={eager ? "eager" : "lazy"} decoding="async" draggable={false} onError={() => setFailedSource(image.src)} />
       ) : (
-        <span className="cinematic-card-artwork-fallback" aria-hidden="true" />
+        <span className="cinematic-card-artwork-fallback">{l("Film still unavailable", "Fotogramma non disponibile", "Filmbild nicht verfügbar")[locale]}</span>
       )}
       {preview && allowedImage && (
-        <video muted playsInline autoPlay preload="none" aria-hidden="true" src={preview}
+        <video ref={video} muted playsInline autoPlay preload="none" aria-hidden="true" src={preview}
           onPlaying={(event) => { event.currentTarget.dataset.playing = ""; }}
           onPause={(event) => { delete event.currentTarget.dataset.playing; }}
           onTimeUpdate={(event) => {
@@ -132,8 +140,8 @@ function floatingPlacement(card: HTMLLIElement): CSSProperties | undefined {
   const width = Math.floor(Math.min(
     viewportWidth - 2 * gutter,
     (maxBottom - minTop) / aspect,
-    Math.max(card.offsetWidth * 1.16, 290),
-    466,
+    Math.max(card.offsetWidth + 12, 290),
+    420,
   ));
   if (width < 256) return;
   const height = Math.floor(width * aspect);
@@ -158,6 +166,7 @@ export function CinematicFilmCard(props: CardProps) {
   const closeTimer = useRef(0);
   const removeTimer = useRef(0);
   const suppressHover = useRef(false);
+  const keyboardPreview = useRef(false);
   const wasMoving = useRef(false);
   const [position, setPosition] = useState<CSSProperties>();
   const [closing, setClosing] = useState(false);
@@ -200,8 +209,10 @@ export function CinematicFilmCard(props: CardProps) {
 
   const enterCard = useCallback((pointerType: string) => {
     const node = card.current;
-    if (!node || pointerType !== "mouse" || !window.matchMedia(finePointer).matches ||
+    if (!node || (pointerType === "keyboard" && window.innerWidth <= 760) ||
+      (pointerType !== "keyboard" && (pointerType !== "mouse" || !window.matchMedia(finePointer).matches)) ||
       suppressHover.current || node.parentElement?.hasAttribute("data-preview-scrolling")) return;
+    keyboardPreview.current = pointerType === "keyboard";
     setDismissed(false);
     setHovering(true);
     window.clearTimeout(closeTimer.current);
@@ -210,6 +221,8 @@ export function CinematicFilmCard(props: CardProps) {
       window.clearTimeout(openTimer.current);
       openTimer.current = window.setTimeout(() => {
         if (node.parentElement?.matches("[data-dragging], [data-preview-scrolling]")) return;
+        const rect = node.getBoundingClientRect();
+        if (rect.bottom < 0 || rect.top >= window.innerHeight) return;
         const placement = floatingPlacement(node);
         if (placement) setPosition(placement);
       }, 220);
@@ -234,8 +247,8 @@ export function CinematicFilmCard(props: CardProps) {
     if (variant !== "expanded") return;
     if (railMoving) {
       collapse();
-    } else if (wasMoving.current && !opener && card.current?.matches(":hover")) {
-      enterCard("mouse");
+    } else if (wasMoving.current && !opener && card.current?.matches(":hover, :focus-within")) {
+      enterCard(card.current.matches(":focus-within") ? "keyboard" : "mouse");
     }
     wasMoving.current = railMoving;
   }, [collapse, enterCard, opener, railMoving, variant]);
@@ -251,7 +264,14 @@ export function CinematicFilmCard(props: CardProps) {
     if (opener || (!hovering && !position && !preview)) return;
     function close(event?: Event) {
       if (event?.target instanceof Node && floating.current?.contains(event.target)) return;
-      collapse();
+      if (keyboardPreview.current && card.current?.contains(document.activeElement) && !suppressHover.current) {
+        // A focus change can scroll the page before the delayed preview opens.
+        // Start the placement timer again once that scroll and the rail have settled.
+        if (position) collapse();
+        enterCard("keyboard");
+      } else {
+        collapse();
+      }
     }
     function key(event: KeyboardEvent) {
       if (event.key === "Escape") {
@@ -277,13 +297,22 @@ export function CinematicFilmCard(props: CardProps) {
       document.removeEventListener("keydown", key);
       motion.removeEventListener("change", motionChanged);
     };
-  }, [collapse, hovering, position, preview, opener]);
+  }, [collapse, enterCard, hovering, position, preview, opener]);
 
   return (
     <li ref={card} className="cinema-rail-item cinematic-card" data-film={film.id}
       data-expanded={position ? "" : undefined} data-dismissed={dismissed ? "" : undefined}
       onPointerEnter={(event) => enterCard(event.pointerType)}
+      onFocusCapture={(event) => { if (event.target.matches(":focus-visible")) enterCard("keyboard"); }}
+      onBlurCapture={(event) => {
+        if (event.relatedTarget instanceof Node &&
+            (card.current?.contains(event.relatedTarget) || floating.current?.contains(event.relatedTarget))) return;
+        keyboardPreview.current = false;
+        suppressHover.current = false;
+        leaveCard(event.relatedTarget);
+      }}
       onPointerLeave={(event) => {
+        if (keyboardPreview.current && card.current?.contains(document.activeElement)) return;
         if (!(event.relatedTarget instanceof Node && floating.current?.contains(event.relatedTarget))) {
           suppressHover.current = false;
           setDismissed(false);
@@ -297,7 +326,7 @@ export function CinematicFilmCard(props: CardProps) {
         }
       }}>
       <div className="cinematic-card-image">
-        <FilmArtwork image={image} locale={locale} preview={variant === "overlay" ? preview : undefined} />
+        <FilmArtwork image={image} locale={locale} eager={props.eager} preview={variant === "overlay" ? preview : undefined} />
         <button className="cinematic-card-trigger" type="button" aria-haspopup="dialog"
           aria-label={`${copy.preview[locale]} · ${film.title}`}
           onClick={(event) => {

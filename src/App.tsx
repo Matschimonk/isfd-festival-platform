@@ -1,3 +1,6 @@
+import { ProgrammeAtmosphere } from "./CinematicMedia";
+import { FestivalLife, MagazinePreview } from "./FestivalEditorial";
+import { DiscoverHero } from "./DiscoverHero";
 import { useEffect, useState, type ReactNode } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import {
@@ -30,24 +33,28 @@ import { Brand, Header } from "./Navigation";
 import {
   JournalArticle,
   JournalLanding,
-  JournalTeaser,
 } from "./EditorialJournal";
-import { discoveryReviewImage, FilmDiscovery } from "./FilmDiscovery";
+import { discoveryReviewImage, FilmDiscovery, FilmSelectionHero } from "./FilmDiscovery";
 import { V6Archive, V6FilmFrame, V6RelatedFilms, V6Trailer } from "./V6Features";
-import { CinematicHero, TrophyPresentation } from "./CinematicHero";
+import { TrophyPresentation } from "./CinematicHero";
 import { localMedia, previewMedia } from "./LocalReview";
+import { MyFestival } from "./MyFestival";
 import { ProgrammeTimetable, SaveEvent } from "./ProgrammeTimetable";
+import { isSoftLanding, SoftLandingDetail } from "./SoftLanding";
+import { BeyondTheScreenDetail, isBeyondTheScreenEvent } from "./BeyondTheScreen";
 import {
   ArchiveFeature,
   FilmCard,
   PeopleStories,
   GenreExplorer,
-  HomeFeatures,
+  HomeActivities,
+  HomeFestivalFootage,
+  WeekOverview,
   Profile,
   TalksAndSchools,
 } from "./Experience";
 import { ArchiveFilmVisual, ArchiveVisual, ArchiveVenueVisual, FilmDirectorPortraits } from "./ArchiveVisuals";
-import { Awards } from "./Awards";
+import { Awards, AwardsPreview } from "./Awards";
 import { archiveEditorialDraft, ArchiveEditorialReview, filmEditorialReviewEnabled } from "./ArchiveEditorialReview";
 import { playingGodTrailer, TaxiDriversReading } from "./TaxiDriversReading";
 import { experience } from "./experience-content";
@@ -173,6 +180,18 @@ function EventDetails({
   t: T;
 }) {
   const venue = data.venues.find((v) => v.id === event.venueId && visible(v));
+  if (isSoftLanding(event)) {
+    return <SoftLandingDetail event={event} locale={locale} venue={isConfirmedEvent(event) ? venue : undefined}>
+      <SaveEvent event={event} locale={locale} showText />
+    </SoftLandingDetail>;
+  }
+  if (isBeyondTheScreenEvent(event)) {
+    return <BeyondTheScreenDetail event={event} locale={locale}
+      date={event.date ? dateLabel(event.date, locale) : undefined}
+      venue={isConfirmedEvent(event) ? venue : undefined}>
+      <SaveEvent event={event} locale={locale} showText />
+    </BeyondTheScreenDetail>;
+  }
   const participants = data.people.filter(
     (p) => event.participants?.includes(p.id) && visible(p),
   );
@@ -385,15 +404,20 @@ function Media({
   );
 }
 function Home({ data, locale, t }: { data: Festival; locale: Locale; t: T }) {
+  const prize = data.awards.find((award) => award.id === "film" && award.edition === 2026 && visible(award));
+  const awardFilm = data.films.find((film) => film.id === prize?.filmId && film.edition === 2026 && visible(film));
   return (
     <>
-      <CinematicHero locale={locale} />
+      <DiscoverHero locale={locale} awardFilm={awardFilm} />
       <div className="shell page-body">
+        <WeekOverview data={data} locale={locale} />
         <FilmDiscovery data={data} locale={locale} />
-        {!previewMedia && !releaseV61 && <Trailer locale={locale} />}
-        <ApprovedExcerpts data={data} locale={locale} />
-        <HomeFeatures data={data} locale={locale} />
-        <JournalTeaser data={data} locale={locale} />
+        <HomeActivities locale={locale} />
+        <HomeFestivalFootage locale={locale} />
+        <FestivalLife locale={locale} />
+        <AwardsPreview data={data} locale={locale} />
+        <MagazinePreview data={data} locale={locale} />
+
         <section aria-labelledby="home-media">
           <h2 id="home-media">{t(pages.media)}</h2>
           <Media data={data} locale={locale} t={t} featured />
@@ -435,6 +459,7 @@ export function App({
           ? t(experience.archiveTitle)
           : t(pages[page])));
   const v6 = cinematicExperience();
+  const eventHero = event && (isSoftLanding(event) || isBeyondTheScreenEvent(event));
   let body: ReactNode;
   if (missing)
     body = (
@@ -477,9 +502,13 @@ export function App({
     );
   else
     switch (page) {
+      case "my-festival":
+        body = <MyFestival data={data} locale={locale} />;
+        break;
       case "programme":
         body = (
           <>
+            <ProgrammeAtmosphere locale={locale} />
             <ProgrammeTimetable data={data} locale={locale} />
             <section className="editorial-section" id="programme-archive">
               <h2>{t(ui.archive)}</h2>
@@ -492,24 +521,15 @@ export function App({
       case "films":
         body = (
           <>
-            <Panel title={t(ui.selection)}>
-              <p>{t(ui.coming)}</p>
-            </Panel>
+            <FilmSelectionHero locale={locale} />
+            <FilmDiscovery data={data} locale={locale} filmsPage />
             <p>
               <a className="editorial-link" href={link(locale, "programme")}>
                 {t(pages.programme)}{" "}
                 <ArrowUpRight size={17} aria-hidden="true" />
               </a>
             </p>
-            <FilmDiscovery data={data} locale={locale} cinematicPilot />
             <GenreExplorer data={data} locale={locale} />
-            <section id="line-up">
-              <h2>{t(ui.lineup)}</h2>
-              <FilmList
-                films={data.films.filter((f) => f.edition === 2026)}
-                locale={locale}
-              />
-            </section>
           </>
         );
         break;
@@ -580,7 +600,7 @@ export function App({
               <p>{t(experience.mapIntro)}</p>
             </section>
             <h2>{t(ui.historical)}</h2>
-            <ul className="card-grid">
+            <ul className="card-grid v8-venue-grid">
               {data.venues.filter(visible).map((v) => (
                 <li key={v.id}>
                   <ArchiveVenueVisual id={v.id} locale={locale} />
@@ -754,13 +774,13 @@ export function App({
           <Home data={data} locale={locale} t={t} />
         ) : (
           <div className="shell page-body">
-            {id && !missing && (
+            {id && !missing && !eventHero && (
               <a className={v6 ? "text-link back v6-return" : "text-link back"} href={link(locale, page) + (v6 && film ? "#film-discovery" : "")}>
                 ← {t(pages[page])}
               </a>
             )}
             <PreviewMark locale={locale} />
-            {!story && (
+            {!story && !eventHero && !(page === "journal" && !id && !missing) && (
               <h1 className={page === "journal" ? "journal-title" : undefined}>
                 {title}
               </h1>

@@ -1,0 +1,1251 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "v6-2-12b6ceba",
+  "locales": [
+    "it",
+    "de",
+    "en"
+  ],
+  "festival": {
+    "editions": [
+      {
+        "id": "2027",
+        "year": 2027,
+        "label": {
+          "en": "June 2027 · Berlin",
+          "it": "Giugno 2027 · Berlino",
+          "de": "Juni 2027 · Berlin"
+        },
+        "status": "published"
+      },
+      {
+        "id": "2026",
+        "year": 2026,
+        "label": {
+          "en": "4–7 June 2026 · Berlin",
+          "it": "4–7 giugno 2026 · Berlino",
+          "de": "4.–7. Juni 2026 · Berlin"
+        },
+        "starts": "2026-06-04",
+        "ends": "2026-06-07",
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience"
+      }
+    ],
+    "films": [
+      {
+        "id": "bellissima",
+        "title": "Bellissima",
+        "directors": [
+          "Alessandro Capitani"
+        ],
+        "minutes": 12,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.sayonarafilm.com/project/bellissima/"
+        ],
+        "year": 2015,
+        "country": {
+          "en": "Italy",
+          "it": "Italia",
+          "de": "Italien"
+        },
+        "synopsis": {
+          "en": "After being mocked at a nightclub, Veronica retreats to the bathroom. An unexpected encounter changes the course of her night.",
+          "it": "Derisa in discoteca, Veronica si rifugia in bagno. Un incontro inatteso cambia il corso della serata.",
+          "de": "Nachdem Veronica in einem Nachtclub verspottet wurde, zieht sie sich auf die Toilette zurück. Eine unerwartete Begegnung gibt ihrem Abend eine neue Wendung."
+        }
+      },
+      {
+        "id": "matilde",
+        "title": "Il primo giorno di Matilde",
+        "directors": [
+          "Rosario Capozzolo"
+        ],
+        "minutes": 10,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "anime-vive",
+        "title": "Anime vive",
+        "directors": [
+          "Adam Selo"
+        ],
+        "minutes": 9,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "parru",
+        "title": "Parru pi tia",
+        "directors": [
+          "Giuseppe Carleo"
+        ],
+        "minutes": 14,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "randaghi",
+        "title": "Randaghi",
+        "directors": [
+          "Enrico Motti",
+          "Emanuele Motti"
+        ],
+        "minutes": 15,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "piantone",
+        "title": "Il piantone",
+        "directors": [
+          "Flavia Mastrella",
+          "Antonio Rezza"
+        ],
+        "minutes": 14,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "a-domani",
+        "title": "A domani",
+        "directors": [
+          "Emanuele Vicorito"
+        ],
+        "minutes": 18,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "playing-god",
+        "title": "Playing God",
+        "directors": [
+          "Matteo Burani"
+        ],
+        "minutes": 9,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://sicvenezia.it/en/films/playing-god/"
+        ],
+        "year": 2024,
+        "country": {
+          "en": "Italy, France",
+          "it": "Italia, Francia",
+          "de": "Italien, Frankreich"
+        },
+        "synopsis": {
+          "en": "A sculptor’s pursuit of perfection brings a clay figure to life.",
+          "it": "La ricerca della perfezione da parte di uno scultore dà vita a una figura d’argilla.",
+          "de": "Auf der Suche nach Vollkommenheit erweckt ein Bildhauer eine Tonfigur zum Leben."
+        }
+      },
+      {
+        "id": "confessione",
+        "title": "La confessione",
+        "directors": [
+          "Nicola Sorcinelli"
+        ],
+        "minutes": 15,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "niente",
+        "title": "Niente di speciale",
+        "directors": [
+          "Giovanni Conte"
+        ],
+        "minutes": 19,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "aspis",
+        "title": "Aspis",
+        "directors": [
+          "Antonio Romagnoli"
+        ],
+        "minutes": 14,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "fiori",
+        "title": "Fiori cadono",
+        "directors": [
+          "Ludovica Galletta"
+        ],
+        "minutes": 17,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "teresina",
+        "title": "Teresina",
+        "directors": [
+          "Irene Belluzzi"
+        ],
+        "minutes": 20,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "afternoon-call",
+        "title": "Afternoon Call",
+        "directors": [
+          "Maddalena Cellerino"
+        ],
+        "minutes": 5,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "plutone",
+        "title": "Plutone",
+        "directors": [
+          "Alessandro Padovani"
+        ],
+        "minutes": 15,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "marcello",
+        "title": "Marcello",
+        "directors": [
+          "Maurizio Lombardi"
+        ],
+        "minutes": 20,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "mur-du-son",
+        "title": "Le Mur du Son",
+        "directors": [
+          "Antonio La Camera"
+        ],
+        "minutes": 12,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "quand-tu-dors",
+        "title": "Quand tu dors",
+        "directors": [
+          "Pierluigi Rosa",
+          "Salvator Rosa"
+        ],
+        "minutes": 17,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line",
+          "https://www.festivaldelcinemaeuropeo.com/en/?p=12314"
+        ]
+      },
+      {
+        "id": "majoneze",
+        "title": "Majonezë",
+        "directors": [
+          "Giulia Grandinetti"
+        ],
+        "minutes": 22,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "maestrale",
+        "title": "Maestrale",
+        "directors": [
+          "Nico Bonomolo"
+        ],
+        "minutes": 10,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "fiji",
+        "title": "Fiji",
+        "directors": [
+          "Andrea Lamedica"
+        ],
+        "minutes": 11,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line",
+          "https://www.lightsonfilm.com/fiji.html"
+        ]
+      },
+      {
+        "id": "fantasmi",
+        "title": "I fantasmi",
+        "directors": [
+          "Federico Papagna"
+        ],
+        "minutes": 15,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "pinocchio",
+        "title": "Pinocchio Reborn",
+        "directors": [
+          "Matteo Cirillo"
+        ],
+        "minutes": 15,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "domenica",
+        "title": "Domenica Sera",
+        "directors": [
+          "Matteo Tortone"
+        ],
+        "minutes": 16,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "tempi",
+        "title": "Tempi supplementari",
+        "directors": [
+          "Matteo Memè"
+        ],
+        "minutes": 14,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "marina",
+        "title": "Marina",
+        "directors": [
+          "Paoli De Luca"
+        ],
+        "minutes": 19,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "ciao-varsavia",
+        "title": "Ciao Varsavia",
+        "directors": [
+          "Diletta Di Nicolantonio"
+        ],
+        "minutes": 19,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "juggernaut",
+        "title": "Juggernaut",
+        "directors": [
+          "Daniele Ricci",
+          "Emanuele Ricci"
+        ],
+        "minutes": 20,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line",
+          "https://www.gioveshortfilmfestival.it/en/juggernaut/"
+        ]
+      },
+      {
+        "id": "cane-gatto",
+        "title": "Un cane miagola, un gatto abbaia",
+        "directors": [
+          "Alessandro Prato"
+        ],
+        "minutes": 18,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      },
+      {
+        "id": "1799-diario",
+        "title": "1799, diario",
+        "directors": [
+          "Fulvio Risuleo"
+        ],
+        "minutes": 17,
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "links": [
+          "https://www.italyshortfilmdays.com/en/line"
+        ]
+      }
+    ],
+    "screenings": [
+      {
+        "id": "2026-opening",
+        "date": "2026-06-04",
+        "times": [
+          "19:00",
+          "21:30"
+        ],
+        "venueId": "lichtblick",
+        "title": {
+          "en": "Opening night",
+          "it": "Serata inaugurale",
+          "de": "Eröffnungsabend"
+        },
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "filmIds": [
+          "bellissima",
+          "matilde",
+          "anime-vive",
+          "parru",
+          "randaghi",
+          "piantone"
+        ]
+      },
+      {
+        "id": "2026-friday",
+        "date": "2026-06-05",
+        "times": [
+          "18:30",
+          "21:30"
+        ],
+        "venueId": "il-kino",
+        "title": {
+          "en": "Official screenings",
+          "it": "Proiezioni ufficiali",
+          "de": "Offizielle Vorführungen"
+        },
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "filmIds": [
+          "a-domani",
+          "playing-god",
+          "confessione",
+          "niente",
+          "aspis",
+          "fiori",
+          "teresina",
+          "afternoon-call"
+        ]
+      },
+      {
+        "id": "2026-saturday",
+        "date": "2026-06-06",
+        "times": [
+          "19:00"
+        ],
+        "venueId": "acud",
+        "title": {
+          "en": "Official screenings",
+          "it": "Proiezioni ufficiali",
+          "de": "Offizielle Vorführungen"
+        },
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "filmIds": [
+          "plutone",
+          "marcello",
+          "mur-du-son",
+          "quand-tu-dors",
+          "majoneze",
+          "maestrale",
+          "fiji",
+          "fantasmi"
+        ]
+      },
+      {
+        "id": "2026-closing",
+        "date": "2026-06-07",
+        "times": [
+          "19:00"
+        ],
+        "venueId": "acud",
+        "title": {
+          "en": "Awards night",
+          "it": "Serata dei premi",
+          "de": "Preisverleihung"
+        },
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/it/program",
+        "filmIds": [
+          "pinocchio",
+          "domenica",
+          "tempi",
+          "marina",
+          "ciao-varsavia",
+          "juggernaut",
+          "cane-gatto",
+          "1799-diario"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "press-conference",
+        "day": 0,
+        "category": "press",
+        "title": {
+          "en": "Press conference",
+          "it": "Conferenza stampa",
+          "de": "Pressekonferenz"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "press-interviews",
+        "day": 0,
+        "category": "press",
+        "title": {
+          "en": "Press interviews",
+          "it": "Interviste per la stampa",
+          "de": "Presseinterviews"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "social",
+        "day": 0,
+        "category": "press",
+        "title": {
+          "en": "Social media production",
+          "it": "Produzione di contenuti per i social",
+          "de": "Produktion von Social-Media-Inhalten"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "premiere",
+        "day": 0,
+        "category": "screenings",
+        "title": {
+          "en": "Podcast premiere / first screening",
+          "it": "Debutto del podcast / prima proiezione",
+          "de": "Podcast-Premiere / erste Filmvorführung"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "opening",
+        "day": 0,
+        "category": "community",
+        "title": {
+          "en": "Festival programme introduction",
+          "it": "Presentazione del programma",
+          "de": "Vorstellung des Festivalprogramms"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "school-films",
+        "day": 1,
+        "category": "schools",
+        "title": {
+          "en": "School screenings",
+          "it": "Proiezioni per le scuole",
+          "de": "Schulvorführungen"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "film-education",
+        "day": 1,
+        "category": "schools",
+        "title": {
+          "en": "Film education",
+          "it": "Educazione al cinema",
+          "de": "Filmvermittlung"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "student-discussions",
+        "day": 1,
+        "category": "schools",
+        "title": {
+          "en": "Student discussions",
+          "it": "Discussioni con le classi",
+          "de": "Gespräche mit Schulklassen"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "school-guests",
+        "day": 1,
+        "category": "schools",
+        "title": {
+          "en": "Filmmaker encounters",
+          "it": "Incontri con chi fa cinema",
+          "de": "Begegnungen mit Filmschaffenden"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "young-workshops",
+        "day": 1,
+        "category": "schools",
+        "title": {
+          "en": "Kids’ workshops",
+          "it": "Laboratori per bambini",
+          "de": "Workshops für Kinder"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "actor-talks",
+        "day": 2,
+        "category": "talks",
+        "title": {
+          "en": "Actor Talks",
+          "it": "Incontri con attori e attrici",
+          "de": "Gespräche mit Schauspielenden"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "director-talks",
+        "day": 2,
+        "category": "talks",
+        "title": {
+          "en": "Director Talks",
+          "it": "Incontri con registi e registe",
+          "de": "Regiegespräche"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "podcast-studio",
+        "day": 2,
+        "category": "talks",
+        "title": {
+          "en": "Podcast Studio",
+          "it": "Studio podcast",
+          "de": "Podcaststudio"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "industry-interviews",
+        "day": 2,
+        "category": "talks",
+        "title": {
+          "en": "Industry interviews",
+          "it": "Interviste con professionisti del settore",
+          "de": "Interviews mit Fachleuten aus der Filmbranche"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "workshops",
+        "day": 2,
+        "category": "workshops",
+        "title": {
+          "en": "Workshops",
+          "it": "Laboratori",
+          "de": "Workshops"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "masterclasses",
+        "day": 2,
+        "category": "workshops",
+        "title": {
+          "en": "Masterclasses",
+          "it": "Masterclass",
+          "de": "Masterclasses"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "industry-networking",
+        "day": 2,
+        "category": "industry",
+        "title": {
+          "en": "Professional meetings and networking",
+          "it": "Incontri professionali e networking",
+          "de": "Branchentreffen und Vernetzung"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "thu-day",
+        "day": 3,
+        "category": "screenings",
+        "title": {
+          "en": "Daytime short-film programmes",
+          "it": "Programmi di cortometraggi diurni",
+          "de": "Kurzfilmprogramme tagsüber"
+        },
+        "period": "day",
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "thu-night",
+        "day": 3,
+        "category": "screenings",
+        "title": {
+          "en": "Evening and night screenings",
+          "it": "Proiezioni serali e notturne",
+          "de": "Vorführungen am Abend und in der Nacht"
+        },
+        "period": "night",
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "thu-qa",
+        "day": 3,
+        "category": "talks",
+        "title": {
+          "en": "Filmmaker Q&A",
+          "it": "Domande e risposte con registi e registe",
+          "de": "Publikumsgespräch mit Filmschaffenden"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "fri-day",
+        "day": 4,
+        "category": "screenings",
+        "title": {
+          "en": "Daytime programmes",
+          "it": "Programmi diurni",
+          "de": "Tagesprogramm"
+        },
+        "period": "day",
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "fri-night",
+        "day": 4,
+        "category": "screenings",
+        "title": {
+          "en": "Night programmes",
+          "it": "Programmi notturni",
+          "de": "Nachtprogramm"
+        },
+        "period": "night",
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "selection",
+        "day": 4,
+        "category": "screenings",
+        "title": {
+          "en": "Official Selection",
+          "it": "Selezione ufficiale",
+          "de": "Offizielle Auswahl"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "fri-guests",
+        "day": 4,
+        "category": "talks",
+        "title": {
+          "en": "Filmmaker encounters",
+          "it": "Incontri con chi fa cinema",
+          "de": "Begegnungen mit Filmschaffenden"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "sat-day",
+        "day": 5,
+        "category": "screenings",
+        "title": {
+          "en": "Daytime screenings",
+          "it": "Proiezioni diurne",
+          "de": "Vorführungen tagsüber"
+        },
+        "period": "day",
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "sat-night",
+        "day": 5,
+        "category": "screenings",
+        "title": {
+          "en": "Night screenings",
+          "it": "Proiezioni notturne",
+          "de": "Nachtvorführungen"
+        },
+        "period": "night",
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "afterparty",
+        "day": 5,
+        "category": "social",
+        "title": {
+          "en": "AfterParty — Raw Drivers Social Bar",
+          "it": "AfterParty — Raw Drivers Social Bar",
+          "de": "AfterParty — Raw Drivers Social Bar"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published",
+        "description": {
+          "en": "A place to carry the evening’s conversations beyond the last screening.",
+          "it": "Un luogo per continuare le conversazioni della serata dopo l’ultima proiezione.",
+          "de": "Ein Ort, um die Gespräche des Abends nach der letzten Vorführung fortzusetzen."
+        }
+      },
+      {
+        "id": "brunch",
+        "day": 6,
+        "category": "social",
+        "title": {
+          "en": "SoftLanding — Sunday Brunch",
+          "it": "SoftLanding — Brunch della domenica",
+          "de": "SoftLanding — Sonntagsbrunch"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published",
+        "description": {
+          "en": "One last table for the people and stories of the week.",
+          "it": "Un’ultima tavola per le persone e le storie della settimana.",
+          "de": "Ein letzter gemeinsamer Tisch für die Menschen und Geschichten der Woche."
+        }
+      },
+      {
+        "id": "contributors",
+        "day": 6,
+        "category": "community",
+        "title": {
+          "en": "Filmmakers, participants and contributors",
+          "it": "Registi, partecipanti e persone che hanno contribuito",
+          "de": "Filmschaffende, Teilnehmende und Mitwirkende"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "partners",
+        "day": 6,
+        "category": "community",
+        "title": {
+          "en": "Partners and collaborators",
+          "it": "Partner e collaboratori",
+          "de": "Partner und Kooperationsbeteiligte"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "wrap",
+        "day": 6,
+        "category": "community",
+        "title": {
+          "en": "Informal networking and festival wrap-up",
+          "it": "Networking informale e chiusura del festival",
+          "de": "Informeller Austausch und Festivalausklang"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "taxidrivers-exhibition",
+        "day": 5,
+        "title": {
+          "en": "TaxiDrivers Exhibition",
+          "it": "Mostra TaxiDrivers",
+          "de": "TaxiDrivers-Ausstellung"
+        },
+        "description": {
+          "en": "A slower look at the images and ideas around cinema.",
+          "it": "Uno sguardo più lento alle immagini e alle idee che circondano il cinema.",
+          "de": "Ein genauerer Blick auf Bilder und Ideen rund um das Kino."
+        },
+        "edition": 2027,
+        "status": "published",
+        "category": "exhibitions"
+      }
+    ],
+    "venues": [
+      {
+        "id": "lichtblick",
+        "name": "Lichtblick Kino",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience",
+        "map": "https://www.google.com/maps/search/?api=1&query=Lichtblick+Kino+Berlin"
+      },
+      {
+        "id": "il-kino",
+        "name": "IL KINO",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience",
+        "map": "https://www.google.com/maps/search/?api=1&query=IL+KINO+Berlin"
+      },
+      {
+        "id": "acud",
+        "name": "ACUD Kino",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience",
+        "map": "https://www.google.com/maps/search/?api=1&query=ACUD+Kino+Berlin"
+      }
+    ],
+    "awards": [
+      {
+        "id": "film",
+        "title": {
+          "en": "Best Film",
+          "it": "Miglior film",
+          "de": "Bester Film"
+        },
+        "recipient": "Giulia Grandinetti",
+        "filmId": "majoneze",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience"
+      },
+      {
+        "id": "director",
+        "title": {
+          "en": "Best Director",
+          "it": "Miglior regia",
+          "de": "Beste Regie"
+        },
+        "recipient": "Paoli De Luca",
+        "filmId": "marina",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience"
+      },
+      {
+        "id": "actress",
+        "title": {
+          "en": "Best Actress",
+          "it": "Migliore attrice",
+          "de": "Beste Darstellerin"
+        },
+        "recipient": "Carlotta Gamba",
+        "filmId": "ciao-varsavia",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience"
+      },
+      {
+        "id": "actor",
+        "title": {
+          "en": "Best Actor",
+          "it": "Miglior attore",
+          "de": "Bester Darsteller"
+        },
+        "recipient": "Giovanni Crozza Signoris",
+        "filmId": "cane-gatto",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience"
+      },
+      {
+        "id": "audience",
+        "title": {
+          "en": "MYmovies ONE Audience Award",
+          "it": "Premio del pubblico MYmovies ONE",
+          "de": "Publikumspreis von MYmovies ONE"
+        },
+        "recipient": "Alessandro Capitani",
+        "filmId": "bellissima",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience"
+      },
+      {
+        "id": "lifetime",
+        "title": {
+          "en": "Lifetime Achievement Award",
+          "it": "Premio alla carriera",
+          "de": "Preis für das Lebenswerk"
+        },
+        "recipient": "Valentina Lodovini",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience"
+      },
+      {
+        "id": "guests",
+        "title": {
+          "en": "Special Guest Awards",
+          "it": "Premi ospiti speciali",
+          "de": "Ehrengastpreise"
+        },
+        "recipient": "Sara Serraiocco, Antonio Bannò",
+        "edition": 2026,
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience"
+      }
+    ],
+    "people": [
+      {
+        "id": "patron",
+        "edition": 2026,
+        "name": "Valentina Lodovini",
+        "role": {
+          "en": "2026 festival patron",
+          "it": "Madrina del festival 2026",
+          "de": "Schirmherrin des Festivals 2026"
+        },
+        "status": "published",
+        "source": "https://www.italyshortfilmdays.com/en/experience"
+      }
+    ],
+    "partners": [
+      {
+        "id": "taxidrivers",
+        "name": "TaxiDrivers",
+        "edition": 2026,
+        "status": "published",
+        "url": "https://www.taxidrivers.it/italy-short-film-days"
+      }
+    ],
+    "articles": [
+      {
+        "id": "programme",
+        "title": {
+          "en": "The first festival programme",
+          "it": "Il programma della prima edizione",
+          "de": "Das Programm der ersten Festivalausgabe"
+        },
+        "summary": {
+          "en": "TaxiDrivers on four days of screenings across three independent cinemas.",
+          "it": "TaxiDrivers racconta quattro giorni di proiezioni in tre cinema indipendenti.",
+          "de": "TaxiDrivers berichtet über vier Tage mit Filmvorführungen in drei unabhängigen Kinos."
+        },
+        "url": "https://www.taxidrivers.it/533140/italy-short-film-days/italy-short-film-days-berlin-screening-programm.html",
+        "kind": "press",
+        "status": "published"
+      },
+      {
+        "id": "retrospective",
+        "title": {
+          "en": "A look back at the first edition",
+          "it": "Uno sguardo alla prima edizione",
+          "de": "Rückblick auf die erste Festivalausgabe"
+        },
+        "summary": {
+          "en": "The festival’s recap of screenings, guests and awards.",
+          "it": "Il riepilogo del festival con proiezioni, ospiti e premi.",
+          "de": "Der Festivalrückblick auf Vorführungen, Gäste und Preise."
+        },
+        "url": "https://www.italyshortfilmdays.com/en/experience",
+        "kind": "editorial",
+        "status": "published"
+      },
+      {
+        "id": "ciao",
+        "title": {
+          "en": "Carlotta Gamba and Ciao Varsavia",
+          "it": "Carlotta Gamba e Ciao Varsavia",
+          "de": "Carlotta Gamba und Ciao Varsavia"
+        },
+        "summary": {
+          "en": "TaxiDrivers covers the actor’s festival appearance.",
+          "it": "TaxiDrivers racconta la partecipazione dell’attrice al festival.",
+          "de": "TaxiDrivers berichtet über den Festivalauftritt der Schauspielerin."
+        },
+        "url": "https://www.taxidrivers.it/533202/italy-short-film-days/carlotta-gamba-allitaly-short-film-days-berlin-con-il-corto-ciao-varsavia.html",
+        "kind": "news",
+        "status": "published"
+      }
+    ],
+    "tickets": [],
+    "workshops": [],
+    "podcasts": [],
+    "journal": []
+  },
+  "legacyJournalAliases": [
+    {
+      "id": "after-the-lights",
+      "filmId": "bellissima",
+      "category": "festival",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "before-the-first-question",
+      "filmId": "ciao-varsavia",
+      "category": "interviews",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "what-the-cut-leaves-out",
+      "filmId": "playing-god",
+      "category": "backstage",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "short-is-a-form",
+      "filmId": "majoneze",
+      "category": "perspectives",
+      "date": "2026-06-04"
+    }
+  ]
+}

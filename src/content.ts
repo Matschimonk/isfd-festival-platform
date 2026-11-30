@@ -115,6 +115,8 @@ export interface FestivalEvent extends RecordBase {
   day: number;
   date?: string;
   time?: string;
+  endTime?: string;
+  endDate?: string;
   category: Category;
   venueId?: string;
   title: LocalizedContent;
@@ -124,6 +126,13 @@ export interface FestivalEvent extends RecordBase {
   registration?: string;
   period?: "day" | "night";
   confirmation?: "concept" | "confirmed";
+  softLanding?: {
+    endsAt: string;
+    capacity: readonly [number, number];
+    invitations: LocalizedContent;
+    body: LocalizedContent[];
+    artwork?: EditorialImage & { mobileSrc: string };
+  };
 }
 export const isConfirmedEvent = (event: FestivalEvent) =>
   event.confirmation === "confirmed" && Boolean(event.source);
@@ -519,3 +528,24 @@ export const events = [
     "Informeller Austausch und Festivalausklang",
   ),
 ];
+
+/** The currently planned edition, shared by Discover and the visitor planner. */
+export function plannedEvents(data: Festival) {
+  return data.events.filter((event) => visible(event) && event.edition === 2027);
+}
+
+export function filterArchiveFilms(
+  films: Film[],
+  locale: Locale,
+  query: string,
+  selected: readonly (FilmGenre | "unclassified")[],
+) {
+  const normalize = (value: string) => value.toLocaleLowerCase(locale).normalize("NFD").replace(/\p{Diacritic}/gu, "");
+  const term = normalize(query.trim());
+  return films.filter((film) => {
+    if (film.edition !== 2026 || !visible(film)) return false;
+    const tags = film.verifiedGenres?.length ? film.verifiedGenres : ["unclassified"] as const;
+    return (!selected.length || selected.some((genre) => tags.some((tag) => tag === genre))) &&
+      normalize([film.title, ...(film.directors ?? []), film.synopsis?.[locale]].join(" ")).includes(term);
+  });
+}

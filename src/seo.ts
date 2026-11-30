@@ -12,7 +12,7 @@ import {
   type Locale,
   type Venue,
 } from "./content";
-import { pages, ui } from "./copy";
+import { pages, taxiDriversAward, ui } from "./copy";
 import { journalCopy } from "./journal-content";
 import { link, origin, resolvePage, type Route } from "./routes";
 
@@ -24,10 +24,11 @@ const artworkAlt = l(
 );
 const publisher = { "@id": origin + "/#festival-organisation" };
 const descriptions = {
+  "my-festival": l("Your personal festival selection.", "La tua selezione personale del festival.", "Deine persönliche Festivalauswahl."),
   awards: l(
-    "The TaxiDrivers Cameraman trophy, jury and 2026 award winners of Italy Short Film Days Berlin.",
-    "La statuetta Cameraman di TaxiDrivers, la giuria e i premi di Italy Short Film Days Berlin 2026.",
-    "Die TaxiDrivers-Kameramann-Trophäe, die Jury und die Preisträger der Italy Short Film Days Berlin 2026.",
+    `The ${taxiDriversAward}, its gold statuette, the jury and the 2026 winners of Italy Short Film Days Berlin.`,
+    `Il ${taxiDriversAward}, la sua statuetta dorata, la giuria e i vincitori di Italy Short Film Days Berlin 2026.`,
+    `Der ${taxiDriversAward}, seine goldene Statuette, die Jury und die Preisträger der Italy Short Film Days Berlin 2026.`,
   ),
   journal: journalCopy.intro,
   partners: pages.partners,
@@ -267,9 +268,9 @@ export function escapeMarkup(value: string) {
 }
 
 const indexPolicy =
-  import.meta.env.VITE_PRESENTATION_PREVIEW === "1"
-    ? "noindex,nofollow"
-    : "index,follow";
+  import.meta.env.VITE_ISFD_INDEX_POLICY === "public"
+    ? "index,follow"
+    : "noindex,nofollow";
 
 export function renderHead(data: Festival, route: Route, locale: Locale) {
   const { title, description, canonical, robots } = pageMetadata(

@@ -1,1 +1,441 @@
-{}
+{
+  "bellissima": {
+    "cast": [
+      "Giusy Lodi",
+      "Antonio Orefice",
+      "Gennaro Cuomo",
+      "Emanuele Vicorito",
+      "Sabrina Zazzaro",
+      "Giuseppe Landolfo"
+    ],
+    "genre": "Drammatico",
+    "year": 2015
+  },
+  "matilde": {
+    "synopsis": {
+      "it": "Il primo giorno di scuola non si scorda mai. Claudio lo sa e non vuole perdersi quello di sua figlia Matilde. Farà di tutto per accompagnarla e per lasciarle scolpita in testa quella mattina, nonostante le circostanze.",
+      "en": "You never forget your first day of school. Claudio knows that and refuses to miss his daughter Matilde’s. Whatever the circumstances, he’ll do everything he can to take her there and make sure she remembers that morning.",
+      "de": "Den ersten Schultag vergisst man nie. Claudio weiß das und will den seiner Tochter Matilde auf keinen Fall verpassen. Allen Umständen zum Trotz setzt er alles daran, sie hinzubringen und ihr diesen Morgen unvergesslich zu machen."
+    },
+    "cast": [
+      "Riccardo De Filippis",
+      "Alice Di Demetrio",
+      "Luigi Monfredini",
+      "Ibrahim Keshk",
+      "Paola Pasquini",
+      "Roberta Stellato",
+      "Ettore Budano",
+      "Federico Di Demetrio"
+    ],
+    "genre": "Dramedy",
+    "year": 2025
+  },
+  "anime-vive": {
+    "synopsis": {
+      "it": "Nella Napoli di un futuro non troppo lontano, un giovane attraversa illegalmente la città deserta per una sua personale missione.",
+      "en": "In a not-too-distant future, a young man crosses a deserted Naples illegally on a mission of his own.",
+      "de": "In einer nicht allzu fernen Zukunft durchquert ein junger Mann auf eigene Faust und unerlaubt das menschenleere Neapel."
+    },
+    "cast": [
+      "Luciano Gigante",
+      "Marina Giglio",
+      "Adele Caliendo",
+      "Luigi Esposito"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "parru": {
+    "synopsis": {
+      "it": "Annachiara vive nella periferia di Palermo con la sua famiglia, sta aspettando il suo ex fidanzato per rivederlo un'ultima volta. Cerca invano di riconquistarlo ma la nonna le suggerisce un rito antico che potrebbe salvare le sorti di questo amore andato in frantumi.",
+      "en": "Annachiara lives with her family on the outskirts of Palermo. She is waiting to see her ex-boyfriend one last time. When her attempts to win him back fail, her grandmother suggests an old ritual that might yet save their broken relationship.",
+      "de": "Annachiara lebt mit ihrer Familie am Rand von Palermo und wartet darauf, ihren Exfreund ein letztes Mal zu sehen. Als sie ihn vergeblich zurückzugewinnen versucht, schlägt ihre Großmutter ein altes Ritual vor, das die zerbrochene Liebe vielleicht noch retten kann."
+    },
+    "cast": [
+      "Miriam Dalmazio",
+      "Alessandra Pizzullo",
+      "Clara Salvo",
+      "Salvo Piparo",
+      "Claudio Collovà",
+      "Giulio Corso"
+    ],
+    "genre": "Commedia",
+    "year": 2018
+  },
+  "randaghi": {
+    "synopsis": {
+      "it": "La propria percezione suggerisce a Nico di seguire Livio dopo che i due adolescenti si imbattono l’uno nell’altro. Anche se il percorso da seguire sembra chiaro, la consapevolezza dei loro spiriti liberi li porterà a crescere, facendogli abbandonare l’ultimo legame con il mondo artificiale a cui non più appartengono.",
+      "en": "When teenagers Nico and Livio cross paths, Nico follows his instinct and goes with Livio. The way ahead seems clear, but as they recognize their own free spirits, they begin to grow up and let go of their last tie to an artificial world they no longer belong to.",
+      "de": "Als sich die Wege der Jugendlichen Nico und Livio kreuzen, folgt Nico seinem Gefühl und geht mit Livio. Der Weg scheint vorgezeichnet. Doch je mehr sie sich ihrer Freiheit bewusst werden, desto mehr wachsen sie daran und lösen ihre letzte Bindung an eine künstliche Welt, zu der sie nicht mehr gehören."
+    },
+    "cast": [
+      "Carletto Giuliani",
+      "Cristian Pertechino"
+    ],
+    "genre": "Animazione",
+    "year": 2025
+  },
+  "piantone": {
+    "synopsis": {
+      "it": "In un paese immaginario, due leader si contendono il voto di una popolazione in lacrime. La campagna elettorale sfocia in una guerra civile.",
+      "en": "In an imaginary country, two leaders compete for the votes of a population in tears. The election campaign ends in civil war.",
+      "de": "In einem erfundenen Land buhlen zwei Politiker um die Stimmen einer weinenden Bevölkerung. Der Wahlkampf endet im Bürgerkrieg."
+    },
+    "publicSource": "https://www.rezzamastrella.com/cinema/",
+    "cast": [
+      "Antonio Rezza",
+      "Geraldine Vitullo",
+      "Chiara Cavalli",
+      "Maurizio Catania",
+      "Giuseppe Piga",
+      "Paolo Moglia",
+      "Armando Novara",
+      "Flavia Mastrella"
+    ],
+    "genre": "Surreale"
+  },
+  "a-domani": {
+    "synopsis": {
+      "it": "A domani (2025) è un cortometraggio diretto da Emanuele Vicorito che racconta la storia di Arturo, un diciottenne detenuto nel carcere minorile di Nisida a Napoli. Durante un permesso per lavori socialmente utili su una spiaggia, Arturo incontra Catrine, una turista: tra i due nasce un sentimento profondo, nonostante Arturo sappia che il loro incontro è destinato a finire",
+      "en": "Eighteen-year-old Arturo is held in the Nisida youth detention centre in Naples. On a release for community work on a beach, he meets a tourist named Catrine. They grow close even though he knows their time together will end.",
+      "de": "Der 18-jährige Arturo sitzt in der Jugendhaftanstalt Nisida in Neapel. Bei einem Freigang für gemeinnützige Arbeit an einem Strand lernt er die Touristin Catrine kennen. Die beiden kommen sich nahe, obwohl Arturo weiß, dass ihnen nur wenig Zeit bleibt."
+    },
+    "cast": [
+      "Francesca Romana Bergamo",
+      "Angelo Caianiello",
+      "Mia Russell"
+    ],
+    "publicSource": "https://www.cortodorico.it/evento/corto-dorico-finalissima-2025/",
+    "genre": "Drammatico"
+  },
+  "playing-god": {
+    "genre": "Animazione",
+    "year": 2024,
+    "cast": [
+      "Edoardo Nanni"
+    ],
+    "publicSource": "https://sicvenezia.it/en/films/playing-god/"
+  },
+  "confessione": {
+    "synopsis": {
+      "it": "Con la fine del mondo che incombe, due giovani innamorati persi in un passato sospeso, si trovano a mettere in discussione i loro sentimenti.",
+      "en": "With the end of the world looming, two young lovers lost in a past suspended in time begin to question how they feel about each other.",
+      "de": "Während das Ende der Welt näher rückt, verlieren sich zwei junge Liebende in einer wie eingefrorenen Vergangenheit und beginnen, ihre Gefühle füreinander infrage zu stellen."
+    },
+    "cast": [
+      "Romana Maggiora Vergano",
+      "Andrea Arcangeli"
+    ],
+    "year": 2024,
+    "publicSource": "https://www.incinema.org/film/la-confessione/",
+    "genre": "Drammatico"
+  },
+  "niente": {
+    "synopsis": {
+      "it": "Uscito di notte dopo essere stato appena lasciato, Giacomo incontra Valentina, una donna seminuda, che gli chiede di essere accompagnata al suo albergo. Seguiranno altri personaggi coinvolti loro malgrado in questa strana odissea urbana, fatta di situazioni tragicomiche, fraintendimenti e sincere pene di cuore.",
+      "en": "Freshly dumped, Giacomo goes out at night and meets a half-dressed woman named Valentina who asks him to take her to her hotel. Other people are swept up in this odd urban odyssey of bittersweet encounters, misunderstandings and genuine heartache.",
+      "de": "Kurz nachdem er verlassen wurde, geht Giacomo nachts aus und trifft die halbbekleidete Valentina, die ihn bittet, sie zu ihrem Hotel zu begleiten. Weitere Menschen geraten in diese seltsame städtische Odyssee aus tragikomischen Situationen, Missverständnissen und echtem Liebeskummer."
+    },
+    "cast": [
+      "Fabrizia Sacchi",
+      "Antonio Bannò",
+      "Filippo Timi",
+      "Dino Abbrescia",
+      "Claudia Potenza",
+      "Miriam Cappa"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "aspis": {
+    "synopsis": {
+      "it": "In mezzo alla natura incontaminata, libera da ogni traccia umana, una vipera si risveglia dal letargo. Come ogni anno, riprende il suo ciclo vitale senza ricordare quello precedente. Ma qualcosa cambia ed emerge una nuova consapevolezza.",
+      "en": "In untouched wilderness, a viper wakes from hibernation. As every year, she resumes her life cycle without remembering the last one. This time something changes and a new awareness emerges.",
+      "de": "In unberührter Wildnis erwacht eine Viper aus der Winterstarre. Wie jedes Jahr nimmt sie ihren Lebenszyklus wieder auf, ohne sich an den vorherigen zu erinnern. Diesmal ändert sich etwas, und ein neues Bewusstsein entsteht."
+    },
+    "cast": [
+      "Roberta Mattei",
+      "Simone Corbisiero"
+    ],
+    "genre": "Documentario",
+    "year": 2025
+  },
+  "fiori": {
+    "synopsis": {
+      "it": "Emme e Betty si ritrovano al Grand Capitol Hotel, sospeso tra l’ordinario e l’onirico. Negli ultimi attimi della sua storia, prima che venga ceduto, il Capitol diventa teatro di un’amicizia delicata e disillusa.",
+      "en": "Emme and Betty meet again at the Grand Capitol Hotel, a place suspended between the ordinary and the dreamlike. In its last days before it changes hands, the hotel becomes the setting for a tender, disenchanted friendship.",
+      "de": "Emme und Betty treffen sich im Grand Capitol Hotel wieder, einem Ort zwischen Alltag und Traum. Kurz bevor das Hotel den Besitzer wechselt, wird es zum Schauplatz einer zarten, desillusionierten Freundschaft."
+    },
+    "cast": [
+      "Daria Deflorian",
+      "Sofia Conti"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "teresina": {
+    "synopsis": {
+      "it": "Un gruppo di giovani che vive in una fattoria di montagna si trova ad affrontare la morte di una capra, simbolo di un progetto comunitario che sta fallendo. La perdita dell'animale, che Nicola vive come una tragedia personale, scatena una serie di conflitti tra i membri del gruppo.",
+      "en": "A group of young people living on a mountain farm faces the death of a goat, a sign that their communal project is failing. Nicola takes the loss as a personal tragedy, and it sparks a series of conflicts within the group.",
+      "de": "Eine Gruppe junger Menschen auf einem Bergbauernhof muss den Tod einer Ziege verkraften, die zum Sinnbild ihres scheiternden Gemeinschaftsprojekts wird. Für Nicola ist der Verlust eine persönliche Tragödie, und in der Gruppe brechen Konflikte aus."
+    },
+    "cast": [
+      "Nicola Perez Pensabene",
+      "Nicolò Collivignarelli",
+      "Alice Gera",
+      "Flavia Bakiu",
+      "Ermanno Pingitore",
+      "Agostino Rocca"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "afternoon-call": {
+    "synopsis": {
+      "it": "Lisa è stanca di essere intrappolata in una relazione tossica con José. Con l’aiuto della sua amica Kitty — la moglie di José — trama il suo omicidio. Ma i confini tra vendetta, auto-liberazione e tradimento si fanno rapidamente confusi.",
+      "en": "Lisa is tired of being trapped in a toxic relationship with José. With help from her friend Kitty, José’s wife, she plots his murder. The lines between revenge, liberation and betrayal soon begin to blur.",
+      "de": "Lisa will sich aus ihrer toxischen Beziehung zu José befreien. Mit Hilfe ihrer Freundin Kitty, Josés Ehefrau, plant sie seinen Mord. Doch die Grenzen zwischen Rache, Befreiung und Verrat verschwimmen schnell."
+    },
+    "cast": [
+      "Can Avci"
+    ],
+    "genre": "Thriller",
+    "year": 2025
+  },
+  "plutone": {
+    "synopsis": {
+      "it": "Andrea, una bambina di dieci anni, scopre che la famiglia di Riccardo, suo compagno di classe e appassionato di pianeti, custodisce un segreto per proteggere il proprio dolore. Le famiglie sono sistemi planetari, composte da corpi celesti che orbitano attorno a una stella. Ma cosa accade quando un pianeta scompare?",
+      "en": "Ten-year-old Andrea discovers that the family of her planet-loving classmate Riccardo is keeping a secret to protect its grief. Families are like planetary systems, with bodies orbiting a star. What happens when a planet disappears?",
+      "de": "Die zehnjährige Andrea entdeckt, dass die Familie ihres Mitschülers Riccardo, der sich für Planeten begeistert, ein Geheimnis hütet, um ihre Trauer zu schützen. Familien sind wie Planetensysteme, in denen Himmelskörper um einen Stern kreisen. Was passiert, wenn ein Planet verschwindet?"
+    },
+    "cast": [
+      "Diego Ribon",
+      "Maya Simcock",
+      "Andrea De Bona"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "marcello": {
+    "synopsis": {
+      "it": "Due ragazzi della periferia romana, Marcello e Nino, distruggono il bar del boss del quartiere e sono quindi costretti alla fuga. Mentre scappano, Marcello si nasconde in un set di Cinecittà facendo un incontro destinato a cambiargli la vita.",
+      "en": "Marcello and Nino, two young men from the outskirts of Rome, wreck the neighbourhood boss’s bar and are forced to run. In hiding on a set at Cinecittà, Marcello has an encounter that will change his life.",
+      "de": "Marcello und Nino, zwei junge Männer aus dem römischen Umland, verwüsten die Bar des Viertelbosses und müssen fliehen. Marcello versteckt sich auf einem Filmset in Cinecittà, wo eine Begegnung sein Leben verändern wird."
+    },
+    "cast": [
+      "Francesco Gheghi",
+      "Leon Muraca",
+      "Mario Sgueglia",
+      "Adamo Dionisi"
+    ],
+    "genre": "Drammatico",
+    "year": 2024
+  },
+  "mur-du-son": {
+    "synopsis": {
+      "it": "In una grande palestra vuota, le protagoniste Iris e Lea giocano a nascondino: il tempo sembra sospendersi, mentre l’avvicinarsi di un aereo trasforma la realtà in modo misterioso e poetico.",
+      "en": "Iris and Lea play hide-and-seek in a large empty gym. Time seems to stand still as the approach of an aircraft alters reality in a mysterious, poetic way.",
+      "de": "Iris und Lea spielen in einer großen leeren Turnhalle Verstecken. Die Zeit scheint stillzustehen, während ein herannahendes Flugzeug die Wirklichkeit auf geheimnisvolle, poetische Weise verändert."
+    },
+    "cast": [
+      "Ilenia Andreano",
+      "Luna Scolari"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "quand-tu-dors": {
+    "synopsis": {
+      "it": "Matteo e Catherine sono intrappolati nella tossicità del loro rapporto e incapaci di fuggire dalla loro stanza. Tra incubi e notti insonni, i due si consumano fino a ritrovarsi, in un ultimo momento di contatto, durante una notte tempestosa.",
+      "en": "Trapped in a toxic relationship, Matteo and Catherine seem unable to leave their room. Through nightmares and sleepless nights they wear each other down. On a stormy night they reconnect one last time.",
+      "de": "Matteo und Catherine stecken in einer toxischen Beziehung fest und scheinen ihrem Zimmer nicht entkommen zu können. Albträume und schlaflose Nächte zehren an ihnen. In einer stürmischen Nacht finden sie ein letztes Mal zueinander."
+    },
+    "cast": [
+      "Francesca Dell’Acqua",
+      "Luigi Ciardo"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "majoneze": {
+    "synopsis": {
+      "it": "Ersekë, Albania. Elyria vive con la sua famiglia seguendo le rigide regole imposte dal padre, nascondendo la sua rabbia con l'obbedienza. Un forte desiderio di ribellione cresce in lei giorno dopo giorno e la porterà a compiere un amaro ma necessario atto di rivoluzione.",
+      "en": "In Ersekë, Albania, Elyria lives under her father’s strict rules and conceals her anger by obeying him. Her urge to rebel grows each day until she takes a bitter but necessary act of defiance.",
+      "de": "Im albanischen Ersekë lebt Elyria nach den strengen Regeln ihres Vaters und verbirgt ihren Zorn hinter Gehorsam. Ihr Wunsch aufzubegehren wächst von Tag zu Tag, bis sie einen bitteren, aber notwendigen Akt des Widerstands wagt."
+    },
+    "cast": [
+      "Caterina Bagnulo",
+      "Alessandro Egger",
+      "Julian Jashar",
+      "Sean Cubito"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "maestrale": {
+    "synopsis": {
+      "it": "Un uomo va al lavoro, vede una barca in vendita. Sogna una vita da lasciarsi alle spalle. Parte, il sogno lascia il posto al ricordo, il maestrale lo costringe ad un approdo di fortuna. Una donna, un'altra storia, un nuovo inizio? Come in un disegno di Escher, tutto ricomincia dove sembrava essere finito.",
+      "en": "On his way to work, a man sees a boat for sale and dreams of leaving his life behind. He sets out, dreams give way to memories, and the mistral forces him ashore. A woman, another story, a new beginning? As in an Escher drawing, it all begins again where it seemed to end.",
+      "de": "Auf dem Weg zur Arbeit sieht ein Mann ein Boot zum Verkauf und träumt davon, sein Leben hinter sich zu lassen. Er bricht auf, der Traum weicht der Erinnerung, und der Mistral zwingt ihn, ungeplant an Land zu gehen. Eine Frau, eine andere Geschichte, ein neuer Anfang? Wie in einer Zeichnung von Escher beginnt alles von vorn, wo es zu enden schien."
+    },
+    "genre": "Drammatico",
+    "year": 2021,
+    "cast": [
+      "Alessandro Rugnone",
+      "Annalisa Valoroso"
+    ]
+  },
+  "fiji": {
+    "synopsis": {
+      "it": "Quattro giovani assistenti di volo di una compagnia low-cost si ritrovano in una stanza d’hotel il giorno prima del volo. Due di loro non hanno mai volato, le altre due sì. Per placare l’ansia, ridono e scherzano insieme, finché un gioco di ruolo non incrina l’equilibrio del gruppo.",
+      "en": "Four young flight attendants from a budget airline meet in a hotel room the day before a flight. Two have never flown, while the other two have. They ease their anxiety by joking around until a role-play unsettles the group.",
+      "de": "Vier junge Flugbegleiterinnen einer Billigfluglinie treffen sich am Tag vor dem Flug in einem Hotelzimmer. Zwei sind noch nie geflogen, die anderen beiden schon. Um die Anspannung abzubauen, scherzen sie miteinander, bis ein Rollenspiel das Gleichgewicht der Gruppe stört."
+    },
+    "cast": [
+      "Eco Andriolo",
+      "Federica Bonocore",
+      "Angelica Elli",
+      "Ludovica Rubino"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "fantasmi": {
+    "synopsis": {
+      "it": "Nella provincia laziale, due adolescenti insieme a degli amici cercano insistentemente Luca, un loro coetaneo al quale hanno consegnato in anticipo una piccola somma di denaro senza ricevere l’hashish richiesto. Filippo, uno dei ragazzi coinvolti nella truffa, deve cercare di mantenere segreto il piano violento escogitato dai suoi compagni per vendicarsi.",
+      "en": "In rural Lazio, two teenagers and their friends search for Luca, a boy they paid in advance for hashish he never delivered. Filippo, one of the boys who was cheated, must keep quiet about the violent revenge his friends are planning.",
+      "de": "In der Provinz Latium suchen zwei Jugendliche und ihre Freunde nach Luca. Sie hatten dem Gleichaltrigen vorab etwas Geld für Haschisch gegeben, das er nie geliefert hat. Filippo, einer der Betrogenen, muss den gewaltsamen Racheplan seiner Freunde geheim halten."
+    },
+    "cast": [
+      "Tommaso Badioli",
+      "Simone Flandina",
+      "Morgan Sebastian Wahr",
+      "Samuel Fantini",
+      "Marcel Aka",
+      "Simone Lemma"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "pinocchio": {
+    "synopsis": {
+      "it": "In un mondo che sfrutta chi è onesto, Pinocchio, diventato ormai adulto, paga a caro prezzo i valori di bontà e sincerità che ha seguito. Costantemente umiliato e deriso, si rivolge a uno psicologo per cercare di capire se, in una società che premia i furbi, vale la pena restare buoni.",
+      "en": "Now grown up, Pinocchio pays dearly for his kindness and honesty in a world that takes advantage of both. Humiliated and mocked, he turns to a psychologist to ask whether it is worth staying good in a society that rewards the cunning.",
+      "de": "Der erwachsene Pinocchio zahlt einen hohen Preis für Güte und Ehrlichkeit in einer Welt, die beides ausnutzt. Gedemütigt und verspottet, sucht er einen Psychologen auf: Lohnt es sich, gut zu bleiben, wenn die Gesellschaft die Gerissenen belohnt?"
+    },
+    "cast": [
+      "Giulio Scarpati",
+      "Paolo Triestino",
+      "Giuseppe Ragone",
+      "Matteo Cirillo"
+    ],
+    "genre": "Commedia",
+    "year": 2024
+  },
+  "domenica": {
+    "synopsis": {
+      "it": "La serata di Alex non decolla, e scende nel seminterrato dove è in corso una battle rap. Nemy è una ragazza che balla sicura e sinuosa. I loro corpi si sfiorano in quello che sembra l’inizio di una storia",
+      "en": "Alex’s evening is going nowhere, so he heads downstairs to a rap battle. Nemy dances with confidence and grace. Their bodies brush in what feels like the start of a story.",
+      "de": "Alex’ Abend kommt nicht in Gang. Also geht er in den Keller, wo ein Rap-Battle läuft. Nemy tanzt selbstsicher und geschmeidig. Ihre Körper berühren sich flüchtig, als könnte hier eine Geschichte beginnen."
+    },
+    "cast": [
+      "Tommaso Gaglianone",
+      "Noemi Giuseppina Muoio"
+    ],
+    "genre": "Drammatico",
+    "year": 2024
+  },
+  "tempi": {
+    "synopsis": {
+      "it": "In un pomeriggio d’estate Claudio chiede a suo figlio Mattia un passaggio in motorino, direzione “casa di un amico”. Ma quando Mattia scoprirà la vera destinazione di suo padre farà di tutto per cercare di sotterrare l’ascia di guerra che da anni rovina il loro rapporto.",
+      "en": "One summer afternoon, Claudio asks his son Mattia for a ride on his scooter, supposedly to a friend’s house. When Mattia discovers where his father is actually going, he tries everything he can to end the feud that has strained their relationship for years.",
+      "de": "An einem Sommernachmittag bittet Claudio seinen Sohn Mattia, ihn auf dem Roller mitzunehmen, angeblich zu einem Freund. Als Mattia das eigentliche Ziel seines Vaters erfährt, versucht er alles, um den Streit beizulegen, der ihr Verhältnis seit Jahren belastet."
+    },
+    "cast": [
+      "Filippo Timi",
+      "Federico Cesari"
+    ],
+    "genre": "Dramedy",
+    "year": 2025
+  },
+  "ciao-varsavia": {
+    "synopsis": {
+      "it": "Dopo un ricovero per disturbi alimentari, Diana torna sola nei sobborghi di Varsavia. Tra diete, pubblicità e specchi impietosi, cerca un senso o almeno un peso. Quando riceve l’invito per un casting di lingerie, accetta senza sapere se vuole rinascere o sparire.",
+      "en": "After treatment in hospital for an eating disorder, Diana returns alone to the outskirts of Warsaw. Amid diets, adverts and unforgiving mirrors, she looks for meaning, or at least a weight. An invitation to a lingerie casting comes, and she accepts, unsure whether she wants to start over or disappear.",
+      "de": "Nach einem Krankenhausaufenthalt wegen einer Essstörung kehrt Diana allein an den Stadtrand von Warschau zurück. Zwischen Diäten, Werbung und unerbittlichen Spiegeln sucht sie einen Sinn oder wenigstens ein Gewicht. Als sie zu einem Dessous-Casting eingeladen wird, sagt sie zu, ohne zu wissen, ob sie neu anfangen oder verschwinden will."
+    },
+    "cast": [
+      "Carlotta Gamba",
+      "Violetta Arlak",
+      "Karolina Matej",
+      "Małgorzata Bekisz",
+      "Anna Dymna",
+      "Fabio Soldani",
+      "Ewa Napora"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "marina": {
+    "synopsis": {
+      "it": "Marina, un anno dopo aver iniziato la sua transizione di genere, passa un weekend estivo a casa dell’amica Camilla. Tutti dicono a Marina quanto sia diventata bella, ma lei non si vede così, anzi, sente un confronto costante con il corpo di Camilla, che osserva e che ritrae sul suo taccuino. L’arrivo in casa di un’impetuosa presenza maschile, quella di Lorenzo e dei suoi amici, metterà a dura prova Marina, Camilla e la loro amicizia.",
+      "en": "A year after beginning her gender transition, Marina spends a summer weekend at her friend Camilla’s house. Everyone tells Marina how beautiful she has become, but she doesn’t see herself that way. She keeps comparing herself to Camilla, whose body she observes and sketches in her notebook. When Lorenzo and his friends turn up, their forceful presence puts the two women and their friendship to the test.",
+      "de": "Ein Jahr nach Beginn ihrer Geschlechtstransition verbringt Marina ein Sommerwochenende bei ihrer Freundin Camilla. Alle sagen ihr, wie schön sie geworden sei, doch Marina sieht sich anders. Sie vergleicht sich immer wieder mit Camilla, deren Körper sie beobachtet und in ihr Notizbuch zeichnet. Als Lorenzo und seine Freunde auftauchen, wird ihre Freundschaft durch deren forsches Auftreten auf die Probe gestellt."
+    },
+    "cast": [
+      "Silvia Ella Fois",
+      "Eco Andriolo",
+      "Giovanni De Maria",
+      "Christian Carere",
+      "Dario Naglieri"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "juggernaut": {
+    "synopsis": {
+      "it": "In un medioevo dalle atmosfere dark fantasy, un guerriero senza paura intraprende un doloroso ed estenuante viaggio per riavere indietro ciò che ha perso.",
+      "en": "In a medieval world with a dark-fantasy atmosphere, a fearless warrior undertakes a painful, gruelling journey to recover what he has lost.",
+      "de": "In einer mittelalterlichen Welt voller düsterer Fantasyelemente begibt sich ein furchtloser Krieger auf eine schmerzhafte, zermürbende Reise, um zurückzuholen, was er verloren hat."
+    },
+    "cast": [
+      "Eugenio Krilov",
+      "Adriana Papana",
+      "Nicolò Cerreti"
+    ],
+    "genre": "Fantasy",
+    "year": 2023
+  },
+  "cane-gatto": {
+    "synopsis": {
+      "it": "Marco, trentenne che sogna di diventare un oculista, cerca alternative per poter sopravvivere in una società più malata di lui.",
+      "en": "Marco, a thirty-year-old who dreams of becoming an ophthalmologist, looks for ways to get by in a society sicker than he is.",
+      "de": "Marco ist dreißig und träumt davon, Augenarzt zu werden. Er sucht nach Wegen, in einer Gesellschaft zu überleben, die kränker ist als er."
+    },
+    "cast": [
+      "Giovanni Crozza Signoris",
+      "Loretta Goggi",
+      "Valeria Contadino",
+      "Marco Patania",
+      "Alessandro Prato"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  },
+  "1799-diario": {
+    "synopsis": {
+      "it": "In un bosco vicino a Roma si riunisce un gruppo di amici ognuno con la propria personalità e visione del mondo. È l'estate del 1799 e seguiamo un frammento della loro vita attraverso il diario di Rossa, la giovane protagonista.",
+      "en": "A group of friends with distinct personalities and outlooks gathers in a wood near Rome. It is the summer of 1799, and we glimpse their lives through the diary of Rossa, the young protagonist.",
+      "de": "In einem Wald bei Rom kommt eine Gruppe von Freunden mit unterschiedlichen Persönlichkeiten und Weltanschauungen zusammen. Es ist Sommer 1799, und durch das Tagebuch der jungen Rossa erhalten wir einen Einblick in ihr Leben."
+    },
+    "cast": [
+      "Antonio Bannò",
+      "Demetra Bellina",
+      "Gabriele Di Bello",
+      "Alberto Paradossi",
+      "Yile Yara Vianello"
+    ],
+    "genre": "Drammatico",
+    "year": 2025
+  }
+}

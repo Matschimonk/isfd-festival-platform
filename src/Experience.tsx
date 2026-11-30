@@ -1,7 +1,8 @@
-import { useId, useState, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import {
   ArrowUpRight,
   Clapperboard,
+  ListChecks,
   Play,
   Mic,
   Headphones,
@@ -13,6 +14,8 @@ import {
   days,
   l,
   visible,
+  plannedEvents,
+  filterArchiveFilms,
   type ArchiveMedia,
   type Festival,
   type Film,
@@ -32,9 +35,15 @@ import { TaxiDriversReading } from "./TaxiDriversReading";
 import { ArchiveDirectorGallery, ArchiveFilmVisual, ArchiveVisual, hasArchiveFilmVisual } from "./ArchiveVisuals";
 import archiveMedia from "./archive-media.json";
 import { EditorialPicture } from "./EditorialPicture";
+import { cinematicReview, DocumentaryExcerpt } from "./CinematicMedia";
+import { allowsVideoPreview, releasePlayback, resetVideo, startVideo } from "./video-playback";
 import { ArchiveTrailer } from "./ArchiveTrailer";
 import { link } from "./routes";
-import { cinematicExperience, releaseV61 } from "./release-mode";
+import { clearedTrailer } from "./FilmDiscovery";
+import { releaseV61 } from "./release-mode";
+import { isSoftLanding, SoftLandingCard } from "./SoftLanding";
+import { AfterPartyArtwork, afterPartyReferenceLabel, exhibitionArtwork, exhibitionArtworkCredit } from "./BeyondTheScreen";
+import { photoReviewEnabled } from "./ReviewPhoto";
 
 type Props = { data: Festival; locale: Locale };
 type Titled = { title: string; children: ReactNode; id?: string };
@@ -63,13 +72,14 @@ function EditorialLink({
   );
 }
 
-export function WeekOverview({ locale }: { locale: Locale }) {
+export function WeekOverview({ data, locale }: Props) {
+  const events = plannedEvents(data);
   return (
     <EditorialSection title={ui.week[locale]} id="week">
       <p>{ui.outline[locale]}</p>
       <div className="editorial-week">
         {festivalWeek.map(({ title, line }, i) => (
-          <details key={i} name="festival-week" open={i === 0}>
+          <details key={i} name="festival-week">
             <summary>
               <span className="eyebrow">{days[i][locale]}</span>
               <strong>{title[locale]}</strong>
@@ -77,6 +87,11 @@ export function WeekOverview({ locale }: { locale: Locale }) {
             </summary>
             <div className="week-story">
               <p>{line[locale]}</p>
+                {events.some((event) => event.day === i) && <ul className="v8-week-entries">
+                  {events.filter((event) => event.day === i).slice(0, 2).map((event) =>
+                    <li key={event.id}>{event.title[locale]}</li>
+                  )}
+                </ul>}
               <EditorialLink href={link(locale, "programme") + "#day-" + i}>
                 {x.exploreDay[locale]}
               </EditorialLink>
@@ -99,19 +114,43 @@ const closePreview = l(
   "Vorschau schließen",
 );
 
-export function FilmCard({ film, locale }: { film: Film; locale: Locale }) {
+export function FilmCard({ film, locale, catalogue = false }: { film: Film; locale: Locale; catalogue?: boolean }) {
   const id = useId();
-  const [playing, setPlaying] = useState(false);
+  const [previewMode, setPreviewMode] = useState<"preview" | "manual">();
+  const previewVideo = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const node = previewVideo.current;
+    if (!node || !previewMode) return;
+    node.muted = previewMode === "preview";
+    void startVideo(node, previewMode).catch(() => {});
+    return () => releasePlayback(node);
+  }, [previewMode]);
   const poster =
     film.discoveryPoster?.rights === "approved"
       ? film.discoveryPoster
       : undefined;
+  const trailer = catalogue ? clearedTrailer(film) : undefined;
   const preview =
     film.discoveryPreview?.rights === "approved"
       ? film.discoveryPreview
       : undefined;
   return (
-    <article className="film-tile" data-frame={film.id.length % 4}>
+    <article className="film-tile" data-frame={film.id.length % 4}
+      onPointerEnter={(event) => {
+        if (preview && !previewMode && event.pointerType === "mouse" && allowsVideoPreview()) setPreviewMode("preview");
+      }}
+      onPointerLeave={() => {
+        if (previewMode === "preview") {
+          if (previewVideo.current) resetVideo(previewVideo.current);
+          setPreviewMode(undefined);
+        }
+      }}
+      onFocusCapture={(event) => {
+        if (preview && !previewMode && event.target.matches(":focus-visible") && allowsVideoPreview(false)) setPreviewMode("preview");
+      }}
+      onBlurCapture={(event) => {
+        if (previewMode === "preview" && !event.currentTarget.contains(event.relatedTarget)) setPreviewMode(undefined);
+      }}>
       <a className="film-card-link" href={link(locale, "films", film.id)}>
         <div className={poster || hasArchiveFilmVisual(film) ? "film-visual" : "film-visual film-visual-text"}>
           {poster ? (
@@ -129,25 +168,36 @@ export function FilmCard({ film, locale }: { film: Film; locale: Locale }) {
           {film.directors?.length ? (
             <small>{film.directors.join(", ")}</small>
           ) : null}
+          {catalogue && (film.year || film.minutes || film.country?.[locale]) && <small>{[
+            film.year && String(film.year),
+            film.minutes && `${film.minutes} min`,
+            film.country?.[locale],
+          ].filter(Boolean).join(" · ")}</small>}
           {poster && <small>{poster.credit}</small>}
         </span>
       </a>
+      {trailer && <div className="v8-catalogue-trailer">
+        <a className="editorial-link" href={trailer.url} target="_blank" rel="noreferrer">
+          {l("Watch trailer", "Guarda il trailer", "Trailer ansehen")[locale]} <ArrowUpRight size={16} aria-hidden="true" />
+        </a>
+        <small>{trailer.credit}</small>
+      </div>}
       {preview && (
         <div className="film-preview">
           <button
             type="button"
-            aria-expanded={playing}
-            aria-label={`${(playing ? closePreview : watchPreview)[locale]}: ${film.title}`}
+            aria-expanded={Boolean(previewMode)}
+            aria-label={`${(previewMode === "manual" ? closePreview : watchPreview)[locale]}: ${film.title}`}
             aria-controls={id}
-            onClick={() => setPlaying(!playing)}
+            onClick={() => setPreviewMode(previewMode === "manual" ? undefined : "manual")}
           >
             <Play size={16} aria-hidden="true" />
-            {(playing ? closePreview : watchPreview)[locale]}
+            {(previewMode === "manual" ? closePreview : watchPreview)[locale]}
           </button>
-          <div id={id} hidden={!playing}>
-            {playing && (
+          <div id={id} hidden={!previewMode}>
+            {previewMode && (
               <>
-                <video
+                <video ref={previewVideo}
                   src={preview.src}
                   controls
                   playsInline
@@ -173,110 +223,90 @@ export function FilmCard({ film, locale }: { film: Film; locale: Locale }) {
   );
 }
 
-export function GenreExplorer({
-  data,
-  locale,
-  compact = false,
-}: Props & { compact?: boolean }) {
-  const [selected, setSelected] = useState<FilmGenre[]>([]);
-  const films = data.films.filter(visible);
-  const featured = ["bellissima", "playing-god", "majoneze"].flatMap((id) =>
-    films.filter((film) => film.id === id && film.edition === 2026),
-  );
-  const matches = films.filter((film) =>
-    film.verifiedGenres?.some((genre) => selected.includes(genre)),
-  );
+const catalogueCopy = {
+  title: l("2026 Film Archive", "Archivio film 2026", "Filmarchiv 2026"),
+  query: l("Search films or directors", "Cerca film o registi", "Filme oder Regie suchen"),
+  help: l("Films match any selected option. Search narrows those results.", "Basta una delle opzioni selezionate. La ricerca restringe i risultati.", "Ein ausgewählter Filter genügt. Die Suche schränkt die Ergebnisse ein."),
+  unclassified: l("Unclassified", "Non classificati", "Nicht klassifiziert"),
+  count: l("Films found", "Film trovati", "Filme gefunden"),
+};
+
+export function GenreExplorer({ data, locale }: Props) {
+  const [selected, setSelected] = useState<(FilmGenre | "unclassified")[]>([]);
+  const [query, setQuery] = useState("");
+  const films = filterArchiveFilms(data.films, locale, "", []);
+  const available = new Set(films.flatMap((film) => film.verifiedGenres ?? []));
+  const results = filterArchiveFilms(films, locale, query, selected);
+  const options = [...Object.entries(genres), ["unclassified", catalogueCopy.unclassified]] as [
+    FilmGenre | "unclassified", typeof catalogueCopy.unclassified,
+  ][];
+
   return (
-    <EditorialSection title={x.discover[locale]} id="genres">
-      <p>{x.genreHelp[locale]}</p>
-      <div
-        className="editorial-filters"
-        role="group"
-        aria-label={x.discover[locale]}
-      >
-        {(Object.keys(genres) as FilmGenre[]).map((genre) => (
-          <button
-            type="button"
-            key={genre}
-            aria-pressed={selected.includes(genre)}
-            onClick={() =>
-              setSelected((current) =>
-                current.includes(genre)
-                  ? current.filter((item) => item !== genre)
-                  : [...current, genre],
-              )
-            }
-          >
-            {genres[genre][locale]}
-          </button>
-        ))}
-        {selected.length > 0 && (
-          <button type="button" onClick={() => setSelected([])}>
-            {x.clear[locale]}
-          </button>
-        )}
-      </div>
-      <div aria-live="polite">
-        {selected.length ? (
-          matches.length ? (
-            <div className="editorial-grid">
-              {matches.map((film) => (
-                <FilmCard film={film} locale={locale} key={film.id} />
-              ))}
-            </div>
-          ) : (
-            <p>{x.genreEmpty[locale]}</p>
-          )
-        ) : (
-          featured.length > 0 && (
-            <div className="featured-film">
-              <span className="eyebrow">{x.featured[locale]}</span>
-              <div className="editorial-grid">
-                {featured.map((film) => (
-                  <FilmCard key={film.id} film={film} locale={locale} />
-                ))}
-              </div>
-            </div>
-          )
-        )}
-      </div>
-      {compact && (
-        <EditorialLink href={link(locale, "films")}>
-          {pages.films[locale]}
-        </EditorialLink>
-      )}
-    </EditorialSection>
+    <div id="film-discovery" className="v8-catalogue">
+      <EditorialSection title={catalogueCopy.title[locale]} id="genres">
+        <div className="v8-catalogue-controls">
+          <label htmlFor="archive-film-search">{catalogueCopy.query[locale]}</label>
+          <input id="archive-film-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} />
+          <p className="genre-help" id="genre-help">
+            <ListChecks size={18} aria-hidden="true" /> {catalogueCopy.help[locale]}
+          </p>
+          {!available.size && <p>{x.genreUnavailable[locale]}</p>}
+          <div className="editorial-filters" role="group" aria-label={x.discover[locale]} aria-describedby="genre-help">
+            {options.map(([option, label]) => (
+              <button type="button" key={option}
+                disabled={option === "unclassified" ? !films.some((film) => !film.verifiedGenres?.length) : !available.has(option)}
+                aria-pressed={selected.includes(option)}
+                onClick={() => setSelected((current) => current.includes(option)
+                  ? current.filter((item) => item !== option) : [...current, option])}>
+                {label[locale]}
+              </button>
+            ))}
+            <button type="button" disabled={!selected.length} onClick={() => setSelected([])}>{x.clear[locale]}</button>
+          </div>
+        </div>
+        <p role="status">{catalogueCopy.count[locale]} · {results.length}</p>
+        {results.length ? <ul className="card-grid film-grid v8-catalogue-grid" id="lineup">
+          {results.map((film) => <li key={film.id}><FilmCard catalogue film={film} locale={locale} /></li>)}
+        </ul> : <p>{x.genreEmpty[locale]}</p>}
+      </EditorialSection>
+    </div>
   );
 }
 
-export function SocialProgramme({ locale }: { locale: Locale }) {
-  const exhibitionCredit = l("TaxiDrivers artwork", "Grafica TaxiDrivers", "TaxiDrivers-Grafik");
+export function SocialProgramme({ data, locale }: Props) {
+  const headingPrefix = useId();
+  const brunch = plannedEvents(data).find(isSoftLanding);
   return (
-    <EditorialSection title={x.social[locale]} id="social">
-      <ArchiveVisual asset="lichtblick-crowd" alt="Lichtblick Kino"
-        credit={l("2026 festival closing recap · 00:19", "Video di chiusura del festival 2026 · 00:19", "Festivalrückblick 2026 · 00:19")[locale]} />
-      <div className="editorial-grid">
+    <section className="editorial-section" id="social" aria-labelledby="social-title">
+      <h2 id="social-title">{x.social[locale]}</h2>
+      <DocumentaryExcerpt clip="gathering" locale={locale} />
+      <div className="editorial-grid v8-social-grid">
         {socialHighlights.map(({ id, day, title, description }) => (
-          <article className="story-card" key={id}>
-            <div className={`social-key-visual social-key-visual--${id}`}>
+          <a className="story-card v8-social-card" key={id} href={link(locale, "programme", id)}
+            aria-labelledby={`${headingPrefix}-${id}`}>
+            <div className={`social-key-visual social-key-visual--${id}`} aria-hidden="true">
+              {id === "afterparty" && (photoReviewEnabled ? <AfterPartyArtwork locale={locale} /> : <span>AfterParty</span>)}
               {id === "taxidrivers-exhibition" && (
-                <img src="/images/v59/taxidrivers-cameraman.webp" alt="" width={256} height={600} loading="lazy" decoding="async" />
+                <img src={exhibitionArtwork} alt="" width={photoReviewEnabled ? 1672 : 256} height={photoReviewEnabled ? 941 : 600} loading="lazy" decoding="async" />
               )}
             </div>
             <div className="story-copy">
-              {id === "taxidrivers-exhibition" && <small className="social-visual-credit">{exhibitionCredit[locale]}</small>}
-              <p className="eyebrow">{days[day][locale]}</p>
-              <h3>{title[locale]}</h3>
+              <p className="eyebrow v8-social-day">{days[day][locale]}</p>
+              <h3 id={`${headingPrefix}-${id}`}>{title[locale]}</h3>
               <p>{description[locale]}</p>
-              <small>{x.proposed[locale]}</small>
-              <EditorialLink href={link(locale, "programme", id)}>
-                {pages.programme[locale]}
-              </EditorialLink>
+              <small className="v8-social-status">{x.proposed[locale]}</small>
+              {id === "taxidrivers-exhibition" && <small className="social-visual-credit">{exhibitionArtworkCredit}</small>}
+              {id === "afterparty" && photoReviewEnabled &&
+                <small className="social-visual-credit">{afterPartyReferenceLabel[locale]}</small>}
+              <span className="editorial-link v8-social-card-link" aria-hidden="true">
+                {pages.programme[locale]} <ArrowUpRight size={17} aria-hidden="true" />
+              </span>
             </div>
-          </article>
+          </a>
         ))}
+        {brunch && <SoftLandingCard event={brunch} locale={locale} preview />}
       </div>
-    </EditorialSection>
+    </section>
   );
 }
 
@@ -357,29 +387,28 @@ export function Profile({
   person,
   locale,
   href,
+  film,
+  archivePortrait,
 }: {
   person: Pick<Person, "name" | "role" | "portrait">;
   locale: Locale;
   href?: string;
+  film?: Film;
+  archivePortrait?: typeof archiveMedia.portraits[number];
 }) {
   const portrait =
     person.portrait?.rights === "approved" ? person.portrait : undefined;
-  const initials = person.name
-    .trim()
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((part) => part[0])
-    .join("");
+  const hasPortrait = Boolean(portrait || archivePortrait);
   return (
-    <article className="editorial-profile">
-      <div className="profile-art">
-        {portrait ? (
-          <img src={portrait.src} alt={portrait.alt[locale]} loading="lazy" />
-        ) : (
-          <span aria-hidden="true">{initials}</span>
-        )}
-      </div>
+    <article className="editorial-profile" data-portrait={hasPortrait}>
+      {portrait ? <figure className="profile-art">
+        <EditorialPicture image={portrait} locale={locale} sizes="(max-width: 680px) 46vw, 24vw" />
+        <figcaption>{portrait.credit}</figcaption>
+      </figure> : archivePortrait && <ArchiveVisual asset={archivePortrait.asset} alt={person.name}
+        credit={archivePortrait.credit || l("Image courtesy of TaxiDrivers", "Immagine per gentile concessione di TaxiDrivers", "Bild mit freundlicher Genehmigung von TaxiDrivers")[locale]}
+        sizes="(max-width: 680px) 46vw, 24vw" />}
       <div className="profile-copy">
+        {!hasPortrait && film && <p className="eyebrow">ISFD · {film.edition}</p>}
         <h3>
           {href ? (
             <EditorialLink href={href}>{person.name}</EditorialLink>
@@ -388,7 +417,7 @@ export function Profile({
           )}
         </h3>
         {person.role && <span>{person.role[locale]}</span>}
-        {portrait && <small>{portrait.credit}</small>}
+        {film && <EditorialLink href={link(locale, "films", film.id)}>{film.title}</EditorialLink>}
       </div>
     </article>
   );
@@ -404,6 +433,8 @@ export function PeopleStories({ data, locale }: Props) {
   const guests = data.people.filter(
     (person) => visible(person) && person.edition === 2026,
   );
+  const featuredNames = [...highlights.map(({ recipient }) => recipient), ...guests.map(({ name }) => name)];
+  const portraits = releaseV61 ? archiveMedia.portraits.filter(({ name }) => featuredNames.includes(name)) : [];
   return (
     <EditorialSection
       title={
@@ -414,20 +445,23 @@ export function PeopleStories({ data, locale }: Props) {
       id="people-stories"
     >
       <p className="eyebrow">{x.featured[locale]}</p>
-      <div className="editorial-grid profile-grid">
+      <div className="editorial-grid profile-grid v8-people-grid">
         {highlights.map((award) => (
           <Profile
             key={award.id}
             person={{ name: award.recipient, role: award.title }}
             locale={locale}
             href={link(locale, "archive") + "#archive-awards"}
+            film={data.films.find((film) => film.id === award.filmId && visible(film))}
+            archivePortrait={portraits.find(({ name }) => name === award.recipient)}
           />
         ))}
         {guests.map((person) => (
-          <Profile key={person.id} person={person} locale={locale} />
+          <Profile key={person.id} person={person} locale={locale}
+            archivePortrait={portraits.find(({ name }) => name === person.name)} />
         ))}
       </div>
-      <ArchiveDirectorGallery films={data.films} locale={locale} />
+      <ArchiveDirectorGallery films={data.films} locale={locale} except={portraits.map(({ name }) => name)} />
       <section className="archive-people">
         {!releaseV61 && <>
         <h3>{l("Filmmakers in the 2026 archive", "Registi nell’archivio 2026", "Filmschaffende im Archiv 2026")[locale]}</h3>
@@ -495,6 +529,15 @@ function ArchiveAsset({
           controls
           preload="none"
           aria-label={asset.caption[locale]}
+          onPointerEnter={(event) => {
+            if (event.pointerType === "mouse" && event.currentTarget.paused && allowsVideoPreview()) {
+              void startVideo(event.currentTarget, "preview").catch(() => {});
+            }
+          }}
+          onPointerLeave={(event) => {
+            if (event.currentTarget.dataset.videoMode === "preview") resetVideo(event.currentTarget);
+          }}
+          onPointerDown={(event) => { event.currentTarget.dataset.videoMode = "manual"; }}
         >
           {asset.captions && (
             <track
@@ -595,8 +638,7 @@ export function ArchiveFeature({ data, locale, intro }: Props & { intro?: ReactN
   );
 }
 
-export function HomeFeatures({ data, locale }: Props) {
-  const v6 = cinematicExperience();
+export function HomeActivities({ locale }: { locale: Locale }) {
   const cards = [
     {
       title: x.talks,
@@ -622,9 +664,7 @@ export function HomeFeatures({ data, locale }: Props) {
     },
   ];
   return (
-    <>
-      <WeekOverview locale={locale} />
-      <GenreExplorer data={data} locale={locale} compact />
+    <EditorialSection id="beyond-cinema" title={l("Beyond Cinema", "Oltre il cinema", "Jenseits des Kinos")[locale]}>
       <div className="editorial-grid home-features">
         {cards.map(({ title, href, Icon, proposed }) => (
           <a className="feature-card" href={href} key={href}>
@@ -639,17 +679,17 @@ export function HomeFeatures({ data, locale }: Props) {
           </a>
         ))}
       </div>
-      <SocialProgramme locale={locale} />
-      <section className="archive-promo">
-        <ArchiveTrailer locale={locale} />
-        <div>
-          <h2>{x.archiveTitle[locale]}</h2>
-          <p>{x.archiveIntro[locale]}</p>
-          <EditorialLink href={link(locale, "archive") + (v6 ? "" : "#visual-archive")}>
-            {x.archiveMedia[locale]}
-          </EditorialLink>
-        </div>
-      </section>
-    </>
+    </EditorialSection>
   );
+}
+
+export function HomeFestivalFootage({ locale }: { locale: Locale }) {
+  return <section className="archive-promo v8-festival-footage" id="beyond-the-screen">
+    {cinematicReview ? <DocumentaryExcerpt clip="discussion" locale={locale} /> : <ArchiveTrailer locale={locale} />}
+    <div>
+      <h2>{l("Beyond the Screen", "Oltre lo schermo", "Jenseits der Leinwand")[locale]}</h2>
+      <p>{x.archiveIntro[locale]}</p>
+      <EditorialLink href={link(locale, "archive")}>{x.archiveMedia[locale]}</EditorialLink>
+    </div>
+  </section>;
 }

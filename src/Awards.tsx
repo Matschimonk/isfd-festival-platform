@@ -1,15 +1,19 @@
+import { photoReviewEnabled, ReviewPhoto } from "./ReviewPhoto";
 import { ArrowUpRight } from "lucide-react";
 import { ArchiveFilmVisual, ArchiveVisual } from "./ArchiveVisuals";
 import archiveMedia from "./archive-media.json";
 import { l, visible, type Festival, type Locale } from "./content";
+import { taxiDriversAward } from "./copy";
 import { link } from "./routes";
+import { CeremonyCinema } from "./CinematicMedia";
+import { TrophyReveal } from "./TrophyReveal";
 
 const copy = {
   trophy: l("The Award", "Il premio", "Der Preis"),
-  sculpture: l("The golden TaxiDrivers Cameraman trophy", "La statuetta dorata del Cameraman di TaxiDrivers", "Die goldene TaxiDrivers-Kameramann-Trophäe"),
+  sculpture: l("Gold cameraman-shaped TaxiDrivers Award statuette", "Statuetta dorata del TaxiDrivers Award a forma di operatore cinematografico", "Goldene Statuette des TaxiDrivers Award in Form eines Kameramanns"),
   makers: l("Trophy created by", "Statuetta realizzata da", "Trophäe gestaltet von"),
-  photo: l("Frame from the official festival trailer", "Fotogramma dal trailer ufficiale del festival", "Standbild aus dem offiziellen Festivaltrailer"),
   winners: l("Winners 2026", "Vincitori 2026", "Preisträger 2026"),
+  winnersIntro: l("The first edition’s competition awards were presented at ACUD Kino.", "I premi della prima edizione sono stati assegnati all’ACUD Kino.", "Die Wettbewerbspreise der ersten Ausgabe wurden im ACUD Kino verliehen."),
   jury: l("The Jury", "La giuria", "Die Jury"),
   special: l("Special recognitions", "Riconoscimenti speciali", "Besondere Ehrungen"),
   founder: l("Founder’s Edition", "Edizione inaugurale", "Gründungsausgabe"),
@@ -51,6 +55,7 @@ const recognitions = [
   { person: "Antonio Bannò", role: copy.guest },
   { person: "Sara Serraiocco", role: copy.guest },
 ];
+const photoCredit = l("Photo", "Foto", "Foto");
 
 export function Awards({ data, locale }: { data: Festival; locale: Locale }) {
   const winners = competition.flatMap((id) => {
@@ -59,32 +64,33 @@ export function Awards({ data, locale }: { data: Festival; locale: Locale }) {
   });
   return (
     <div className="awards-page">
-      <section className="awards-hero" aria-labelledby="award-object">
+      <section className="awards-hero v8-awards-cinema" aria-labelledby="award-object">
         <div>
           <p className="eyebrow">Italy Short Film Days Berlin 2026</p>
           <h2 id="award-object">{copy.trophy[locale]}</h2>
-          <p>TaxiDrivers Cameraman</p>
+          <p>{taxiDriversAward}</p>
           <p className="awards-credit">{copy.makers[locale]} Kevin Anthony Lavandero &amp; Glenn Beekhof.</p>
+          <a className="editorial-link awards-winners-jump" href="#winners-2026">{copy.winners[locale]} <ArrowUpRight size={16} aria-hidden="true" /></a>
         </div>
-        <figure>
-          <img src="/images/v59/archive-trophy.webp" width={960} height={540}
-            alt={copy.sculpture[locale]} decoding="async" fetchPriority="high" />
-          <figcaption>{copy.photo[locale]} · ISFD / TaxiDrivers</figcaption>
-        </figure>
+        <TrophyReveal locale={locale} alt={copy.sculpture[locale]} />
       </section>
       <section className="awards-section" id="winners-2026" aria-labelledby="awards-winners">
-        <h2 id="awards-winners">{copy.winners[locale]}</h2>
+        <div className="v8-winners-intro" data-photo={photoReviewEnabled}>
+          <div>
+            <p className="eyebrow">{copy.founder[locale]}</p>
+            <h2 id="awards-winners">{copy.winners[locale]}</h2>
+            <p>{copy.winnersIntro[locale]}</p>
+          </div>
+          {photoReviewEnabled && <ReviewPhoto photo="award" locale={locale} />}
+        </div>
         <ul className="awards-grid">
           {winners.map((award) => {
             const film = data.films.find((item) => item.id === award.filmId && visible(item));
-            const portrait = archiveMedia.portraits.find(({ name }) => name === award.recipient);
             return (
               <li key={award.id}>
                 {film && <ArchiveFilmVisual film={film} locale={locale} sizes="(max-width: 700px) 90vw, 42vw" />}
                 <h3>{award.title[locale]}</h3>
                 <div className="award-winner">
-                  {portrait && <ArchiveVisual asset={portrait.asset} alt={award.recipient}
-                    credit={portrait.credit || copy.courtesy[locale]} sizes="100px" />}
                   <p>{award.recipient}</p>
                 </div>
                 {film && <a className="editorial-link" href={link(locale, "films", film.id)}>{film.title} <ArrowUpRight size={16} aria-hidden="true" /></a>}
@@ -97,7 +103,9 @@ export function Awards({ data, locale }: { data: Festival; locale: Locale }) {
           {recognitions.map(({ person, role }) => {
             const portrait = archiveMedia.portraits.find(({ name }) => name === person);
             return <li key={person}>
-              {portrait && <ArchiveVisual asset={portrait.asset} alt={person} credit={portrait.credit || copy.courtesy[locale]} sizes="(max-width: 700px) 90vw, 28vw" />}
+              {portrait && <ArchiveVisual asset={portrait.asset} alt={person}
+                credit={portrait.credit ? `${photoCredit[locale]}: ${portrait.credit}` : copy.courtesy[locale]}
+                sizes="(max-width: 700px) 90vw, 28vw" />}
               <p className="eyebrow">{role[locale]}</p>
               <p>{person}</p>
             </li>;
@@ -132,6 +140,9 @@ export function Awards({ data, locale }: { data: Festival; locale: Locale }) {
       <section className="awards-section" id="founders-edition" aria-labelledby="awards-history">
         <h2 id="awards-history">{copy.founder[locale]} · 2026</h2>
         <p>{copy.history[locale]}</p>
+        <div className="v8-ceremony-finale">
+          <CeremonyCinema locale={locale} />
+        </div>
         <div className="awards-links">
           <a className="editorial-link" href="https://www.youtube.com/watch?v=yF3nYCf5JPs">{copy.ceremony[locale]} <ArrowUpRight size={16} aria-hidden="true" /></a>
           <a className="editorial-link" href={link(locale, "archive")}>{copy.archive[locale]} <ArrowUpRight size={16} aria-hidden="true" /></a>
@@ -139,4 +150,20 @@ export function Awards({ data, locale }: { data: Festival; locale: Locale }) {
       </section>
     </div>
   );
+}
+
+export function AwardsPreview({ data, locale }: { data: Festival; locale: Locale }) {
+  const winner = data.awards.find((award) => award.edition === 2026 && award.id === "film" && visible(award));
+  const film = winner && data.films.find((item) => item.id === winner.filmId && visible(item));
+  return <section id="discover-awards" className="v8-awards-preview v8-silver-frame" aria-labelledby="discover-awards-title">
+    <img src="/images/v62/trophy-small.webp" alt={copy.sculpture[locale]} width={480} height={480} loading="lazy" />
+    <div>
+      <p className="eyebrow">ISFD · 2026</p>
+      <h2 id="discover-awards-title">{taxiDriversAward}</h2>
+      {winner && <p>{winner.title[locale]} · {film?.title ?? winner.recipient}</p>}
+      <a className="editorial-link" href={link(locale, "awards") + "#winners-2026"}>
+        {copy.winners[locale]} <ArrowUpRight size={16} aria-hidden="true" />
+      </a>
+    </div>
+  </section>;
 }

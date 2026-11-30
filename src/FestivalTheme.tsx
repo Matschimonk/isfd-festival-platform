@@ -4,17 +4,9 @@ import { l, type Locale } from "./content";
 
 const name = l("Night theme", "Tema notte", "Nachtmodus");
 export function FestivalTheme({ locale }: { locale: Locale }) {
-  const [night, setNight] = useState(true);
+  const [night, setNight] = useState(false);
   useEffect(() => {
-    const query = matchMedia("(prefers-color-scheme: dark)");
-    const update = () =>
-      setNight(
-        (document.documentElement.dataset.festivalTheme ??
-          (query.matches ? "night" : "day")) === "night",
-      );
-    update();
-    query.addEventListener("change", update);
-    return () => query.removeEventListener("change", update);
+    setNight(document.documentElement.dataset.festivalTheme === "night");
   }, []);
   function toggle() {
     const value = night ? "day" : "night";

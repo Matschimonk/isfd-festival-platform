@@ -1,16 +1,44 @@
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Maximize2, Play } from "lucide-react";
 import { l, visible, type EditorialImage, type Festival, type Film, type Locale } from "./content";
+import { ui } from "./copy";
 import { EditorialPicture } from "./EditorialPicture";
 import { CinematicFilmCard, FilmCardComparison, type FilmCardVariant } from "./CinematicFilmCard";
 import { FilmRailCard } from "./FilmRailCard";
 import { link } from "./routes";
+import { playingGodTrailer } from "./TaxiDriversReading";
 import { cinematicExperience, releaseV61 } from "./release-mode";
-import { galleryFilmIds } from "./release-media";
+import { galleryFilmIds, releaseMediaPrefix } from "./release-media";
 import { releasedFilmImage, shortlistedDimensions as reviewDimensions } from "./ArchiveVisuals";
 import { localMedia, previewMedia, MediaDialog, reviewCopy } from "./LocalReview";
 
+import { photoReviewEnabled } from "./ReviewPhoto";
 import { FestivalPreviewPilot } from "./FestivalPreviewPilot";
+
+const selectionImage = {
+  filename: "journal-audience-small.webp",
+  alt: l("Audience seated in a dark cinema", "Pubblico seduto in una sala buia", "Publikum in einem dunklen Kinosaal"),
+  credit: l("2026 festival closing recap · 00:23.30", "Video di chiusura del festival 2026 · 00:23.30", "Festivalrückblick 2026 · 00:23.30"),
+};
+
+export function FilmSelectionHero({ locale }: { locale: Locale }) {
+  const source = photoReviewEnabled ? "/__v8_photo_review/films-audience-1280.webp" : releaseV61 ? releaseMediaPrefix + selectionImage.filename
+    : previewMedia ? localMedia(selectionImage.filename) : undefined;
+  return (
+    <section className="v8-selection-hero" data-artwork={Boolean(source)}
+      aria-labelledby="film-selection-title" aria-describedby="film-selection-status"
+      tabIndex={source ? 0 : undefined}>
+      {source && <img src={source} alt={selectionImage.alt[locale]} width={640} height={360}
+        srcSet={photoReviewEnabled ? "/__v8_photo_review/films-audience-640.webp 640w, /__v8_photo_review/films-audience-1280.webp 1280w, /__v8_photo_review/films-audience-1920.webp 1920w" : undefined}
+        sizes="(max-width: 760px) 94vw, 90vw" fetchPriority="high" decoding="async" />}
+      <div className="v8-selection-copy">
+        <h2 id="film-selection-title">{ui.selection[locale]}</h2>
+        <p id="film-selection-status">{ui.coming[locale]}</p>
+        {source && <p className="v8-selection-credit">{photoReviewEnabled ? "Photo: Andrea Briscoli" : selectionImage.credit[locale]}</p>}
+      </div>
+    </section>
+  );
+}
 
 const copy = {
   title: l(
@@ -23,6 +51,9 @@ const copy = {
     "Tutti i film dell’archivio",
     "Zum vollständigen Filmarchiv",
   ),
+  archiveTitle: l("Explore the 2026 selection", "Esplora la selezione 2026", "Die Filmauswahl 2026 entdecken"),
+  archiveIntro: l("A look back at the films that shaped our inaugural edition.", "Uno sguardo ai film che hanno segnato la prima edizione.", "Ein Rückblick auf die Filme, die unsere erste Festivalausgabe geprägt haben."),
+  fullArchive: l("Explore the 2026 archive", "Esplora l’archivio 2026", "Das Archiv 2026 entdecken"),
   previous: l("Previous films", "Film precedenti", "Vorherige Filme"),
   next: l("Next films", "Film successivi", "Weitere Filme"),
   keyboard: l(
@@ -65,7 +96,9 @@ export function discoveryReviewImage(film: Film, locale: Locale): EditorialImage
   };
 }
 
-function clearedTrailer(trailer: Film["approvedTrailer"]) {
+export function clearedTrailer(film: Film) {
+  const trailer = film.approvedTrailer;
+  if (!trailer && film.edition === 2026 && film.id === "playing-god") return playingGodTrailer;
   if (trailer?.rights !== "approved" || !trailer.credit.trim())
     return undefined;
   try {
@@ -86,10 +119,12 @@ export function FilmDiscovery({
   data,
   locale,
   cinematicPilot = false,
+  filmsPage = false,
 }: {
   data: Festival;
   locale: Locale;
   cinematicPilot?: boolean;
+  filmsPage?: boolean;
 }) {
   const id = useId();
   const track = useRef<HTMLUListElement>(null);
@@ -263,19 +298,20 @@ export function FilmDiscovery({
 
   if (!films.length) return null;
   const archiveLink = (
-    <a className="editorial-link" href={`${link(locale, "archive")}#archive-films`}>
-      {copy.archive[locale]} <ArrowUpRight size={17} aria-hidden="true" />
+    <a className="editorial-link" href={filmsPage ? `${link(locale, "archive")}#archive-films` : `${link(locale, "films")}#genres`}>
+      {(filmsPage ? copy.fullArchive : copy.archive)[locale]} <ArrowUpRight size={17} aria-hidden="true" />
     </a>
   );
   return (
     <section
       className="cinema-rail"
-      id="film-discovery"
+      id={filmsPage ? "archive-film-carousel" : "film-discovery"}
       aria-labelledby={`${id}-title`}
     >
       <div className="cinema-rail-header">
         <div>
-          <h2 ref={revealHeading} id={`${id}-title`}>{copy.title[locale]}</h2>
+          <h2 ref={revealHeading} id={`${id}-title`}>{(filmsPage ? copy.archiveTitle : copy.title)[locale]}</h2>
+          {filmsPage && <p>{copy.archiveIntro[locale]}</p>}
           {previewMedia && <p className="v5-rail-review">{reviewCopy.only[locale]}</p>}
         </div>
         <div className="cinema-rail-controls cinema-interactive">
@@ -299,7 +335,7 @@ export function FilmDiscovery({
           </button>
         </div>
       </div>
-      {variant === "expanded" ? (
+      {variant === "expanded" && !filmsPage ? (
         <div className="film-card-review-controls">
           {comparison && <FilmCardComparison locale={locale} variant={comparison} />}
           {archiveLink}
@@ -385,7 +421,7 @@ export function FilmDiscovery({
               : undefined;
           const still = previewMedia ? reviewDimensions[film.id] : undefined;
 
-          const trailer = clearedTrailer(film.approvedTrailer);
+          const trailer = clearedTrailer(film);
           if (experiment) {
             const reviewImage = discoveryReviewImage(film, locale);
             const image = reviewImage && !releaseV61 ? {
@@ -393,7 +429,7 @@ export function FilmDiscovery({
               credit: `${reviewImage.credit} · ${reviewCopy.credit[locale]}`,
             } : reviewImage ?? poster;
             return <CinematicFilmCard key={film.id} film={film} locale={locale}
-              variant={experiment} image={image} trailer={trailer}
+              variant={experiment} image={image} trailer={trailer} eager={index < selections.length}
               railMoving={experiment === "expanded" && railMoving}
               onFloatingWheel={experiment === "expanded" ? wheelFromPreview : undefined} />;
           }
@@ -502,7 +538,7 @@ export function FilmDiscovery({
           </figure>
         </MediaDialog>
       )}
-      {variant !== "expanded" && archiveLink}
+      {(variant !== "expanded" || filmsPage) && archiveLink}
     </section>
   );
 }

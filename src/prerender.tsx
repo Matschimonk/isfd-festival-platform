@@ -2,16 +2,18 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { renderToString } from "react-dom/server";
 import { App } from "./App";
-import { repository } from "./archive";
+import { repository } from "./repository";
 import { defaultLocale, locales, type Locale } from "./content";
 import {
   link,
+  legacySoftLandingPath,
   origin,
   publishedRoutes,
   resolvePage,
   type Route,
 } from "./routes";
 import { alternates, escapeMarkup, renderHead } from "./seo";
+import { softLandingId } from "./soft-landing";
 
 const output = process.env.VITE_ISFD_DIRECTOR_BUILD === "1"
   ? "docs/review/experience-v5/director-build"
@@ -32,7 +34,7 @@ async function writePage(route: Route, locale: Locale, filename: string) {
     <App data={data} route={route} locale={locale} />,
   );
   const html = template
-    .replace('<html lang="en">', `<html lang="${locale}">`)
+    .replace('<html lang="en" data-festival-theme="day">', `<html lang="${locale}" data-festival-theme="day">`)
     .replace(headMarker, () => renderHead(data, route, locale))
     .replace(rootMarker, () => `<div id="root">${content}</div>`);
   await mkdir(dirname(filename), { recursive: true });
@@ -55,6 +57,9 @@ for (const route of routes) {
       locale,
       join(output, pathname.slice(1), "index.html"),
     );
+    if (route.page === "programme" && route.id === softLandingId) {
+      await writePage(route, locale, join(output, legacySoftLandingPath(locale).slice(1), "index.html"));
+    }
     if (inSitemap)
       entries.push(
         `  <url><loc>${escapeMarkup(origin + pathname)}</loc>${links}</url>`,

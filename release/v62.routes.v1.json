@@ -1,0 +1,1876 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "12b6ceba6f203a5957a67612a1086004f182cc3f",
+  "routes": [
+    {
+      "path": "/de/academy/",
+      "file": "de/academy/index.html",
+      "locale": "de",
+      "sha256": "d4b459ef881b66da33d1d8274d3300bb6a50ed29b13254bd48f69e88646bb92e",
+      "paritySha256": "c1b22e4dbef762c45d62f3ead6f9aa77e991622ccb276fa20e62bbf699dc3195"
+    },
+    {
+      "path": "/de/archive/",
+      "file": "de/archive/index.html",
+      "locale": "de",
+      "sha256": "542da87c23b819db01cefc3dfc1344b33be14b15608b6443ba18cadb8f8a881e",
+      "paritySha256": "e0b4f8b20b22c1dec4e5e2b1ed2c0ef4da19712e1a019b08892c2203371409fb"
+    },
+    {
+      "path": "/de/awards/",
+      "file": "de/awards/index.html",
+      "locale": "de",
+      "sha256": "cf8ca59d5c49e249d6ab18c69e32cc3c6c5907b355f45980323d661e04992049",
+      "paritySha256": "bb2a3b6f9fb369f43cfa8fe38a52d791efee9d46ac108862b7fa58325c3662ac"
+    },
+    {
+      "path": "/de/contact/",
+      "file": "de/contact/index.html",
+      "locale": "de",
+      "sha256": "e1e86b7bd140e0a59da6ef5225b054a90eb3a9d0cd12a3c6ce160a32c6696b4f",
+      "paritySha256": "49ee35212ccd19f0e62d354ca11235776b73f6b87153f70118c9dae637eed0f8"
+    },
+    {
+      "path": "/de/festival/",
+      "file": "de/festival/index.html",
+      "locale": "de",
+      "sha256": "0cbfcf3d44a4935013e6028fba3c49a751b4c63871eacfb0777077fd1ac8e07c",
+      "paritySha256": "97a8ef7a0e64817888536a6fe01e784a06b60362e51091f1ebe4dacba2deff72"
+    },
+    {
+      "path": "/de/films/1799-diario/",
+      "file": "de/films/1799-diario/index.html",
+      "locale": "de",
+      "sha256": "c53a7881351d8f23fad13fa40e3492a68a7abb97362cdc30201f0542e0d4203e",
+      "paritySha256": "438b20d945c168e40dfde7b5d0a28611b2d64a20691c240960a7bcba5d8a7fc5"
+    },
+    {
+      "path": "/de/films/a-domani/",
+      "file": "de/films/a-domani/index.html",
+      "locale": "de",
+      "sha256": "8f0d711529d316051a18aa84dd40025dc639d1691d692398eb166958d634db77",
+      "paritySha256": "36d19677113b2718346c7e6f1bb1a84930ad34c15bc3e0516ed7fabe4bbc9bfb"
+    },
+    {
+      "path": "/de/films/afternoon-call/",
+      "file": "de/films/afternoon-call/index.html",
+      "locale": "de",
+      "sha256": "6711bf2f52e8bf23d7d94adfa99efd8883524940da58aea2fd30946c8a31a394",
+      "paritySha256": "106ce5b36c290c1328a8efeb34c35dd6f20735ca45f60268535025f2bea28f27"
+    },
+    {
+      "path": "/de/films/anime-vive/",
+      "file": "de/films/anime-vive/index.html",
+      "locale": "de",
+      "sha256": "6f1246c9ccd72e5ed43129a2770377660017a94e3b248a757eceab7915eb0630",
+      "paritySha256": "1b53705bd786fbfadb4fbbe5971e3b95142803067deb2b29d2642e4a90e72caa"
+    },
+    {
+      "path": "/de/films/aspis/",
+      "file": "de/films/aspis/index.html",
+      "locale": "de",
+      "sha256": "651e17f806efd1fddf974fca6319752040b34fcfccc751a9dfc358a60d05a29f",
+      "paritySha256": "7d6e3cb142feee727a8507f71b3dbf2059aa2728cea67a09f088a580d69d7e3c"
+    },
+    {
+      "path": "/de/films/bellissima/",
+      "file": "de/films/bellissima/index.html",
+      "locale": "de",
+      "sha256": "26786bb0c0e866c73a8f3a3fb7cd248e8e04c69e946f525ee820cc12d7257eac",
+      "paritySha256": "31076ce26d1f18778d200bd060089c23014f631b45f151eb74a730ebd7ead651"
+    },
+    {
+      "path": "/de/films/cane-gatto/",
+      "file": "de/films/cane-gatto/index.html",
+      "locale": "de",
+      "sha256": "d3ed9e6c020e320bf4f442c95d42aa011b85ed9b0a4fb4a45314a19bd9353d2b",
+      "paritySha256": "7e227f4b252377d67b1b3834604523e153623faaf1d43a558d8a10ceb8dbb112"
+    },
+    {
+      "path": "/de/films/ciao-varsavia/",
+      "file": "de/films/ciao-varsavia/index.html",
+      "locale": "de",
+      "sha256": "4605c1e92977f9c403ee7749dda0ce8f66f16a030d3615197c6e36af661ba82a",
+      "paritySha256": "cdb0ef80147ba8586e50d2fa747fb1d6033e1b4ef8ddc8c28aefb4031da44a72"
+    },
+    {
+      "path": "/de/films/confessione/",
+      "file": "de/films/confessione/index.html",
+      "locale": "de",
+      "sha256": "a9434217bd8d138e1e17f72476f847c092b4e018f08f49307710894527d91134",
+      "paritySha256": "28a342b56c342bf0994c4e9cb96df78555feeb3b984cc48f3d5e1952aba15d97"
+    },
+    {
+      "path": "/de/films/domenica/",
+      "file": "de/films/domenica/index.html",
+      "locale": "de",
+      "sha256": "e792c883a9e0e18adf31099c3e4cfd896a87bc793d0f85441285f5008507c363",
+      "paritySha256": "edbe030a6040b49e2152514e2a2b463429bc20a622515b7ef57863ebfc9636e2"
+    },
+    {
+      "path": "/de/films/fantasmi/",
+      "file": "de/films/fantasmi/index.html",
+      "locale": "de",
+      "sha256": "87f89272171b04aaf19361b29e4508786f3f3d3c91d35173fc3e2c2dddfa3e94",
+      "paritySha256": "014b9646bfb524ec4e6cbc97e762c2d59ac3ad4169a49507fff8d48b6f2e0041"
+    },
+    {
+      "path": "/de/films/fiji/",
+      "file": "de/films/fiji/index.html",
+      "locale": "de",
+      "sha256": "aee1a91b7b86c3600bf1c124b36722f8b97d75a212b81ab11d1d63fdfc8bda86",
+      "paritySha256": "00938a5598550cf1d9ee41fc68c9070a83e3ee00bfcffb82107e86fad9bf1c1b"
+    },
+    {
+      "path": "/de/films/fiori/",
+      "file": "de/films/fiori/index.html",
+      "locale": "de",
+      "sha256": "30b87e4b91e1eba8d0ce2a4189369f857c3dbd59ac95ef4770375b1667aa2531",
+      "paritySha256": "76a82d1f52887731b92d6895a92dacddf04257a6fabac5a9a0c955105b2d4404"
+    },
+    {
+      "path": "/de/films/",
+      "file": "de/films/index.html",
+      "locale": "de",
+      "sha256": "53a478f7998e4f1ce733700ba9efdf34bef22907311f2fcbe883e61427eecfeb",
+      "paritySha256": "f0e9efe935315bc587b2eb8a5623566df5ec7af1b4f7b0d71d3d85ff33397de8"
+    },
+    {
+      "path": "/de/films/juggernaut/",
+      "file": "de/films/juggernaut/index.html",
+      "locale": "de",
+      "sha256": "bd11f9662fe73124f297755a2a72514b7872ee49bfdfa72d1820c29307c28776",
+      "paritySha256": "5b91ae73ac207b1d7c2f58e3b48c2ac54a6150c366e036fd37e77c723b226b86"
+    },
+    {
+      "path": "/de/films/maestrale/",
+      "file": "de/films/maestrale/index.html",
+      "locale": "de",
+      "sha256": "52fc660190cb841aa251b4481b9a7053cfdeb0641aeed69a870f148a5d626590",
+      "paritySha256": "98009146a0554d2272eab9fa1b1a2fafb11507024bb81625165125755f500c26"
+    },
+    {
+      "path": "/de/films/majoneze/",
+      "file": "de/films/majoneze/index.html",
+      "locale": "de",
+      "sha256": "20bd49084c56fdab7fccd0a3c7774aeec9b9585f7c5645da84f5bc8d98f12818",
+      "paritySha256": "309eb2f5d6f6896b0a1033c8a497e05093b7f4dafde7e66bdc6da909b561d6e0"
+    },
+    {
+      "path": "/de/films/marcello/",
+      "file": "de/films/marcello/index.html",
+      "locale": "de",
+      "sha256": "ffce20e44611f7a3f7351625d4ebf47f2b27dac3cfe3fabb66b0909bbbaec554",
+      "paritySha256": "5ed9a848de21885874f5bcdb5cd46cf7111b25273bb4adf3864faea03dbe81d3"
+    },
+    {
+      "path": "/de/films/marina/",
+      "file": "de/films/marina/index.html",
+      "locale": "de",
+      "sha256": "e17483e5da4514c26056a78d4f5e268e4ab58e568d6b30a05cd9055fe89f9965",
+      "paritySha256": "b731a462163261216575ce646fb2ee2d2e65eaae40082bb6b81f584b34fbcb98"
+    },
+    {
+      "path": "/de/films/matilde/",
+      "file": "de/films/matilde/index.html",
+      "locale": "de",
+      "sha256": "4cf17ce1273b1d56a770014c673569a0beda8ee0167bb8d91124a5e18ed9a394",
+      "paritySha256": "da86bd4097791c9f3e8dbab5a36d09cf8cbedcac1205a8c9d2d7f91f21a05661"
+    },
+    {
+      "path": "/de/films/mur-du-son/",
+      "file": "de/films/mur-du-son/index.html",
+      "locale": "de",
+      "sha256": "b5acbc90dba5254d5f916d0a0fbb104afb5022986bbb60f093e76c6d0d244a62",
+      "paritySha256": "be27ecfe0a299df587f443d602666155ba60136553416862edfb47f32b14e5c2"
+    },
+    {
+      "path": "/de/films/niente/",
+      "file": "de/films/niente/index.html",
+      "locale": "de",
+      "sha256": "f63e623b153c4f2d9cf3e2f895bfc4c6559773f7a7de5223c714e5db6912d684",
+      "paritySha256": "147ce062f1f17821d4901f78f17430bb95fb44f1b8fc092bc59f1f5c0c7fb68a"
+    },
+    {
+      "path": "/de/films/parru/",
+      "file": "de/films/parru/index.html",
+      "locale": "de",
+      "sha256": "2da9c5643cc3907d164a520d5fa0f79afa9a6e1086cc9e22311a4e613a05e17d",
+      "paritySha256": "280aadae8aba126ca7a0b39d1f1bbaffbe2251321a45a67273209407d3023736"
+    },
+    {
+      "path": "/de/films/piantone/",
+      "file": "de/films/piantone/index.html",
+      "locale": "de",
+      "sha256": "6dea13eb0c7f8ffab3ccec81e34d94e2d53ca054b936c34749a502f928e19a91",
+      "paritySha256": "3cf75cda751388256a9f9e25d7fe6e0aa3532704813f5b343fb1ca954f95c0be"
+    },
+    {
+      "path": "/de/films/pinocchio/",
+      "file": "de/films/pinocchio/index.html",
+      "locale": "de",
+      "sha256": "3c92de2fba3e8712f6c40e385af0c08590fbbbf42047522a0bf3af7d6de17f7f",
+      "paritySha256": "e1f2e10cc6500fac701ebef2a445b47c6f5073968db6d067733b60ce2a250dc3"
+    },
+    {
+      "path": "/de/films/playing-god/",
+      "file": "de/films/playing-god/index.html",
+      "locale": "de",
+      "sha256": "4a5ca05faa88e6d89015e3355fdb91e4298a3e62f7523835fdfaa4c5615000f9",
+      "paritySha256": "092f6467a98a761f5c6e79f87ac99fa3b7af9fbcf586dfbb2d39052d42a8bf80"
+    },
+    {
+      "path": "/de/films/plutone/",
+      "file": "de/films/plutone/index.html",
+      "locale": "de",
+      "sha256": "72576d68e37291258ed521e3cd3a17a0f5f801dfe7c5d635d2cb4e7d14381690",
+      "paritySha256": "0f3d1ce825a9bcb28720ee5c12a4d5961f924bc9fccb469bf49b43c25f8542e3"
+    },
+    {
+      "path": "/de/films/quand-tu-dors/",
+      "file": "de/films/quand-tu-dors/index.html",
+      "locale": "de",
+      "sha256": "f8b87e576f5179d83f14a6a4dafd38c0409b5f641ca0630ba8a2aee23c1ee617",
+      "paritySha256": "7a8178220662afa6e414e70f82d6a50b67348cb0faa9fa71a446816091d70ef5"
+    },
+    {
+      "path": "/de/films/randaghi/",
+      "file": "de/films/randaghi/index.html",
+      "locale": "de",
+      "sha256": "bfcf3eefab097bacf2f7c09cb0b80dd1c6c93be9fbc16c04f75616c35609828a",
+      "paritySha256": "2f1d9c3c3c252fac5790d872b63bc9b36c1d3ddce5c475fe307855814c1d26a5"
+    },
+    {
+      "path": "/de/films/tempi/",
+      "file": "de/films/tempi/index.html",
+      "locale": "de",
+      "sha256": "a7ea713bd3a6ffee5530bcca17954bd1ab67131fb8c69a8b131850c7afcbab94",
+      "paritySha256": "d0a6aa3c43c64d6bd3cfecd115ad1139dcea8d80f806b0fa562c3cb0cf79724d"
+    },
+    {
+      "path": "/de/films/teresina/",
+      "file": "de/films/teresina/index.html",
+      "locale": "de",
+      "sha256": "dfa9c6f95bb37db0f567c88fb45e683e1545cd2d8855105f2de5be000634fbf9",
+      "paritySha256": "9bda33271603ec0bf2022e3b7283308a4848a651396ab0c3d82f49d71c9c0907"
+    },
+    {
+      "path": "/de/",
+      "file": "de/index.html",
+      "locale": "de",
+      "sha256": "55a8f32d76d2fc97b27530df895b235c0529e8bf8422f2caa852ff0187fc296b",
+      "paritySha256": "f3d29a1ea99ed3db432fecdd3f48c6b8a4f67a9df587ca8d3733e6299b5abd48"
+    },
+    {
+      "path": "/de/journal/after-the-lights/",
+      "file": "de/journal/after-the-lights/index.html",
+      "locale": "de",
+      "sha256": "93fa4b66e028568d06d00748c27fd536970b6177c53c27e507511c4a75d04014",
+      "paritySha256": "1c68042902ecabed0effa138b428145f3b45e579b07d4bb246e00b62d34b3dc5"
+    },
+    {
+      "path": "/de/journal/before-the-first-question/",
+      "file": "de/journal/before-the-first-question/index.html",
+      "locale": "de",
+      "sha256": "7104b5ce1c701094fffc987ee1430d855d6f86415f310cee93a9cc7176073a90",
+      "paritySha256": "ec1bb31bc8067b30b9a1affdeb87d9817901b632e09a8862064a368b9c333613"
+    },
+    {
+      "path": "/de/journal/",
+      "file": "de/journal/index.html",
+      "locale": "de",
+      "sha256": "1683902fffef9615ddcfbad742a80121ce05c0b01558d84cc7ffa8e50030e624",
+      "paritySha256": "25ad76f83e035f25b27cf62cd77d73dae16fd0169ce9aa232555d3cab7d0b46a"
+    },
+    {
+      "path": "/de/journal/short-is-a-form/",
+      "file": "de/journal/short-is-a-form/index.html",
+      "locale": "de",
+      "sha256": "adf8696b975f32967c3d38f8fcffd3617ef1027f293d0d73493d47521b333d5f",
+      "paritySha256": "e366f2f82704b29fcadbf2f4eede304d17db3d69a6acc6fcf24780f5cbadcbc3"
+    },
+    {
+      "path": "/de/journal/what-the-cut-leaves-out/",
+      "file": "de/journal/what-the-cut-leaves-out/index.html",
+      "locale": "de",
+      "sha256": "b7c5451c1e6fbf7a351190f457a2f9d5f27d85b497ab0b558c29b496b21bf161",
+      "paritySha256": "f0f1241d8322c9474d40f54f0485f87926dc86da96918ee3b52fa311a3e57c26"
+    },
+    {
+      "path": "/de/media/ciao/",
+      "file": "de/media/ciao/index.html",
+      "locale": "de",
+      "sha256": "4c95a228684ba5acb75a5dec055362bdd4c29b6521cedec270f80cc7c1156606",
+      "paritySha256": "79e553428e54386f7aa074fd8ab6d26e8dcd8f4b0805649e7205af75ad113b2d"
+    },
+    {
+      "path": "/de/media/",
+      "file": "de/media/index.html",
+      "locale": "de",
+      "sha256": "e2b5fb93f810721ea17d20979dea84936bd7676591815b62ec001a0b5d133392",
+      "paritySha256": "67e90422fccb5d1e1f6fbab27ef2e6002947b946f783e6030445396d20da9681"
+    },
+    {
+      "path": "/de/media/programme/",
+      "file": "de/media/programme/index.html",
+      "locale": "de",
+      "sha256": "ec191c80a2ea92d77183e7c904a824d5613ef49a7215c60013f5f5d2b4106e33",
+      "paritySha256": "40601a9e196ea650f2438ab797aa857f36ab9ecb9b3f869b79f071ba23f84afe"
+    },
+    {
+      "path": "/de/media/retrospective/",
+      "file": "de/media/retrospective/index.html",
+      "locale": "de",
+      "sha256": "494806a67dd8dc521e1181dd99eda4e0f4281092686bba3b7a2e93edd8ecdad7",
+      "paritySha256": "59d384778f72037b29512cb8ef2b9d91c5000f785cf8ac7f45b6096cbf7884fe"
+    },
+    {
+      "path": "/de/newsletter/",
+      "file": "de/newsletter/index.html",
+      "locale": "de",
+      "sha256": "3eb2e56c017f620fd5392ce955aafbdaca8cefdd8c48b1f357ed05084f06c409",
+      "paritySha256": "75453169ca6ef4b6d99f001da6916c77b2894da26b943718fd53f3b6ec7513f6"
+    },
+    {
+      "path": "/de/partners/",
+      "file": "de/partners/index.html",
+      "locale": "de",
+      "sha256": "91732d03cc29202f5e915d014da40eca22b0684d1d670b22bdf96a1aaff6a66c",
+      "paritySha256": "47d1162d760a2ad6fc6914f67e446cdf254168bb8d0f505218534ec6a8159d54"
+    },
+    {
+      "path": "/de/programme/actor-talks/",
+      "file": "de/programme/actor-talks/index.html",
+      "locale": "de",
+      "sha256": "a3f66dd3a5d88575b8649f07c1ed1203fdc7f728d85c860ef3203218519af564",
+      "paritySha256": "a98ba6bc8d2aa847cb74f412b724b10bba317394c3c212999eecc50f2157c5bc"
+    },
+    {
+      "path": "/de/programme/afterparty/",
+      "file": "de/programme/afterparty/index.html",
+      "locale": "de",
+      "sha256": "e81492ed456c8fff19b944e77b64504243a2a5783ab269598b9b8ff1e828b0e5",
+      "paritySha256": "9e44592ed7afa7f7fa6888de2f7fcd72a6efbb5f661a267a9ad501130afd379d"
+    },
+    {
+      "path": "/de/programme/brunch/",
+      "file": "de/programme/brunch/index.html",
+      "locale": "de",
+      "sha256": "741ded929b7f1a1af87f7d2cbb4d3f8f2f1f5494d8c1b5541ffbaeab8a9cc0ba",
+      "paritySha256": "561aff80f650571d97adda722d03985092c5108dc1aeb023d6d0dee1656a0228"
+    },
+    {
+      "path": "/de/programme/contributors/",
+      "file": "de/programme/contributors/index.html",
+      "locale": "de",
+      "sha256": "7c09861c6603195c7cc6feba95ff760cdc3bc66f9ee5699268145e99d5df84ef",
+      "paritySha256": "166cdc671187850f8fba51e6bbf89960b5565be38c7930bae55758473a9719f3"
+    },
+    {
+      "path": "/de/programme/director-talks/",
+      "file": "de/programme/director-talks/index.html",
+      "locale": "de",
+      "sha256": "963e6cd3eb0dfe43a1e6266c0b65be66ac6d467af85360da4823b8e8658d9d18",
+      "paritySha256": "ca18abe73ced0290c3fe6e755d61777ab9478a54570a239931c156875c786156"
+    },
+    {
+      "path": "/de/programme/film-education/",
+      "file": "de/programme/film-education/index.html",
+      "locale": "de",
+      "sha256": "94f883aafe90d60f53f2d756c0efd70973ede6b780a83ff5860b4f0ce1ba08a7",
+      "paritySha256": "b8264ec0dfc3100a1fdba760c6937d7f37b35ce715bcb7a2dc9f7ceaf21f9b21"
+    },
+    {
+      "path": "/de/programme/fri-day/",
+      "file": "de/programme/fri-day/index.html",
+      "locale": "de",
+      "sha256": "d352d964a69a08b5d4bacc61ff4495987e69ddba31b3bba9ed70e562c0d411a8",
+      "paritySha256": "2787b5ed68f6655d89e7bc321dfbbe151a6ed59c151f4e0d920feb78121a9541"
+    },
+    {
+      "path": "/de/programme/fri-guests/",
+      "file": "de/programme/fri-guests/index.html",
+      "locale": "de",
+      "sha256": "2ad2050b2e0e4911b6d9cba51cdccca80fa4b4e6aefa309a676f566546464d2c",
+      "paritySha256": "82f0858a9f7a33fc533e2bb012d56f3514eecc48eb742014dd0fd0504249f836"
+    },
+    {
+      "path": "/de/programme/fri-night/",
+      "file": "de/programme/fri-night/index.html",
+      "locale": "de",
+      "sha256": "379c0a447bf46acc7452b890285674885735f9188238efe34ab06e990a2ef568",
+      "paritySha256": "ffbab1c8f6f853aaa73aa1a812e66283b7d54649f4b3234e88d942d1c163fef5"
+    },
+    {
+      "path": "/de/programme/",
+      "file": "de/programme/index.html",
+      "locale": "de",
+      "sha256": "a88ea8edd9d65b9d42262179ec472088898fc1ddf7f89c8929509c4d1e87605a",
+      "paritySha256": "8ee92400650ff0f73092f756d4080a62b94825ced66069e1aa6cd7c113b8acd7"
+    },
+    {
+      "path": "/de/programme/industry-interviews/",
+      "file": "de/programme/industry-interviews/index.html",
+      "locale": "de",
+      "sha256": "06b539f4431e637ed25864811f337c05a3b033c1ee4667842c7fa9abd6b01009",
+      "paritySha256": "c01773adb0395a0093778be5b9b90fa06e55d2b02346d0b308585f3861da8d6d"
+    },
+    {
+      "path": "/de/programme/industry-networking/",
+      "file": "de/programme/industry-networking/index.html",
+      "locale": "de",
+      "sha256": "1e1f7b6bee1f2a1f224c1d03122fe2d8349d07893367595326ae777a30e19618",
+      "paritySha256": "72bbe71618fb5637c72fa461026e46e1ddd54db06ced8b74e209cd5d9f30fb44"
+    },
+    {
+      "path": "/de/programme/masterclasses/",
+      "file": "de/programme/masterclasses/index.html",
+      "locale": "de",
+      "sha256": "edeb012c634436033cc9d00794ae9cff2a0eedadc4a02c35e7bd3a149734bd3e",
+      "paritySha256": "99360e6d86190f2725995d20b0f100ff1cf776c55f5b997d7a55781b9be0eb47"
+    },
+    {
+      "path": "/de/programme/opening/",
+      "file": "de/programme/opening/index.html",
+      "locale": "de",
+      "sha256": "35fc5129a6b4d58563877f3dcff0112d1f3604dfb1bd792a1216234ac92d2421",
+      "paritySha256": "3e6f85fb511f809034316a0ffaa0fd5f6b24efb4f9ee0be1d9f5767863cde4aa"
+    },
+    {
+      "path": "/de/programme/partners/",
+      "file": "de/programme/partners/index.html",
+      "locale": "de",
+      "sha256": "1e5f3b326be7b4e00e55fbc1e0205427a0cc1250a18288e111b60dd314e0b1c2",
+      "paritySha256": "803d658982a40e9465a576b910dd6f3f2199a9bf9a08d4b179aaeeb3245c060b"
+    },
+    {
+      "path": "/de/programme/podcast-studio/",
+      "file": "de/programme/podcast-studio/index.html",
+      "locale": "de",
+      "sha256": "ce164cb872c1ed0f8d5ad567969062de173e9da22ce1222e2baa8f596837be74",
+      "paritySha256": "28cb4947dad136181fe976df343afa84bdb40c93388e421aac484c1074c02568"
+    },
+    {
+      "path": "/de/programme/premiere/",
+      "file": "de/programme/premiere/index.html",
+      "locale": "de",
+      "sha256": "2c96d7e7a9086fb71d53284b90120b18c323bbab90120e919b1906193797682e",
+      "paritySha256": "d5f1de1ae849565fc5ff4e7a603867da6395d2a4f14b8ac38e4a3330fc607bb9"
+    },
+    {
+      "path": "/de/programme/press-conference/",
+      "file": "de/programme/press-conference/index.html",
+      "locale": "de",
+      "sha256": "aa2256ec872f0deb11b9e565eb0de0ba8b9b8675156bcea66fa577ca8ae8b799",
+      "paritySha256": "b0160bfe9062fbefe1e638dcb7bbdf6898856e775a51e5c8158a8534c0cb1d15"
+    },
+    {
+      "path": "/de/programme/press-interviews/",
+      "file": "de/programme/press-interviews/index.html",
+      "locale": "de",
+      "sha256": "1c5c1ac50c984ac763a8ee5bd79eb0029fc8c00a0df946b9fbc018ea1a3e392b",
+      "paritySha256": "36d6e71bee0658102f9ea853d16f0f04d0c9b72b9278918426ad750399f8c2f8"
+    },
+    {
+      "path": "/de/programme/sat-day/",
+      "file": "de/programme/sat-day/index.html",
+      "locale": "de",
+      "sha256": "b9b1d8ed6d766ba29b967ce3bb6c98aa845cd0f195ba7e89e8d893a495bed3d4",
+      "paritySha256": "4ac98457e44c2f978523b8e35e7c0b611f2bb7f8a4560a74863bad8cfdce0bdd"
+    },
+    {
+      "path": "/de/programme/sat-night/",
+      "file": "de/programme/sat-night/index.html",
+      "locale": "de",
+      "sha256": "02d6a783f113c42c39429249e8430e518c7201c6ace6c864197d9f223c96b3e0",
+      "paritySha256": "83c2666799179fb6244a747e1f76daa38e54736cc4ffc196db5a0f7aa61a0e31"
+    },
+    {
+      "path": "/de/programme/school-films/",
+      "file": "de/programme/school-films/index.html",
+      "locale": "de",
+      "sha256": "8333302581118b25d3f8b66098a15d3b544bcba67cb664de8e3bcb891588ee1f",
+      "paritySha256": "0d1469ea1948e2422ffc6816dd2cd9eee0b63d95288511df1c7dd39a3e64d5b5"
+    },
+    {
+      "path": "/de/programme/school-guests/",
+      "file": "de/programme/school-guests/index.html",
+      "locale": "de",
+      "sha256": "624c964729c4079f4af0e55cb0d15534ade635a71dec146da60ce4b461d9d904",
+      "paritySha256": "61bef0342f20d48cc35434fb2e732fc6e56e6df8ecec299c76ac83ad4f008747"
+    },
+    {
+      "path": "/de/programme/selection/",
+      "file": "de/programme/selection/index.html",
+      "locale": "de",
+      "sha256": "b4ea9abb157d13e0720bfb65a1bc2d33198d6835e4375241bd3e92876b68198c",
+      "paritySha256": "f611ee23bca8b07f5a00703a92cf4fcf02c076e0872e3ee47442b3262aeb3a7f"
+    },
+    {
+      "path": "/de/programme/social/",
+      "file": "de/programme/social/index.html",
+      "locale": "de",
+      "sha256": "23ba5d7f61066a5f936bf9ba112528c3fe8694a0d0ce8a03012f8019e6c5b461",
+      "paritySha256": "0116eb31d955b948d4638f0e0bc38f80d07c4c7ce737a022864157b71d455ccf"
+    },
+    {
+      "path": "/de/programme/student-discussions/",
+      "file": "de/programme/student-discussions/index.html",
+      "locale": "de",
+      "sha256": "f18c9f8352919db8c7627ad2b57005b15eff6d363b0573d377dedca08946fd32",
+      "paritySha256": "149f284205a63df450ca51f3d39b5c1d3957b5151345b50b1835c77de195d15c"
+    },
+    {
+      "path": "/de/programme/taxidrivers-exhibition/",
+      "file": "de/programme/taxidrivers-exhibition/index.html",
+      "locale": "de",
+      "sha256": "7c031867953ba228dbc6085fd4d6a94ac8f5e7c37a5cc60a3731609798ebb744",
+      "paritySha256": "a03e6a3724a88d1de3807e434d6cb71e11be9cd9315d727fde1ef702aef7d74c"
+    },
+    {
+      "path": "/de/programme/thu-day/",
+      "file": "de/programme/thu-day/index.html",
+      "locale": "de",
+      "sha256": "c211e86199af45bd7c29cfb88e6b3de15953813888292d8995226561aff755a3",
+      "paritySha256": "c696d375b6a734dfff0e4ec7f4852106e2659def32f9d3dcd82688b4a4d9fccb"
+    },
+    {
+      "path": "/de/programme/thu-night/",
+      "file": "de/programme/thu-night/index.html",
+      "locale": "de",
+      "sha256": "32caf315cadcad19e6d4e39754861b4928ecb3d46235561478dcf661d98b9d1b",
+      "paritySha256": "4051c920161f6c8a8d185d9ef86650cf4b579384e688a4868c75a9c71e793c9e"
+    },
+    {
+      "path": "/de/programme/thu-qa/",
+      "file": "de/programme/thu-qa/index.html",
+      "locale": "de",
+      "sha256": "4c536847f42d13c44ac527dd6768ad9b4bf56fdb4169db9812579ea6a00815c8",
+      "paritySha256": "acdaf0ca3ab02433241c643b92bcea5a6ad1ff78e030783e34b22cde6f853f61"
+    },
+    {
+      "path": "/de/programme/workshops/",
+      "file": "de/programme/workshops/index.html",
+      "locale": "de",
+      "sha256": "242ed373e6c83f9839713af8078b227a729efb30d3105abd12501e100349ad4e",
+      "paritySha256": "ca1f8301a6f0704401179305917f5d1dc4163f8698e750c8d8c12af0b15e6c65"
+    },
+    {
+      "path": "/de/programme/wrap/",
+      "file": "de/programme/wrap/index.html",
+      "locale": "de",
+      "sha256": "ff2569440a8cba3e85d0822d5f0830e4f405d86a71dd23f65649c90d035ad3eb",
+      "paritySha256": "065e7a782598bb177373fca6c827039ac75129ad671bd785f6d93a00ad102dc9"
+    },
+    {
+      "path": "/de/programme/young-workshops/",
+      "file": "de/programme/young-workshops/index.html",
+      "locale": "de",
+      "sha256": "37c2ec51495650d373a2d426e0d7eef87df2af29a69131bcff3e07eb84c20a17",
+      "paritySha256": "7f3cd1075b9890edd4ee0c5f4695ede29bc513774c6d2b51b9f272a65077322a"
+    },
+    {
+      "path": "/de/tickets/",
+      "file": "de/tickets/index.html",
+      "locale": "de",
+      "sha256": "1a1e42061eeb8a152844d481b77e9ab920703b151b779a476d8e493ce5a7aadd",
+      "paritySha256": "d74059d657f4b83d012923ac1067da7e9fe929d1e2943da39c94b3779bc7dc32"
+    },
+    {
+      "path": "/de/venues/acud/",
+      "file": "de/venues/acud/index.html",
+      "locale": "de",
+      "sha256": "4510357368cbd3fa0a0cd4e8b9ce624b74138d975006d847cc388679bd2f3f25",
+      "paritySha256": "a5e027593b899e8095ba97d0a6eadb36f414e866941f2dab2b52a5304ecf1862"
+    },
+    {
+      "path": "/de/venues/il-kino/",
+      "file": "de/venues/il-kino/index.html",
+      "locale": "de",
+      "sha256": "3f3d279ded0fadd2d9ac682d6ecca960b7181882a9544998c6697da34e9f0254",
+      "paritySha256": "ec169f5cd9c05fb16a5a71170f8cc32de89bfab5f9c6595f87adc824f619de7b"
+    },
+    {
+      "path": "/de/venues/",
+      "file": "de/venues/index.html",
+      "locale": "de",
+      "sha256": "2546be55b85409956489402c1c25dc30517db4a2725659ffd3b24ba90e3eac74",
+      "paritySha256": "a931ead09660d3afc2d478d28c19690e09deaa81781e71b0e04564157dc75bad"
+    },
+    {
+      "path": "/de/venues/lichtblick/",
+      "file": "de/venues/lichtblick/index.html",
+      "locale": "de",
+      "sha256": "f162e29cb4abb33ca2541a9272e2b7c3157ace60aeda94a5534018ff6454ab49",
+      "paritySha256": "eecd3e012984329d267713a165df6579a8668688d3e4397d5be7b11d9c70c917"
+    },
+    {
+      "path": "/en/academy/",
+      "file": "en/academy/index.html",
+      "locale": "en",
+      "sha256": "0f7822457dafcb6dbc8c143fb10970b1c66c5bba2aeba483351d89720c14747e",
+      "paritySha256": "7e10d5956aeb12bf805e3aa9b304754473a6e79048d7dc39f102753563e9c7eb"
+    },
+    {
+      "path": "/en/archive/",
+      "file": "en/archive/index.html",
+      "locale": "en",
+      "sha256": "ab0322b70a6424a8942a3e49de1525246f7a78991fcc018286edb32a4d2bc6e7",
+      "paritySha256": "92d397e98e46e196dd4b01447f5ef72b767845b728e333393666994ba23baa53"
+    },
+    {
+      "path": "/en/awards/",
+      "file": "en/awards/index.html",
+      "locale": "en",
+      "sha256": "32279dfcd83fae2bcb233ebb5f0c2891b69bb75d35b783aa6d389d028456aa03",
+      "paritySha256": "0bb582aa01d9499a5a6e8b03e63ae203d2fb69a9574f63cc76631e4ec2a30b48"
+    },
+    {
+      "path": "/en/contact/",
+      "file": "en/contact/index.html",
+      "locale": "en",
+      "sha256": "57f4897c81b40da79fee4ae7030e39be6d73aaaaa270b72169ac7eedc860e4de",
+      "paritySha256": "54bf7f8f8732d0ce159831ccec7a9897cfab78c0fa07ab550e5cd73d7fc5ca57"
+    },
+    {
+      "path": "/en/festival/",
+      "file": "en/festival/index.html",
+      "locale": "en",
+      "sha256": "94f76e332b37d7f1ca019f39d7aabe126f72dee4bb2488f43b7d34e5e24f765c",
+      "paritySha256": "baf915bcad57664e74c4b33120a22f706e26409ccd096147442fce1e2b09e445"
+    },
+    {
+      "path": "/en/films/1799-diario/",
+      "file": "en/films/1799-diario/index.html",
+      "locale": "en",
+      "sha256": "0c81c02399bf7980b4297861d0e58cee0cfa7fafe18c0996b2d0c5a0076b2720",
+      "paritySha256": "41b003c5534170bdc72b1a74f9a23c2cf5068f07455a40e99732a671300734a5"
+    },
+    {
+      "path": "/en/films/a-domani/",
+      "file": "en/films/a-domani/index.html",
+      "locale": "en",
+      "sha256": "4ce9ceafd8edd7884c49705e80bafb700287447a938bae9c0476c29b177feb70",
+      "paritySha256": "690be0acc04bd212515c4f5acd7de62676131e895f140f551bf46c84c6e50be2"
+    },
+    {
+      "path": "/en/films/afternoon-call/",
+      "file": "en/films/afternoon-call/index.html",
+      "locale": "en",
+      "sha256": "e677750a4c71099750632470391af4fd2136e53d20c39c6b2f6d29e38ad416f1",
+      "paritySha256": "694c92f9e648c81cf01f31dd12c0e0cc67dceea89f33b64077310119aa16716a"
+    },
+    {
+      "path": "/en/films/anime-vive/",
+      "file": "en/films/anime-vive/index.html",
+      "locale": "en",
+      "sha256": "503cf7a04f7b3d0a8bb3626181d2af1453a428c2d9f63f248635cdc744363362",
+      "paritySha256": "bc44d93e2598bcacd550278d8639f6ca3a02a5adb6043401df67c1df51ce8d61"
+    },
+    {
+      "path": "/en/films/aspis/",
+      "file": "en/films/aspis/index.html",
+      "locale": "en",
+      "sha256": "9f39e782141229dd3bed00a9f6363d0fefc52f8a013120dfa4988c3516f16190",
+      "paritySha256": "d5383c4988b417b43a4275fec534228f76da09425ed8f38d3de61428b70ec252"
+    },
+    {
+      "path": "/en/films/bellissima/",
+      "file": "en/films/bellissima/index.html",
+      "locale": "en",
+      "sha256": "14a93b93faa1eb868db77bfa26de3d55888c24059327fd940fb36ba850a202a4",
+      "paritySha256": "d3a253995f65808e67118fdeb3cf4f307b050f10ac3f996b7f345e3adcfe67eb"
+    },
+    {
+      "path": "/en/films/cane-gatto/",
+      "file": "en/films/cane-gatto/index.html",
+      "locale": "en",
+      "sha256": "ae04a9d6e6101e6265896e5bbcb8aecbf64e627d110dd3042e0e5e8c2a1da4ab",
+      "paritySha256": "2efbc1c93172931ff71e80ce34c70bc87c2062c3432244cd63f951f024c07edd"
+    },
+    {
+      "path": "/en/films/ciao-varsavia/",
+      "file": "en/films/ciao-varsavia/index.html",
+      "locale": "en",
+      "sha256": "bebe03712ae7e967ba25ca4483cfb9bddbde6367686e6173b883260dbc2fa765",
+      "paritySha256": "75b252afdc9cd57068ab3829bce3044999e9c57a3976902a3b164b8f382dd810"
+    },
+    {
+      "path": "/en/films/confessione/",
+      "file": "en/films/confessione/index.html",
+      "locale": "en",
+      "sha256": "91574e6935f5aa923eac2d6bf299b51a023c2dd12674e56ce43b82c951ae3589",
+      "paritySha256": "0ddbacab65952028519e0eb3bae30e55bc50c36d16d0dd3a4ab4c7ffe8f8d268"
+    },
+    {
+      "path": "/en/films/domenica/",
+      "file": "en/films/domenica/index.html",
+      "locale": "en",
+      "sha256": "90843579bc6256106465240497330c863b2e8948e68088a99197b62088987df2",
+      "paritySha256": "d81e5274db8e141d4cc212d51b6f11c750346d5e41f6b90d4b0a0fe3f09da12c"
+    },
+    {
+      "path": "/en/films/fantasmi/",
+      "file": "en/films/fantasmi/index.html",
+      "locale": "en",
+      "sha256": "79c0a46e63bc8dd3c312eff8c49ebcbfb5575e08d5417af9f61d1fbf864ca6ae",
+      "paritySha256": "354eaea77bb2169f0b81ac3a9e1bda1dacf05cea261206a07c35e9dc87882c4d"
+    },
+    {
+      "path": "/en/films/fiji/",
+      "file": "en/films/fiji/index.html",
+      "locale": "en",
+      "sha256": "4f5b5f593d15dad803bccf0ed92398a9ec516c955352ba4fae2650430d6f92f5",
+      "paritySha256": "f5a4a600acbe54039ee6dafb59e2e7b8a6d8c8482536931928a17eecddd8007d"
+    },
+    {
+      "path": "/en/films/fiori/",
+      "file": "en/films/fiori/index.html",
+      "locale": "en",
+      "sha256": "af3aded0f98ca5db3ce0c4caa331b7f0d3535a1dfbbe8b3f560304ded40da44c",
+      "paritySha256": "ac98ec60e8ade8471a0aed46fb607c75ce13d7de0cc7bc482b4d285f7f84dfd2"
+    },
+    {
+      "path": "/en/films/",
+      "file": "en/films/index.html",
+      "locale": "en",
+      "sha256": "99d93a36bc353e9395bf00893fe046dd69049e790662f1fcd2d6544a24756a7a",
+      "paritySha256": "3aa2433725439265f84823a063c2a80fa0de4b21df9dd46ca46047ab31a1ee8e"
+    },
+    {
+      "path": "/en/films/juggernaut/",
+      "file": "en/films/juggernaut/index.html",
+      "locale": "en",
+      "sha256": "fee1cf8926863fbcad5ba3e4ff0a9073fa80dc5631ae5d40d37716838f7d07ae",
+      "paritySha256": "fef3e8bd36f755dba17ee2d8ea9b8c582fee8ff838ea0372015cf9679aacfb99"
+    },
+    {
+      "path": "/en/films/maestrale/",
+      "file": "en/films/maestrale/index.html",
+      "locale": "en",
+      "sha256": "82afc2b19a0b8fb701226b91892d91ac063e30e09a115134fa86082af6b5b10f",
+      "paritySha256": "cf4d8c8815764b5a757632d7cce5eda3a0fc716dd2b054a037ca1ff7c74f1ad5"
+    },
+    {
+      "path": "/en/films/majoneze/",
+      "file": "en/films/majoneze/index.html",
+      "locale": "en",
+      "sha256": "a70ec864cf4add0d51d2a478925b1e1429b84d0dfc78a53427bd6a1ff5cdb141",
+      "paritySha256": "0b334850a04a6b1d77c8b61d1c763eb8660bf27d7f61db3f28626b032c342149"
+    },
+    {
+      "path": "/en/films/marcello/",
+      "file": "en/films/marcello/index.html",
+      "locale": "en",
+      "sha256": "7ac37b3031b69c767ab2f458e0b778fda4886d9372e4a8e7e84db7733d0b6567",
+      "paritySha256": "ebfbbf903e78174ed4e98e2cf43ea86dd8ac4eddad58df8a362c2d903703c672"
+    },
+    {
+      "path": "/en/films/marina/",
+      "file": "en/films/marina/index.html",
+      "locale": "en",
+      "sha256": "003f4653f689609a5044f2e08b64453490af9e78a47902e1e08585586d3d4bc8",
+      "paritySha256": "b378857034d3169175587f6568b5e42b4b66bd08c7eecbcc753b03b27c7edcee"
+    },
+    {
+      "path": "/en/films/matilde/",
+      "file": "en/films/matilde/index.html",
+      "locale": "en",
+      "sha256": "81698f2ddcc22af22639f5a29f6c28e674b56ca7610319212b5b3a6a9c26ec0a",
+      "paritySha256": "53f792ca9886433241fb9b2df9b5ae934218c2df7cfacab4e23a6a3ad4398e1b"
+    },
+    {
+      "path": "/en/films/mur-du-son/",
+      "file": "en/films/mur-du-son/index.html",
+      "locale": "en",
+      "sha256": "683eb1ed456e921cc7492a9a0e92e948474022ca9657671a829f552b71f38e78",
+      "paritySha256": "3426a228fd9746b25fa1627282f2596d35d5c0b5be7ee1e40344e714837133f5"
+    },
+    {
+      "path": "/en/films/niente/",
+      "file": "en/films/niente/index.html",
+      "locale": "en",
+      "sha256": "60e992a46960c8c6a72c8372058cc52ebb92cc505bf00bc6188a32d788ae2256",
+      "paritySha256": "331eadaad95cc43f585ec91b62b94207dc10fc5f6f193c52d97bf58ee8a9fc5c"
+    },
+    {
+      "path": "/en/films/parru/",
+      "file": "en/films/parru/index.html",
+      "locale": "en",
+      "sha256": "5746b39aa2151a376b9cac18dd7fdd0db28ea27ac766c6ba9d585f770d1d61be",
+      "paritySha256": "cc99813537578c77b765ff5ae4cb434e97058768c8e1565ed514d22f96723591"
+    },
+    {
+      "path": "/en/films/piantone/",
+      "file": "en/films/piantone/index.html",
+      "locale": "en",
+      "sha256": "19e744dd6de18b45a431524d0af33ddd662d2a998af94b4104c248855dae3a46",
+      "paritySha256": "67e4d0eb3d2517efd30b8bc7d9242dd70da17155abdf83887f6e614ed3705d43"
+    },
+    {
+      "path": "/en/films/pinocchio/",
+      "file": "en/films/pinocchio/index.html",
+      "locale": "en",
+      "sha256": "d0111e3dc6b1ff82705fc744bffb4dc87126506a5584928c80731d3c682ed0ad",
+      "paritySha256": "c9f25c0aa999e3919c9d3f6ba5a72e4aa978da0618a5dc9a09cfc9b85b34f4b1"
+    },
+    {
+      "path": "/en/films/playing-god/",
+      "file": "en/films/playing-god/index.html",
+      "locale": "en",
+      "sha256": "ffd417088ffe7fa61874938428c2e14adadfec796eff9ccedc67f0a8d69f6261",
+      "paritySha256": "58c36f2bb01399a42c8cccf53c043b7ed22799116a3275a49842e75fe58091f5"
+    },
+    {
+      "path": "/en/films/plutone/",
+      "file": "en/films/plutone/index.html",
+      "locale": "en",
+      "sha256": "ccb1282370ec7b7e7ebd2846027abb63ba0467ae5a803a793df6f013ef67365f",
+      "paritySha256": "5428ff8fdc1abd25d9654f94b102d964bc33db911e4a6552cbe0ff870fa263d8"
+    },
+    {
+      "path": "/en/films/quand-tu-dors/",
+      "file": "en/films/quand-tu-dors/index.html",
+      "locale": "en",
+      "sha256": "3b5b8968fd039aa0e188baafc75c5e8b1379172b92e619e6ffee72226b44912d",
+      "paritySha256": "ae9a08eda11a8cd02ab686d8d7be6410b9691e387cf36600212560dda83bf9c9"
+    },
+    {
+      "path": "/en/films/randaghi/",
+      "file": "en/films/randaghi/index.html",
+      "locale": "en",
+      "sha256": "cfc3a485876cbe8387b1dd853bfa025349a68915a00d84090007c9893a6e86b3",
+      "paritySha256": "d10f6bbcf8f35442cfb06e4bda511b39c8a0e2c323a12e096d9c1cfcaacbeecf"
+    },
+    {
+      "path": "/en/films/tempi/",
+      "file": "en/films/tempi/index.html",
+      "locale": "en",
+      "sha256": "b7a1f36b2f78b7f8a1d591af0675de7bae9c7d1b2b23392c7fa71c1c67d44fe7",
+      "paritySha256": "4aded63d714e358217356e2b9ebdcef220cd941df75e85c9ca10e262b5b261f8"
+    },
+    {
+      "path": "/en/films/teresina/",
+      "file": "en/films/teresina/index.html",
+      "locale": "en",
+      "sha256": "e0c57996dc7e38546be12eb53d3d82b3f4a169208d32d8a14ed9adc5e5a01e68",
+      "paritySha256": "157136608dfb5d86d667d73d9da60d97fe31e7c53eca10bf0088a288ecf9eab9"
+    },
+    {
+      "path": "/en/",
+      "file": "en/index.html",
+      "locale": "en",
+      "sha256": "c46d8c4fa5018926104db6e078d6948fd68a51a1a6146a5161c7802e549d7023",
+      "paritySha256": "0fe0a0cdfe0ef05b1a8e71f5ad3d1d115049abd4b8e39db6c6a692cc601bfbf6"
+    },
+    {
+      "path": "/en/journal/after-the-lights/",
+      "file": "en/journal/after-the-lights/index.html",
+      "locale": "en",
+      "sha256": "58009e07f223c9cf0707726e629f9e1520b64166b967723ea5a80f756c1b93ed",
+      "paritySha256": "4d5e9fb93264d362faae2ff038bf58144c3c68a1f2ef16f3994e423f179f127b"
+    },
+    {
+      "path": "/en/journal/before-the-first-question/",
+      "file": "en/journal/before-the-first-question/index.html",
+      "locale": "en",
+      "sha256": "5eaf5c7d907c08b12d638a409b223571b6ac8de7274dea64dbc99336be6695b0",
+      "paritySha256": "85056352413f3cfd928a01c34b1662bb58a0fcf0b7b1d5cfa7098233e829c785"
+    },
+    {
+      "path": "/en/journal/",
+      "file": "en/journal/index.html",
+      "locale": "en",
+      "sha256": "d5a3a9505120f6052c301a1af548cec375980c1eb313d4ed1a20ad5736fba803",
+      "paritySha256": "e2306761cb48db4f195bbd59f54bbe77514e6496cc8f028126ed8c8791758294"
+    },
+    {
+      "path": "/en/journal/short-is-a-form/",
+      "file": "en/journal/short-is-a-form/index.html",
+      "locale": "en",
+      "sha256": "b39dc1fcd497b4c1912e7f03d4b126936af10c6445095c53c546837f404949fe",
+      "paritySha256": "ab1efbeba6ddeff4843018da121982ac28968cfaf310c03335022cff9a13b7af"
+    },
+    {
+      "path": "/en/journal/what-the-cut-leaves-out/",
+      "file": "en/journal/what-the-cut-leaves-out/index.html",
+      "locale": "en",
+      "sha256": "3be167f61744dc073226f4a78b20323b6a692b53bea8581e0c0f44c7d7ce3e81",
+      "paritySha256": "5655569c6eafaabf1d053efd2b0ff99016ab6103a45908baf7235303bf3bda6d"
+    },
+    {
+      "path": "/en/media/ciao/",
+      "file": "en/media/ciao/index.html",
+      "locale": "en",
+      "sha256": "08c6e6ea68fba29fcf28f636ca73c48591fb2ea836037b7de21eea0e35a5c1f6",
+      "paritySha256": "ef43c60f8efef39bcbe8be04ad670bf28c5927b8d777e076a6d6ee582e378cf9"
+    },
+    {
+      "path": "/en/media/",
+      "file": "en/media/index.html",
+      "locale": "en",
+      "sha256": "cd118733e3badaacd4a3317cb881742508537603fe0afca33c3a5bab37e4fe1c",
+      "paritySha256": "3221ac6458ed4b941add4b21063d277cdb546c503642fbed7fa420378250eb73"
+    },
+    {
+      "path": "/en/media/programme/",
+      "file": "en/media/programme/index.html",
+      "locale": "en",
+      "sha256": "85d231b66fa699a2d66ce8a7776acee08002cf7b01898bf950b6ca889501f12c",
+      "paritySha256": "eea1bfe131a7eb7a60c897be273b678df8be76cf4aa57303e4f42031da439ff5"
+    },
+    {
+      "path": "/en/media/retrospective/",
+      "file": "en/media/retrospective/index.html",
+      "locale": "en",
+      "sha256": "3a8579dfe50c0e38206710893497514fe2bcde80d2104d4047376924bbfb49b0",
+      "paritySha256": "70eb0ee97c66ae47d7fd380eecc19be4d353f12b8d964c703d5936ec91bf2c77"
+    },
+    {
+      "path": "/en/newsletter/",
+      "file": "en/newsletter/index.html",
+      "locale": "en",
+      "sha256": "7e796583545d2f2f991193ede2f461a52fb917dac44c387e8095abbb321d19c7",
+      "paritySha256": "cd2b9a055ecdf4f8b30cc24d38276cec3633fa99d8ebfa26dd670c9bffd7f313"
+    },
+    {
+      "path": "/en/partners/",
+      "file": "en/partners/index.html",
+      "locale": "en",
+      "sha256": "7184df20a7194eab5b380464ee27075f8dfda947707a679700e53b2d6510b0d3",
+      "paritySha256": "47267e719ee65a3683c8f1fe3ff96ecebfac979658ee04b6c6b3303bd94d1f8e"
+    },
+    {
+      "path": "/en/programme/actor-talks/",
+      "file": "en/programme/actor-talks/index.html",
+      "locale": "en",
+      "sha256": "46ab35d4c245c48d17bf9969d18d3ccb48f0d1a761644a642a8f73803ee6507b",
+      "paritySha256": "570f2d5635a4115f1764a20a254f9cbc6bd2a941949922607f39c0f28d8884d5"
+    },
+    {
+      "path": "/en/programme/afterparty/",
+      "file": "en/programme/afterparty/index.html",
+      "locale": "en",
+      "sha256": "a829bc97c2a1eab2a6cd24e2226311fd0f40c976d77d83498fe3a6cd4b79c3ff",
+      "paritySha256": "0d5c196c2ab0f06cc7c932f60387cda62d3df17b238cf833267afd4103409708"
+    },
+    {
+      "path": "/en/programme/brunch/",
+      "file": "en/programme/brunch/index.html",
+      "locale": "en",
+      "sha256": "9d777100cab69a940f2500d09d710cea6f50951787635535bcdd2c1b3cb8190e",
+      "paritySha256": "79303ed1e83db09220af8f9f77a08a177e84591b53d685fe07444b33a6279159"
+    },
+    {
+      "path": "/en/programme/contributors/",
+      "file": "en/programme/contributors/index.html",
+      "locale": "en",
+      "sha256": "73edbaafe625f345e333618ba7b472af044037b1e2f9f7376eecd7a30328a64b",
+      "paritySha256": "3e556eec2a650b6b194a3d33667a7014ad83193c021c82bf7955265085d0dda1"
+    },
+    {
+      "path": "/en/programme/director-talks/",
+      "file": "en/programme/director-talks/index.html",
+      "locale": "en",
+      "sha256": "13c2431af41062cbafeeea07d12feb655be46251e4701ed22281f37a77fe48f2",
+      "paritySha256": "45c00deca9d678972ec8fbea3a1f883f7d421c27c42d4bdb5b768b3b35137812"
+    },
+    {
+      "path": "/en/programme/film-education/",
+      "file": "en/programme/film-education/index.html",
+      "locale": "en",
+      "sha256": "7e9fc08b7d3ea437792d6a15dafbaf3761f096e928f4aca09cbd6dae7d87d72a",
+      "paritySha256": "299e0739192ab39577b11e5bed9b7b2eaf3c00a008c973ac8cd1e02061444637"
+    },
+    {
+      "path": "/en/programme/fri-day/",
+      "file": "en/programme/fri-day/index.html",
+      "locale": "en",
+      "sha256": "12d6f78c412f42ea2fe083a34b65f05a9343a2a3655771639b5c6e1713d59076",
+      "paritySha256": "9c4d3a3f0beab411cbbc0353a42b5bac0eaa048ec30ccd4212ea9646cf9b0163"
+    },
+    {
+      "path": "/en/programme/fri-guests/",
+      "file": "en/programme/fri-guests/index.html",
+      "locale": "en",
+      "sha256": "6549a1bd5b84c5697fe153f6e6542439c85d749e46dd748ddf114fd8c987df27",
+      "paritySha256": "3e0c63bf4020e7d376c4f9629e5240493c0474b49772edec67644b501201b69e"
+    },
+    {
+      "path": "/en/programme/fri-night/",
+      "file": "en/programme/fri-night/index.html",
+      "locale": "en",
+      "sha256": "9fef2837e71a0b4cdbe9d033cc1f91035349ed1f2460a7685503a2bae59d44f6",
+      "paritySha256": "67597048420cdbcb1f990aad73f1d1a4b0b41da854bd0da925dc4daf5b1d49aa"
+    },
+    {
+      "path": "/en/programme/",
+      "file": "en/programme/index.html",
+      "locale": "en",
+      "sha256": "29c469b639ff8545acd874c0726307ede4d0bdd3398b8ca7e1f2a92c2f17f8e3",
+      "paritySha256": "87a6c1276c08c4c93565ca5f176b7b03ef1a186a76e10684b93059d04fcb5d43"
+    },
+    {
+      "path": "/en/programme/industry-interviews/",
+      "file": "en/programme/industry-interviews/index.html",
+      "locale": "en",
+      "sha256": "5355c5179820e2ccc0ef17a93d428f5694bfa0069f644228de1b5b51c38397a6",
+      "paritySha256": "e06f96462c4cec74d0aeafaced17b35d4d20506fffcff60a97c8b756431e02a7"
+    },
+    {
+      "path": "/en/programme/industry-networking/",
+      "file": "en/programme/industry-networking/index.html",
+      "locale": "en",
+      "sha256": "cf4f80c3dea1d4d5f9dd4b22e8168d001c687098b95f0cc350fc03eb305dd5ee",
+      "paritySha256": "520da7b4bbcc538906ecac17f09b78dc2eef67f3c744bbba8166deabfa5dfdd5"
+    },
+    {
+      "path": "/en/programme/masterclasses/",
+      "file": "en/programme/masterclasses/index.html",
+      "locale": "en",
+      "sha256": "6f4f53d37bf236de973d46bfb9bf69e33cf9ec05cd82944c7cb8c2db45473738",
+      "paritySha256": "2c73454a8f7e4ade3587141a219c7716d1513ea77fd4bb0391f7c0342265926f"
+    },
+    {
+      "path": "/en/programme/opening/",
+      "file": "en/programme/opening/index.html",
+      "locale": "en",
+      "sha256": "5393efc805ef83e6ab30dab46aa10e0bac2b546288114a4f89f5caaa383299a2",
+      "paritySha256": "744dad3b4763e8adaccd61f7d10bad7ec472e3500a4a2d711e88315474875d91"
+    },
+    {
+      "path": "/en/programme/partners/",
+      "file": "en/programme/partners/index.html",
+      "locale": "en",
+      "sha256": "555713057245c0050bf61b690d7abeb6e9d4f908326d43fca40c28f46136f30f",
+      "paritySha256": "4832ce3d09379767c7a02440915758342825f830c9b39605cf61b09288aedfd0"
+    },
+    {
+      "path": "/en/programme/podcast-studio/",
+      "file": "en/programme/podcast-studio/index.html",
+      "locale": "en",
+      "sha256": "5db38d28d69f8763215480eb0e13aced8389106ae922bb0749d4f4732ef7cb24",
+      "paritySha256": "2375752ffe0683e7ec1dff2493431f0047dac0b27e85bcf0168a6183d94b6892"
+    },
+    {
+      "path": "/en/programme/premiere/",
+      "file": "en/programme/premiere/index.html",
+      "locale": "en",
+      "sha256": "af04a43f044317d80e4b2f7af38a7c11384cca89dcf7fedcd198aeaf7b110b57",
+      "paritySha256": "1888b5f4c6d72264f538925d23881cb5c5da2e7a226a2a49635eee88e16960c6"
+    },
+    {
+      "path": "/en/programme/press-conference/",
+      "file": "en/programme/press-conference/index.html",
+      "locale": "en",
+      "sha256": "02b88b652da8882c0d47e7c8608d73c6e1fedcd9048fff68afe202c82e3e9f9c",
+      "paritySha256": "1abf7496bc6c4c89f9c8fe9dbbaee80c748087b5b5ee84616d1fc93df2bf80b4"
+    },
+    {
+      "path": "/en/programme/press-interviews/",
+      "file": "en/programme/press-interviews/index.html",
+      "locale": "en",
+      "sha256": "405ca345e56416d9579932d4e764d077270d7053283000ee9c7a16cdd9b6bc60",
+      "paritySha256": "07391e56b0dc649b5f19aac65b02d06aa2107f8316cba8875c29b5471daa5268"
+    },
+    {
+      "path": "/en/programme/sat-day/",
+      "file": "en/programme/sat-day/index.html",
+      "locale": "en",
+      "sha256": "a757ea25b29c5fce6e722b8b75b9f4ad948f4fcacba7d60a4bc4716e66039da0",
+      "paritySha256": "e0c1e515b0f885a1e7a1c7857cb8849059579e9760e7b7d5c4e566f836b6bbcf"
+    },
+    {
+      "path": "/en/programme/sat-night/",
+      "file": "en/programme/sat-night/index.html",
+      "locale": "en",
+      "sha256": "471e1e5a816c1647ad2268c3e3dde9aeb3ea3e0464d8b7310cbe45eb7e706fe0",
+      "paritySha256": "ce844603b15a13ad534620d32b9cbaee00bda48b83db59b8adf262594cc75ed1"
+    },
+    {
+      "path": "/en/programme/school-films/",
+      "file": "en/programme/school-films/index.html",
+      "locale": "en",
+      "sha256": "b4bb40642f1145fa8b907ee5e631ac259055d6ffabed22a65a890fece8aea183",
+      "paritySha256": "b7f2a009734b5055cd3a1f5e2954502b90789cbd7f2279c6b8888f563d963955"
+    },
+    {
+      "path": "/en/programme/school-guests/",
+      "file": "en/programme/school-guests/index.html",
+      "locale": "en",
+      "sha256": "9f6e7baf177413b2c1bcda10b15d5cdc45af051728f717cc01bec4b8922b91cf",
+      "paritySha256": "1932d365de42c1fd6d78480e5a92199484eb8febb7fa5afc6db93549c6827a56"
+    },
+    {
+      "path": "/en/programme/selection/",
+      "file": "en/programme/selection/index.html",
+      "locale": "en",
+      "sha256": "2cfbf724ff880c3ded7a99819519355eef4c504466dd997a753dad7c73ac1413",
+      "paritySha256": "481938d2ff0cdd8247093e2b7dfd7be6b4ace0a1a6ccba9ec234e8397791289c"
+    },
+    {
+      "path": "/en/programme/social/",
+      "file": "en/programme/social/index.html",
+      "locale": "en",
+      "sha256": "cdb09319cc333413b11caa0eae647e09002db9932f8e9781f2b1d100682322a4",
+      "paritySha256": "60d3057a4df48b50f1c90e8bc361cacc1bffc24c42243c0f5804221509c22ed3"
+    },
+    {
+      "path": "/en/programme/student-discussions/",
+      "file": "en/programme/student-discussions/index.html",
+      "locale": "en",
+      "sha256": "bec4b3be2f0b9ca8bd47d795f1f8141ecdb3b06960907f97c77ac6efc9078ecb",
+      "paritySha256": "07fee1e60204886279372e7235920dbb49354f9822c91308e92bdeeba2af9f1a"
+    },
+    {
+      "path": "/en/programme/taxidrivers-exhibition/",
+      "file": "en/programme/taxidrivers-exhibition/index.html",
+      "locale": "en",
+      "sha256": "ba4e2177bd9d368b7e05d264ddb16e309297f5bf4929f6ef2525e1716a2ed35d",
+      "paritySha256": "9e657aeb238d637af098dfa21334930d4709e721349da2809bdd29ed8a35d79c"
+    },
+    {
+      "path": "/en/programme/thu-day/",
+      "file": "en/programme/thu-day/index.html",
+      "locale": "en",
+      "sha256": "e37ae651794494b2b426f2bd61d6ffd028fb2b250f4d943cf4e97f352ff134bd",
+      "paritySha256": "926dcb580771b40b4dc0d82d08aab957cc8647f91eb26cb8578ba1cd27d6d031"
+    },
+    {
+      "path": "/en/programme/thu-night/",
+      "file": "en/programme/thu-night/index.html",
+      "locale": "en",
+      "sha256": "6130e8c02d1c53dce143064523ab61f08ce02f23c5f7455da9ae49d365d38268",
+      "paritySha256": "b1eded4717075d1a705a3f0a4ae85a35f35ce5fb106dceab4a660425ec5d5382"
+    },
+    {
+      "path": "/en/programme/thu-qa/",
+      "file": "en/programme/thu-qa/index.html",
+      "locale": "en",
+      "sha256": "9021b7d265c251fbe6e4832d00e45131fb87cdc5f15179907166e2fe37c25c20",
+      "paritySha256": "0688e5dd3790ff9a358f65a3f8720d39eacb58e1d0c0aeaf42ef6fbdb558a5c1"
+    },
+    {
+      "path": "/en/programme/workshops/",
+      "file": "en/programme/workshops/index.html",
+      "locale": "en",
+      "sha256": "fcee8697b19756728e122a5882fa4f3ccf2b85e99669a97b6fa52ac31fac70a3",
+      "paritySha256": "9b6d0476cffa72cb1152c634afdb8c9d79b9777a97e4b48c91465df211006dc4"
+    },
+    {
+      "path": "/en/programme/wrap/",
+      "file": "en/programme/wrap/index.html",
+      "locale": "en",
+      "sha256": "d454fc051349909cca6499f34a8109a68db76cca71f0626bb481e0191f69977e",
+      "paritySha256": "b163796ed70805ed63600aab54d64bdc504614a9ee2d0854f1511e516f964e10"
+    },
+    {
+      "path": "/en/programme/young-workshops/",
+      "file": "en/programme/young-workshops/index.html",
+      "locale": "en",
+      "sha256": "e9cd101e0b95a7e1f7e6ac9aa38be320c0a616a05cd0f34d1cc71f6e0f8f3c43",
+      "paritySha256": "83c71dc45217cd05e4016a6e914064580a9392fb30b2904c386bc3a02354b6df"
+    },
+    {
+      "path": "/en/tickets/",
+      "file": "en/tickets/index.html",
+      "locale": "en",
+      "sha256": "d21adabd4ddbd3bdae45a3b806357b6d554c2ee710b8471fe7c71371a86ce0dd",
+      "paritySha256": "995df6c38f432d460f7a28da13ede86c3c2d233bc7f271a9cee4239d6c84b979"
+    },
+    {
+      "path": "/en/venues/acud/",
+      "file": "en/venues/acud/index.html",
+      "locale": "en",
+      "sha256": "a251933f29ce9a4e2af4447e73dca50c9a9a24c0d157849780e3a40c9b95e1ed",
+      "paritySha256": "14a4447459cf6d60ebbfa78df32784317824f24067c97211a3669ae364e55b7e"
+    },
+    {
+      "path": "/en/venues/il-kino/",
+      "file": "en/venues/il-kino/index.html",
+      "locale": "en",
+      "sha256": "3b5bb13d33b2a48e926f9a3b7bf666be17a55022bab980215659881da62d4f65",
+      "paritySha256": "a00238f8a7697e9ecd56536eb737d52e43481fe072838432b8bd9885ed71d77a"
+    },
+    {
+      "path": "/en/venues/",
+      "file": "en/venues/index.html",
+      "locale": "en",
+      "sha256": "d0d532c894aa271593c1f38fc5d534e30da0442c39ea925ffc0813cee7a486de",
+      "paritySha256": "f5bc670d958fdede2f5b03a228956b77bdbcb714a5d8e3ea9c811d5bd564b27f"
+    },
+    {
+      "path": "/en/venues/lichtblick/",
+      "file": "en/venues/lichtblick/index.html",
+      "locale": "en",
+      "sha256": "6f5df2336ccc77c26059b7397a01258f109367b0f31d740883483a14b6be8b5b",
+      "paritySha256": "58b6e3d62a2c6a5b592e96d5855aa3f46e26f52c569c8381eb20149baaa20d55"
+    },
+    {
+      "path": "/",
+      "file": "index.html",
+      "locale": "en",
+      "sha256": "c46d8c4fa5018926104db6e078d6948fd68a51a1a6146a5161c7802e549d7023",
+      "paritySha256": "0fe0a0cdfe0ef05b1a8e71f5ad3d1d115049abd4b8e39db6c6a692cc601bfbf6"
+    },
+    {
+      "path": "/it/academy/",
+      "file": "it/academy/index.html",
+      "locale": "it",
+      "sha256": "3499222f88ec9d8eda893efffe2d5a070324e6c3d5d9486e449acbdcf974dea9",
+      "paritySha256": "d7824f250a9404db43bacb494ca4a07ff62d0a343c7a4bbd259e0516d64129e8"
+    },
+    {
+      "path": "/it/archive/",
+      "file": "it/archive/index.html",
+      "locale": "it",
+      "sha256": "07280ea6faffe41d5d17a59bc277b3031ded96345476ffcea76b8aa27bed4f1a",
+      "paritySha256": "56fa4fc66aba75c7e644f57cfbb9fecc3ce6818cb7abd7b37c7544f8653149cc"
+    },
+    {
+      "path": "/it/awards/",
+      "file": "it/awards/index.html",
+      "locale": "it",
+      "sha256": "3330af115c1b35809e9dfba1b809265f36f8fb695ff9e88eef83d2687da7cd9c",
+      "paritySha256": "0e4cf3ad7be5eccb3928251b71621be85a585c36b9bdf2d2f81855e2d6aa92c1"
+    },
+    {
+      "path": "/it/contact/",
+      "file": "it/contact/index.html",
+      "locale": "it",
+      "sha256": "8264ed3f1d08e3f0605b5ed9ee9eb959ad1899066432790156611ff546cb7284",
+      "paritySha256": "bdc03831a2e0c58132237013d5be9a32504ec98c81b4053bf6f33ac81efdcd27"
+    },
+    {
+      "path": "/it/festival/",
+      "file": "it/festival/index.html",
+      "locale": "it",
+      "sha256": "83f70f98470b0bd58f56294dc197d891db72d6b9e195b40eeda8b3cefd3f2025",
+      "paritySha256": "bfb0b9fcec98f919444b71ae216b8065b0c1ceef62e66482ae9464b61bf31dd2"
+    },
+    {
+      "path": "/it/films/1799-diario/",
+      "file": "it/films/1799-diario/index.html",
+      "locale": "it",
+      "sha256": "c2c3eadf815552df72458e6ae26d37c80e21235060723630af2a8d0cd63c1b2c",
+      "paritySha256": "22bb852d1c3e710877c34960f7991a9431e487ebb86292a11a5987646f2c0c5b"
+    },
+    {
+      "path": "/it/films/a-domani/",
+      "file": "it/films/a-domani/index.html",
+      "locale": "it",
+      "sha256": "90b549a9807c053bccbc93f7a881db925db6e91e6ed6cec1f8b1ab6da2c584d1",
+      "paritySha256": "8e68b816239029c7fcddb1c103d0cf794fbcaf68fecb6f6548fbc4299cfa6ae2"
+    },
+    {
+      "path": "/it/films/afternoon-call/",
+      "file": "it/films/afternoon-call/index.html",
+      "locale": "it",
+      "sha256": "a1853f077ab91659617a82bbc4b36a64ca444b8096d48ff7a2334715d6712392",
+      "paritySha256": "d24e5036ab07dc2aade3b653cf11270d73daa49e71d844e41c189d9ad849b579"
+    },
+    {
+      "path": "/it/films/anime-vive/",
+      "file": "it/films/anime-vive/index.html",
+      "locale": "it",
+      "sha256": "fba76a6debed963edc846e3a54812834debf556ee3f18a0c6a102da674980b97",
+      "paritySha256": "489e0c0e486d46f71f2da8ed759fc1a865fe2e52b10605fc8f257e0c711dee0e"
+    },
+    {
+      "path": "/it/films/aspis/",
+      "file": "it/films/aspis/index.html",
+      "locale": "it",
+      "sha256": "1e890308e58de42b216323abfb84d04cdb754a5cffe1cbd4bf153a028173a9e1",
+      "paritySha256": "d8da783b5b1c7cf476f2ddaec79f8ab9b7d674b0d7654823b2b6d03437530c8f"
+    },
+    {
+      "path": "/it/films/bellissima/",
+      "file": "it/films/bellissima/index.html",
+      "locale": "it",
+      "sha256": "6d0d5ef83caba728bc24b23c66da76c5b1bea0424e7fae44a677ef840929e048",
+      "paritySha256": "1db673d8db8ccd9543a34f3ddb8e6b6692f2efdc5a4c541c88f8e6ab146c8310"
+    },
+    {
+      "path": "/it/films/cane-gatto/",
+      "file": "it/films/cane-gatto/index.html",
+      "locale": "it",
+      "sha256": "e29a2aa1badd5f5cc9eda02da4f293dba546eeac7d4d6beb95fe83240c359d6c",
+      "paritySha256": "76e0be57b146f563120dc872c0249ef158d59d46dd5a979f1dd5ae11ed308704"
+    },
+    {
+      "path": "/it/films/ciao-varsavia/",
+      "file": "it/films/ciao-varsavia/index.html",
+      "locale": "it",
+      "sha256": "72f4186f634102206cf03ac275926b55659c3a9b00bc4dea7c4827005f03a525",
+      "paritySha256": "728f207535df2fdaac09fbde84af33152b1714dcd7f8e18bd3c2137dce653c9a"
+    },
+    {
+      "path": "/it/films/confessione/",
+      "file": "it/films/confessione/index.html",
+      "locale": "it",
+      "sha256": "8910a6b7e60b2a01972978845102c8977ff3db3c75f982c17dc4202d92422b4b",
+      "paritySha256": "3772fd86a377111140cb19e516368e3722388a629c5e9e906fd716f09d96d33d"
+    },
+    {
+      "path": "/it/films/domenica/",
+      "file": "it/films/domenica/index.html",
+      "locale": "it",
+      "sha256": "b048369336a62155f043105ca4cfa0187afcb4318996b06d62f37c7bf07e06c5",
+      "paritySha256": "80985774779a4c3523f8def5ca671a86b9be035b7a38abac7b878b3dee7a5edd"
+    },
+    {
+      "path": "/it/films/fantasmi/",
+      "file": "it/films/fantasmi/index.html",
+      "locale": "it",
+      "sha256": "70b1c55a5754a4a30f0a192bd9da3da0de3f5b066c63afb23e8e34ad0b976605",
+      "paritySha256": "079fae019347b844fdbd0a9b15daee5704f8cccc9313b9aa6be1cc0b81fa7305"
+    },
+    {
+      "path": "/it/films/fiji/",
+      "file": "it/films/fiji/index.html",
+      "locale": "it",
+      "sha256": "a102d03aa8989528fe8f482ee5edc92ceb7a913199a8853dd078e2684a64222e",
+      "paritySha256": "b1ea15dda643073fc1b12ee6f82a9a9a1b1ca38c74ddd376dbac2e1b69cd2d32"
+    },
+    {
+      "path": "/it/films/fiori/",
+      "file": "it/films/fiori/index.html",
+      "locale": "it",
+      "sha256": "5f0abfb6c44a71e100f2dff529034a92d740eaff1300a863ab9daf71c880cc96",
+      "paritySha256": "a963a1a31c9459f0a674fd6e023303ec2828f84c8f186737f26208deed36bbd5"
+    },
+    {
+      "path": "/it/films/",
+      "file": "it/films/index.html",
+      "locale": "it",
+      "sha256": "af56aa2e236aa311748b6dc2a0ffa4be56e8dbfb8f9293e083f7621311a2cd74",
+      "paritySha256": "e9203cf646bd767cd180eaa72078758664b8a202a82dcd092441196ebdf32951"
+    },
+    {
+      "path": "/it/films/juggernaut/",
+      "file": "it/films/juggernaut/index.html",
+      "locale": "it",
+      "sha256": "45eb77f9bb2cdf7a5735bb1dad619c3d57f088b65b8c96699fb51b9d974231f2",
+      "paritySha256": "6c0d134e74a1f3e7c512c58ade7d1e2e673a4cb7e4919cc7c8831778fe355aab"
+    },
+    {
+      "path": "/it/films/maestrale/",
+      "file": "it/films/maestrale/index.html",
+      "locale": "it",
+      "sha256": "b4a581f88a18993d2a166e92718b161307fe432cff31210a77a5a60722794e0a",
+      "paritySha256": "1f6282ee47fa7380d85f767b5e8fc2669f5eb379236889f99064beb6556b5293"
+    },
+    {
+      "path": "/it/films/majoneze/",
+      "file": "it/films/majoneze/index.html",
+      "locale": "it",
+      "sha256": "3e2ecabb347997744b1bc93083597e2e5527ed122a56ce009fd9256c49c821ed",
+      "paritySha256": "b42f8210a22e6c47c1ba3ba3280437f97dc241f4c487c8e853193aacdbd132bf"
+    },
+    {
+      "path": "/it/films/marcello/",
+      "file": "it/films/marcello/index.html",
+      "locale": "it",
+      "sha256": "da5964597458d44a1328cb1a5680ff10e892693e232ccdcaaff0a5262f373d29",
+      "paritySha256": "9e9b9a7c06768e66a1cfd2764649383e3372d67a5ba5ad4b007e244caf3ab08b"
+    },
+    {
+      "path": "/it/films/marina/",
+      "file": "it/films/marina/index.html",
+      "locale": "it",
+      "sha256": "c3be34186709e17f6f1830e46fc84fd7d7cf8540e4712252ba14ce66bc139de9",
+      "paritySha256": "86768a87a872c3e1bcc6b2cf21fb1d71dc365758e5a9dff44e62085a46e16c6d"
+    },
+    {
+      "path": "/it/films/matilde/",
+      "file": "it/films/matilde/index.html",
+      "locale": "it",
+      "sha256": "20f9089ee00ed3fc45d7321c20e31341cc68f5515624297386763e80a9663e74",
+      "paritySha256": "e59de98e3dc95070c7838a5e74add097e767bf5c2e0dd09124ec29b67cf2b8ac"
+    },
+    {
+      "path": "/it/films/mur-du-son/",
+      "file": "it/films/mur-du-son/index.html",
+      "locale": "it",
+      "sha256": "4b70e4048e3e7033104cc5f547716dccbd2f984f6a14fcb7f5da53c5a25af9db",
+      "paritySha256": "ebc72e3c17815441627e132afbd84df09379755ab745bc275b59e393318c9973"
+    },
+    {
+      "path": "/it/films/niente/",
+      "file": "it/films/niente/index.html",
+      "locale": "it",
+      "sha256": "0a0c012edb447e2d96b7f015019ac5ddcb39b32355d7e21da87e0e037d04a8fa",
+      "paritySha256": "85bd0b30bab89bfa7cbcc0e10543cbea172959327ecad13c214a0e60f41baa38"
+    },
+    {
+      "path": "/it/films/parru/",
+      "file": "it/films/parru/index.html",
+      "locale": "it",
+      "sha256": "32657749208d90aca51a72c57ac98635f39b85ace428939bc228d50ccff82b67",
+      "paritySha256": "e4da89ea47c44cd3b653eb0008b872bc90a20560918daacb487a108044742442"
+    },
+    {
+      "path": "/it/films/piantone/",
+      "file": "it/films/piantone/index.html",
+      "locale": "it",
+      "sha256": "bb8d2947aa79ebee5672fb856995784a4a9de8866556df4dd95e5a835ea16e5f",
+      "paritySha256": "926a9b3861d88d89ca73be4330bc506ec76360fa21298399fd76d1e4aa326d77"
+    },
+    {
+      "path": "/it/films/pinocchio/",
+      "file": "it/films/pinocchio/index.html",
+      "locale": "it",
+      "sha256": "d033aa1a16f9c02cc41354c57d91ab7e90ebd83549c7123e870d89f0538ef0ad",
+      "paritySha256": "f7ff67efa0cae5b1d54fbd3aa60760ec4ca5737081338a0d9e6692c1f2cae0b3"
+    },
+    {
+      "path": "/it/films/playing-god/",
+      "file": "it/films/playing-god/index.html",
+      "locale": "it",
+      "sha256": "b9e9582eea04f9621f11e99899fd4b97392d7bba37ca2147531bbd6c28e399d8",
+      "paritySha256": "0f11d6245e533f27dac4a656a7082ec032baa2a1a1860c3b420051673185df7f"
+    },
+    {
+      "path": "/it/films/plutone/",
+      "file": "it/films/plutone/index.html",
+      "locale": "it",
+      "sha256": "83faf199c2333193add82461d973c8a54f08623f7d4f989842fd751444a87543",
+      "paritySha256": "7fc93b29acf78a0d36e6ef2fb6ad610f6c17e18c1165187253ca83d42c31d670"
+    },
+    {
+      "path": "/it/films/quand-tu-dors/",
+      "file": "it/films/quand-tu-dors/index.html",
+      "locale": "it",
+      "sha256": "d1850be6d3242effc7a15bb75d8c8d1833fc5418d79101a446c9675cf5d9cbb1",
+      "paritySha256": "c0ed66524936cd02e43d3868cec5e26af6d384a13e8d7fa6dba526bbb208e0ff"
+    },
+    {
+      "path": "/it/films/randaghi/",
+      "file": "it/films/randaghi/index.html",
+      "locale": "it",
+      "sha256": "02ae4f63a4a4fd1d437e94e343024f1ccf99ece9bbf2ea972c79c4a58e45604e",
+      "paritySha256": "fd62d563da2af57a42f88610a32227226b0687fbb5b8171e822659a147295e55"
+    },
+    {
+      "path": "/it/films/tempi/",
+      "file": "it/films/tempi/index.html",
+      "locale": "it",
+      "sha256": "aa7246064b23cf70609d78dd4cd3eba7ebba0d2bdc3daa40c735e068fd304239",
+      "paritySha256": "f65bc90a5ee41bb976c8462db5d1fead2944764b26c2a47022f81477508dd29d"
+    },
+    {
+      "path": "/it/films/teresina/",
+      "file": "it/films/teresina/index.html",
+      "locale": "it",
+      "sha256": "2903085026533c5ada143f80b35f40771ff7833669e5c966f4b8ea4874b729d1",
+      "paritySha256": "679709fc48aa8153ea1f0c6db864f91dc5ac3bb0f2ad861c450e86ca6dcdf274"
+    },
+    {
+      "path": "/it/",
+      "file": "it/index.html",
+      "locale": "it",
+      "sha256": "ef1241a2acea81e95e6494b10c9b2360947d94c7ec67971ac0bf288ced341c7f",
+      "paritySha256": "16669d627c12f160041883081be37065066646c887b9ebb708f0c200747b0c48"
+    },
+    {
+      "path": "/it/journal/after-the-lights/",
+      "file": "it/journal/after-the-lights/index.html",
+      "locale": "it",
+      "sha256": "7435bbd4ff9db30fd3523bef7a06fe2d567139b85134edde8d4110aec70e6d68",
+      "paritySha256": "d6aa02bd2e787f9c5f99636d41f05dbb18285e5c8e38f4ac7e4c216cba36e82d"
+    },
+    {
+      "path": "/it/journal/before-the-first-question/",
+      "file": "it/journal/before-the-first-question/index.html",
+      "locale": "it",
+      "sha256": "0ffaff8c1278a7b24c635e2e22494dfe876a6d93301813f7776fd2be7ea8db38",
+      "paritySha256": "f7159e1d134fffebc96397a7184ea25710164caa1e53304defc7dfac1175714d"
+    },
+    {
+      "path": "/it/journal/",
+      "file": "it/journal/index.html",
+      "locale": "it",
+      "sha256": "9506b2f86b93ecf5da09ca08b60f62deb765161315ca4c57537f8300dbafc894",
+      "paritySha256": "51022d5bef27717f43a00afe60577faae46f8e1c43063c5a93ae92ad632f1dfa"
+    },
+    {
+      "path": "/it/journal/short-is-a-form/",
+      "file": "it/journal/short-is-a-form/index.html",
+      "locale": "it",
+      "sha256": "ffd7a5ad63b6f73618fbda1dd5a5206904fa86d247bdc01a98b33be0ea273364",
+      "paritySha256": "8154819ca11e4e2ff921cfd3d263b645c6cbeab78d4d78d204b452e6c132f3ae"
+    },
+    {
+      "path": "/it/journal/what-the-cut-leaves-out/",
+      "file": "it/journal/what-the-cut-leaves-out/index.html",
+      "locale": "it",
+      "sha256": "9e32d876259d5f6ead924b2ee872ac92b8edc82242c25813c78aa031165f38d5",
+      "paritySha256": "c15b582304f66871ae3cc9353300871f2dede5f722640c8755c4ef8462c60727"
+    },
+    {
+      "path": "/it/media/ciao/",
+      "file": "it/media/ciao/index.html",
+      "locale": "it",
+      "sha256": "5047bcbc4edca32fa88ec6160beadd306108c5889b30e442a4d83aad3da14c51",
+      "paritySha256": "8c1947704baab46cdb8a7f930a4bcf413e68ae14df9c963f6008962f5922fce4"
+    },
+    {
+      "path": "/it/media/",
+      "file": "it/media/index.html",
+      "locale": "it",
+      "sha256": "bb756ae197eae9a5b8d800e3664b4781790ddc747321fc7d53a62448c086f38e",
+      "paritySha256": "fa7f4946049aa66dc6857cd232859ba07ff1de5cead44a8b8755a5b5c642d04a"
+    },
+    {
+      "path": "/it/media/programme/",
+      "file": "it/media/programme/index.html",
+      "locale": "it",
+      "sha256": "0642bd336e3c6098be5efe67cbbefb3a8ad3ddc5e9c9e8539d4b1a45720b29b8",
+      "paritySha256": "0b63afe1246cd5475f233fdeccac35786ae94ef4cfe4bb7eb96e0a04c4a950e3"
+    },
+    {
+      "path": "/it/media/retrospective/",
+      "file": "it/media/retrospective/index.html",
+      "locale": "it",
+      "sha256": "f99923c04fd0c1fe6202ccb151ea596bc888503f8ca4aba1ce2746cecf754f23",
+      "paritySha256": "632e5c5f35b024742ca1a7681dc7c19c1d9d34a02f9df479ac4cb830319dcc9c"
+    },
+    {
+      "path": "/it/newsletter/",
+      "file": "it/newsletter/index.html",
+      "locale": "it",
+      "sha256": "30e4856e1ced7eda8f904c5761d391e9b456d3d89f36965d7a6fe8fa7c220539",
+      "paritySha256": "05d528510ee4f2d9b94d814a5cfc24b2f49d9e279cf53d84bd90ec36e3d1a4f7"
+    },
+    {
+      "path": "/it/partners/",
+      "file": "it/partners/index.html",
+      "locale": "it",
+      "sha256": "4e111be0651bcc43c3a0c9755f6165ce1c69530537be48c563d08746bfe3dbc3",
+      "paritySha256": "d391faaa9317dfb94a8b2bf7a77a22bd36928b12c7b11cb2d64a4ccf1ecb880b"
+    },
+    {
+      "path": "/it/programme/actor-talks/",
+      "file": "it/programme/actor-talks/index.html",
+      "locale": "it",
+      "sha256": "32cd5966e7bdd72769ff4e5a98f3c8967c8bc454e66912377dd9865d4d199445",
+      "paritySha256": "22c115a651d3fbc472514ae109a3f08ee7abbeac0af58c5594c1edd2fe2b5679"
+    },
+    {
+      "path": "/it/programme/afterparty/",
+      "file": "it/programme/afterparty/index.html",
+      "locale": "it",
+      "sha256": "41c8876c6482e2c04cf107464f4ea34417a78fe18188bc639edac8ab5fd1c465",
+      "paritySha256": "309130ec793c9b0e69fbaed32456aa1a3add00b00ebcbd513f042b51d9f86295"
+    },
+    {
+      "path": "/it/programme/brunch/",
+      "file": "it/programme/brunch/index.html",
+      "locale": "it",
+      "sha256": "0b94549843ce0eeed5ea9c239cadde5c898cd4a2cd1e3cba488eb44bb2d50e39",
+      "paritySha256": "9f396824c04e0c82e7f51abbfb8a2295a36d0d3445215bdfe0a84ed9a9006f3c"
+    },
+    {
+      "path": "/it/programme/contributors/",
+      "file": "it/programme/contributors/index.html",
+      "locale": "it",
+      "sha256": "d4a888ce3feeddc4f289ca8808374530be899d8bf0a63583d0b85cdb09557ff7",
+      "paritySha256": "77b7f3c9b4f7d50464f0402f3c075c1d50f4fde931cec77e48b7b4ea1336e19c"
+    },
+    {
+      "path": "/it/programme/director-talks/",
+      "file": "it/programme/director-talks/index.html",
+      "locale": "it",
+      "sha256": "b7e3badf478087053bb78515846b57b026d3f91f0e261e7f4213edaa9ef0d85a",
+      "paritySha256": "94ea572218ebb7381188035c913dd0fc2f6658d6d78dd7195e0850d1005749d1"
+    },
+    {
+      "path": "/it/programme/film-education/",
+      "file": "it/programme/film-education/index.html",
+      "locale": "it",
+      "sha256": "3a112273a74e4b8e55a7b7e19af1247384add36d415c53a2326fbee681802ad8",
+      "paritySha256": "33dbca087a0cbee701510ddec00471edc221ddcdf0225bc0d667fcd67941734f"
+    },
+    {
+      "path": "/it/programme/fri-day/",
+      "file": "it/programme/fri-day/index.html",
+      "locale": "it",
+      "sha256": "a706f1c2cce85d5b3548d2f8f72075b8fc744d56ac3b35b3bc5705f322f86897",
+      "paritySha256": "b47ccf2116b8ac08bd91f9e3edca90cd1838a318b1caa0947c395d48e7ea574e"
+    },
+    {
+      "path": "/it/programme/fri-guests/",
+      "file": "it/programme/fri-guests/index.html",
+      "locale": "it",
+      "sha256": "26a65cee632d0b17144926ab6f96a562d21e66ffd257d9264796cc98bcf03df0",
+      "paritySha256": "d94059ca44848f038a5c4a9152898637c22d0d2f154a104903283780deb3891d"
+    },
+    {
+      "path": "/it/programme/fri-night/",
+      "file": "it/programme/fri-night/index.html",
+      "locale": "it",
+      "sha256": "6f10da5d5ed213d5aa0be829918b2d0186da22ba48307149a07fbb167559f6c9",
+      "paritySha256": "f143e6d2bce0716ff2f8529dfa540e06a6d04647e884346a5e1ca6e92af12598"
+    },
+    {
+      "path": "/it/programme/",
+      "file": "it/programme/index.html",
+      "locale": "it",
+      "sha256": "b96f25d3138f7cce4a7d97199a58e3b3575ef335ec8272d883668e48925e518f",
+      "paritySha256": "e99060498e98fb34acd0fbb3261ee0ce7b961fb743f1576691004b3b89425eba"
+    },
+    {
+      "path": "/it/programme/industry-interviews/",
+      "file": "it/programme/industry-interviews/index.html",
+      "locale": "it",
+      "sha256": "25f92c9fca4cc19f43587c50b10f235c7a9ea3a067fce56656b9ffdcc4c25dac",
+      "paritySha256": "6fea5727d2805d57a060f620c65bf9eb86978f7f2f9fde09b55c6ca6a4892f87"
+    },
+    {
+      "path": "/it/programme/industry-networking/",
+      "file": "it/programme/industry-networking/index.html",
+      "locale": "it",
+      "sha256": "3424b2c114a189aaa3dda164684847b37e67b1a094242f2cdbec3314b9f31d67",
+      "paritySha256": "3858e605bfe77a43ba34e2e19d49ac7faa0283ee0ffd5b0e0543e2eec94fdfad"
+    },
+    {
+      "path": "/it/programme/masterclasses/",
+      "file": "it/programme/masterclasses/index.html",
+      "locale": "it",
+      "sha256": "e70e8c97c0277912761d3f3f53fbbef4f8fd781e6c6e32c752afa56aba482e56",
+      "paritySha256": "ad4d54ed44d873594af630032f114bec604fdd8b6c426e3c985596b9e3902d25"
+    },
+    {
+      "path": "/it/programme/opening/",
+      "file": "it/programme/opening/index.html",
+      "locale": "it",
+      "sha256": "d53260d8e1613fb97a03b58e7b5c6b94f83d963945b9ab2ddaae765499ee10ca",
+      "paritySha256": "277a06cc18394361758d1010b96d004de9a027725af418181855e924bee86b5e"
+    },
+    {
+      "path": "/it/programme/partners/",
+      "file": "it/programme/partners/index.html",
+      "locale": "it",
+      "sha256": "e5a2a6680378a8a2ab9526e3bfa57d42cd29d01e57e83ac5eb62904c40b586d9",
+      "paritySha256": "7438119dd4e8ac9010a2e189919b601efea1cd4a76adb06699e5e730c6fdd090"
+    },
+    {
+      "path": "/it/programme/podcast-studio/",
+      "file": "it/programme/podcast-studio/index.html",
+      "locale": "it",
+      "sha256": "22d813acabd6f28032717036c13e1b11f3f3360a97d5564454cf5186ecaffe25",
+      "paritySha256": "5702b6bd035c6d8a4f14d374c8885953cd8a034bd39d5ef920768d3bfad7dcbc"
+    },
+    {
+      "path": "/it/programme/premiere/",
+      "file": "it/programme/premiere/index.html",
+      "locale": "it",
+      "sha256": "76d1ebe857a8ba44edff12a685595c529d1cf29b4fe3813679b3e86c8d23e72f",
+      "paritySha256": "8974262008767dcedc02ad21d79b5412307225cf3b5476c61a18fc2821decdb5"
+    },
+    {
+      "path": "/it/programme/press-conference/",
+      "file": "it/programme/press-conference/index.html",
+      "locale": "it",
+      "sha256": "5c3dc4a210b8d2e6bfa984c50e946dab5adf43dac21f7445bc9752bfe59345ab",
+      "paritySha256": "4bb6a81c3d506a2d4cd87e0690bd82f80057516968475a7920a422f675cc8024"
+    },
+    {
+      "path": "/it/programme/press-interviews/",
+      "file": "it/programme/press-interviews/index.html",
+      "locale": "it",
+      "sha256": "458286fa82daed9ce21f3262090d309be882047b4a97c787a0c2bcea5172a151",
+      "paritySha256": "0c1d5bc0dc22e52f3f28ea881cde4076c71300f604d25dc78a5f617925b4a1eb"
+    },
+    {
+      "path": "/it/programme/sat-day/",
+      "file": "it/programme/sat-day/index.html",
+      "locale": "it",
+      "sha256": "77b29751f828978dd4e8e1626ff0188f7245ca4d523028db86dfcda567551975",
+      "paritySha256": "41bdbaac83b90cfe85d00ba36f56b2574d62b113dae4509c9adda557c13060eb"
+    },
+    {
+      "path": "/it/programme/sat-night/",
+      "file": "it/programme/sat-night/index.html",
+      "locale": "it",
+      "sha256": "d6797fdd2ad79a2475b91060702dbea59d20c203326d9326eee3cd4cb489112d",
+      "paritySha256": "3968a4fa23d8616ca80b2191088b60d72dc0eb026f7df4bb6a3a34a40310f232"
+    },
+    {
+      "path": "/it/programme/school-films/",
+      "file": "it/programme/school-films/index.html",
+      "locale": "it",
+      "sha256": "ad26c73035de9afa4cf2887d62cf38505818bcd3ca9ae4c51d3db2e92456902a",
+      "paritySha256": "e6d95b7a3e7e60226d78a768e0962c6dc389eedd56121a2ef7d49e60028d69d1"
+    },
+    {
+      "path": "/it/programme/school-guests/",
+      "file": "it/programme/school-guests/index.html",
+      "locale": "it",
+      "sha256": "5817f728f12a0269413c5a7895f3550bd79f05a34c804cf1a13b70306a2ed575",
+      "paritySha256": "598f05bd7a611b39ce71338f0c450c1b982bcb05b0d18253e1119f1b504b3087"
+    },
+    {
+      "path": "/it/programme/selection/",
+      "file": "it/programme/selection/index.html",
+      "locale": "it",
+      "sha256": "a09071910d15ff757fb6a80b7421161a70937f4594a9c610a9d00997736cff9f",
+      "paritySha256": "5b81b6db101bb8b512a2dc07d7730b7a1ef84ec73498e5fb5f2d0716a0adbb6d"
+    },
+    {
+      "path": "/it/programme/social/",
+      "file": "it/programme/social/index.html",
+      "locale": "it",
+      "sha256": "7aea92f8a7f782b21f702aa79e1e6b9ed208dabba2ac1a3099f460fba3a5b4e8",
+      "paritySha256": "a42cd189965db6c997654156d5a7603b646ad8d6fd8c0ea655b0db1ad044f9e5"
+    },
+    {
+      "path": "/it/programme/student-discussions/",
+      "file": "it/programme/student-discussions/index.html",
+      "locale": "it",
+      "sha256": "767278c56fcd8967ddb429c8eb58ec1d0046969236f2277e21e73c22f62e5204",
+      "paritySha256": "6a373c8a4c1ec419579da6f9b1354d03fd59fc50aa647911cdf320f1cef13639"
+    },
+    {
+      "path": "/it/programme/taxidrivers-exhibition/",
+      "file": "it/programme/taxidrivers-exhibition/index.html",
+      "locale": "it",
+      "sha256": "53e5fd7267cee772d62e8c8fe6739c00ba7c3ff5be9f6e3cc59c9357f72bcc85",
+      "paritySha256": "097f9ecc7b752dc7f19648642af081ba7419c1e2d2a5835638ab3936469ae4a9"
+    },
+    {
+      "path": "/it/programme/thu-day/",
+      "file": "it/programme/thu-day/index.html",
+      "locale": "it",
+      "sha256": "c96ad859a0e181776fe51c36668beca02da5b6fda270f8edb7cffb44bae712f4",
+      "paritySha256": "2de3d97b3c5d0336c67429c4d151a96730a7501d9f6534ae4d15a8b7a40632dc"
+    },
+    {
+      "path": "/it/programme/thu-night/",
+      "file": "it/programme/thu-night/index.html",
+      "locale": "it",
+      "sha256": "f2a66d67b5c91600ef893c48650ae26c0aa061cadafad8d8961ce1fecbffb7b8",
+      "paritySha256": "767d336f613893c95e954bf9b7dc2ccc1ddd7a3aa850b3f76bbd6340642cd6c6"
+    },
+    {
+      "path": "/it/programme/thu-qa/",
+      "file": "it/programme/thu-qa/index.html",
+      "locale": "it",
+      "sha256": "4c8afbd1b36a75e0a0c14d6d80060cc0d20e5ac3517f98f52f04482ecff11ec4",
+      "paritySha256": "d52ca60e78cfaaa0c735a7f1138b5d8e83f79101e64d937d833f1f8734134e91"
+    },
+    {
+      "path": "/it/programme/workshops/",
+      "file": "it/programme/workshops/index.html",
+      "locale": "it",
+      "sha256": "3e8f8b67042c6ff49f5de6efa5cf2a0549a291cd937db29a10f05577f650a843",
+      "paritySha256": "837aa4870a9b540a58c986f6dd50ae0ee1eb51f99275f74520aa6cf932cec107"
+    },
+    {
+      "path": "/it/programme/wrap/",
+      "file": "it/programme/wrap/index.html",
+      "locale": "it",
+      "sha256": "a6166616eac297acf6ff57300c381d673a4a47faecb1f842c3feb46efffe282f",
+      "paritySha256": "d68c06d3c8076b1bca754f4054f1ba71dddbf883b3e46353ec7376c5db216c19"
+    },
+    {
+      "path": "/it/programme/young-workshops/",
+      "file": "it/programme/young-workshops/index.html",
+      "locale": "it",
+      "sha256": "723a6ade9e61a4b3d30e55c35c63678bafedf844606a8f5d5bf2abbaef112924",
+      "paritySha256": "0be7cebb08c7ee4bdb3c4851cf068cb088750019eb9db5e413a2effde1f6edc6"
+    },
+    {
+      "path": "/it/tickets/",
+      "file": "it/tickets/index.html",
+      "locale": "it",
+      "sha256": "ca5f4c5fa754914ba5c492706ec961a53aea1e0a502997a956afd394a5df49a0",
+      "paritySha256": "66ffdf8213113307de7c06050c7a706c1831151844eccd02a016dcecf92d45b0"
+    },
+    {
+      "path": "/it/venues/acud/",
+      "file": "it/venues/acud/index.html",
+      "locale": "it",
+      "sha256": "dbb2c0e49b05d186705e89cbdb2a9ba8a983f0c561eff364fdc0c6a991570fd7",
+      "paritySha256": "0ba6bd227aec38854eb12d0329034f8ff0f8da75d412e71ad7fc8bafe87c9b7e"
+    },
+    {
+      "path": "/it/venues/il-kino/",
+      "file": "it/venues/il-kino/index.html",
+      "locale": "it",
+      "sha256": "0f9a0cea9719733878ec19ee1b81b2a5a7375a5eeae705874ee5b884be7dbe0c",
+      "paritySha256": "ab631ebdce9b82dd7af24afb0c5802d7315ab63777e0b860b72dd632841889f9"
+    },
+    {
+      "path": "/it/venues/",
+      "file": "it/venues/index.html",
+      "locale": "it",
+      "sha256": "84face0e3bca298010f319460ed30136be73bfab99ddda1dcd8fcee5d1a0940d",
+      "paritySha256": "ada74772fddfdd69994668eddeb5975a765763777abd1b2b2b1102fb27e4a20b"
+    },
+    {
+      "path": "/it/venues/lichtblick/",
+      "file": "it/venues/lichtblick/index.html",
+      "locale": "it",
+      "sha256": "f0d5cc2755cbc54818c5d8cce0454e30ee7525252ac03b00ec2d6742c05b34e3",
+      "paritySha256": "95c7d7dcf07a44c3919e2e8d8ef2f0f5cb0071f9cf5cd39e4d45cae86dc946e7"
+    }
+  ],
+  "bundles": [
+    {
+      "path": "assets/barlow-condensed-latin-800-normal-BKzMuPgK.woff2",
+      "bytes": 22464,
+      "sha256": "2515494e8cc2ca07c86ea78766cfa104b796aa6ed5d66821c01d51dbb0b52bce"
+    },
+    {
+      "path": "assets/barlow-condensed-latin-800-normal-e9GbPXiK.woff",
+      "bytes": 18724,
+      "sha256": "8ac1acb3ce8849a2fb0160f778099fc48a440d4f50b6121cd66e628816c2fb2b"
+    },
+    {
+      "path": "assets/index-BD4BJuJR.css",
+      "bytes": 84640,
+      "sha256": "d9aa32fb3e70b13a5e7121ff3fc8fd37e655d41c694f60d2906cc93d88ccad75"
+    },
+    {
+      "path": "assets/index-Dy4tYseW.js",
+      "bytes": 385268,
+      "sha256": "5f9d034d593c5bb134ac51af29c9ee6043b9e77f9936e1594f1da3996dd6581d"
+    },
+    {
+      "path": "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "bytes": 25960,
+      "sha256": "ca157063339ac4ad418f214f3abfed119b0798ab4d377386ce5c9e5a7a435ebd"
+    },
+    {
+      "path": "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "bytes": 18748,
+      "sha256": "71d5ee93cc1e9f1d520a3a8b66456de18c7879d8df09d57fcd2eaff75fef0075"
+    },
+    {
+      "path": "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "bytes": 11232,
+      "sha256": "6e9e020a25f9b56d418f2c085b1d3c09725a4da23fe693a5b463064606732190"
+    },
+    {
+      "path": "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+      "bytes": 18996,
+      "sha256": "1be3448e292fbf05ffe176fe1e43f135013d50b1e7d324ad1a558f623d3bb6f6"
+    },
+    {
+      "path": "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "bytes": 85068,
+      "sha256": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956"
+    },
+    {
+      "path": "assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "bytes": 48256,
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+    },
+    {
+      "path": "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "bytes": 10252,
+      "sha256": "5c66f9e07e90c6d4ac4922cc68d60de26c17b1858e677fb5e603fce3952b3ff2"
+    }
+  ]
+}

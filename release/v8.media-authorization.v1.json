@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "status": "approved-for-online-publication",
+  "authorizedBy": "Project owner, explicit confirmation in this Codex conversation",
+  "confirmationDate": "2026-11-24",
+  "confirmation": "ALL media assets used in the approved local V8 presentation are cleared for online publication. Necessary written releases (liberatorie) and permissions are held by the project owner. This includes every asset in ISFD-V8-Presentation-Media-Approval.txt without exceptions.",
+  "evidenceType": "Project-owner rights attestation; underlying release documents remain with owner",
+  "scope": "Complete approved local V8 presentation, online publication on italyshortfilmdays2027.rawdrivers.org, including existing derivatives, photographs, videos, audio, exhibition visualizations, covers, collages, trophy renders and animations",
+  "assets": {
+    "presentation-media/cinema/acud-entrance-1120.webp": {
+      "bytes": 21220,
+      "sha256": "53237262b8abedbd1e33933abe3cbe87ee2418e4d86477c33c7797b44c911e9d"
+    },
+    "presentation-media/cinema/acud-entrance-480.webp": {
+      "bytes": 8956,
+      "sha256": "3857b967d4197a1b9aebce36ecb32f01e41f63d87f40aaf8f50cc61f5d1172f1"
+    },
+    "presentation-media/cinema/audience-loop.mp4": {
+      "bytes": 324392,
+      "sha256": "7bb2630b4810b11407a914c15d57a1e89d47f98a55763daffb4844f143371126"
+    },
+    "presentation-media/cinema/audience-poster.webp": {
+      "bytes": 34194,
+      "sha256": "c7f633eb2a41bc088fcabe88e622e4b6e1c27b4feabac2a461e1acee24457d63"
+    },
+    "presentation-media/cinema/cameraman-medium-540.mp4": {
+      "bytes": 4807247,
+      "sha256": "2bddde666e7e35647203b28f663a5847ae381ea9cdd25984436fba9e456777b8"
+    },
+    "presentation-media/cinema/cameraman-medium-720.mp4": {
+      "bytes": 7857795,
+      "sha256": "1fa71fc2cf7700adda7e0ee0c08002859fc7a733b5a33ed9b130fd9076059c13"
+    },
+    "presentation-media/cinema/cameraman-poster.webp": {
+      "bytes": 36608,
+      "sha256": "167e1bab0a25d607cba8599008e5bdeeb91484e703352489b0bd881144dd5e4f"
+    },
+    "presentation-media/cinema/cameraman-preview.mp4": {
+      "bytes": 306868,
+      "sha256": "12b9877497d75a14c01ca2834273339005d6044baa95726050782d7b87a3faf2"
+    },
+    "presentation-media/cinema/cameraman-turntable.mp4": {
+      "bytes": 246392,
+      "sha256": "570f4bbe58db54c841e4cce790a73d47d84dce7930797ecc39aab842fb342755"
+    },
+    "presentation-media/cinema/ceremony-cut-poster.webp": {
+      "bytes": 68290,
+      "sha256": "69d6fa34bbbdc55b12caa5b544763aaeef7e622262a27e89977c07084d743907"
+    },
+    "presentation-media/cinema/ceremony-cut.mp4": {
+      "bytes": 6567325,
+      "sha256": "ff07a24336b831882de896b102de8493af48f6f837378fdc948e7add9fc71a48"
+    },
+    "presentation-media/cinema/ceremony-excerpt.mp4": {
+      "bytes": 336919,
+      "sha256": "5963798f52e1db3737b51c6a9710dcdab1c55e6f2529ec2ab67063dfeb477e7e"
+    },
+    "presentation-media/cinema/ceremony-finale.mp4": {
+      "bytes": 4363354,
+      "sha256": "641a47c2c5aee64bde175edbd83c2b8990f27d021ba24897c8b34dc22223be7f"
+    },
+    "presentation-media/cinema/ceremony-poster.webp": {
+      "bytes": 9042,
+      "sha256": "2d3bf2702b402c294200b204247ad55e83c3b79c00bb0941424df26e83909e8a"
+    },
+    "presentation-media/cinema/discussion-excerpt.mp4": {
+      "bytes": 448127,
+      "sha256": "87ec38ec7fd39d3d99a7afffd79c43c5e6eaeed753904e87174590daf70a7dcd"
+    },
+    "presentation-media/cinema/discussion-poster.webp": {
+      "bytes": 14992,
+      "sha256": "f88e72d44c4470a48cf8d14e6cc19ef5ec800e878f188d925b6b03d854fbe671"
+    },
+    "presentation-media/cinema/finale-poster.webp": {
+      "bytes": 12596,
+      "sha256": "5200994a0d559aff78ddbf64bdd9dab4f348762150752bd1004be3743813efb0"
+    },
+    "presentation-media/cinema/gathering-excerpt.mp4": {
+      "bytes": 398553,
+      "sha256": "67841c00f13d73556193ec0086cd243dbf158e5cf5c65c3a9484ebb76b9a40d4"
+    },
+    "presentation-media/cinema/gathering-poster.webp": {
+      "bytes": 70842,
+      "sha256": "d7afb9ca48491fd7a45d347a01898ba9639efe43b3c0b0b319d0b8fbeb06a8d7"
+    },
+    "presentation-media/cinema/lichtblick-exterior-1120.webp": {
+      "bytes": 56970,
+      "sha256": "bd6e4ade5ab62a70f4688866e28c7446657ae2d7543d43cef3db384405c55b32"
+    },
+    "presentation-media/cinema/lichtblick-exterior-480.webp": {
+      "bytes": 18056,
+      "sha256": "8b5aaec5c3e321cbad788542c520e70a135f9ce4be073c75fc76df25d1ac77d9"
+    },
+    "presentation-media/cinema/turntable-back.webp": {
+      "bytes": 3796,
+      "sha256": "5ca53797a372d47307c8781758343aa2ecf6d7e3c622d035dd01d98b3b639280"
+    },
+    "presentation-media/cinema/turntable-poster.webp": {
+      "bytes": 6452,
+      "sha256": "bf7e7739ab37731703133747b77de4777e76788864c2d069541216497eade747"
+    },
+    "presentation-media/cinema/turntable-quarter.webp": {
+      "bytes": 3408,
+      "sha256": "a9220a6f8a4eaa8e3fde4caee9a567c7a7a9af1dddddd71fccf0f661a2b9bd59"
+    },
+    "presentation-media/cinema/turntable-three-quarter.webp": {
+      "bytes": 3278,
+      "sha256": "547ae2f344bfbb1dca2046c330972e2c3ef4d2d9c61c6b2680921e62ca8497c2"
+    },
+    "presentation-media/photos/afterparty-reference-1440.webp": {
+      "bytes": 134264,
+      "sha256": "d8675962f3c867f0d745151c306c29154632a9bdfa5afaa99b2a40326b9f3323"
+    },
+    "presentation-media/photos/afterparty-reference-640.webp": {
+      "bytes": 38390,
+      "sha256": "0dbd7374824d0c6d4539d229af2f482d62246f8f84da4d432e722422a24d8efb"
+    },
+    "presentation-media/photos/afterparty-reference-mobile.webp": {
+      "bytes": 74376,
+      "sha256": "879139d9f449377c6ae630613e9fb10fd3449fe439df01471d288323ff0c68f6"
+    },
+    "presentation-media/photos/award-1280.webp": {
+      "bytes": 95344,
+      "sha256": "e5100587711798b313c9b73e4a2c03eaf35126c981a7831da9b34c8c9449c911"
+    },
+    "presentation-media/photos/award-640.webp": {
+      "bytes": 25866,
+      "sha256": "c00919720c0f1f35163b193b38928ffdf72d7992b5d7b09c8cbfdad54eb610c4"
+    },
+    "presentation-media/photos/conversation-1280.webp": {
+      "bytes": 94152,
+      "sha256": "3a7f58b8e1cd67edba262002b19e917b5cf4fc42aa6c732767af2060d1b6a9b2"
+    },
+    "presentation-media/photos/conversation-640.webp": {
+      "bytes": 22320,
+      "sha256": "6790e1956a3b37e0f19a4feaf8481801723612e6891738f77262df6915f853ed"
+    },
+    "presentation-media/photos/encounter-1280.webp": {
+      "bytes": 44430,
+      "sha256": "86e3804723d95d597b284e970f77043a4c02e11cb256e3ef64ea4219626f4b9d"
+    },
+    "presentation-media/photos/encounter-640.webp": {
+      "bytes": 18566,
+      "sha256": "11216af84baba38c3fc2bbc6867eec34f3f29db4ba9ab5f641fc8200da8df235"
+    },
+    "presentation-media/photos/festival-critique-collage-1320.webp": {
+      "bytes": 134060,
+      "sha256": "6c8bd332781cac9c858342621531fb64a8c0ca6de472ed11b9216695c711a913"
+    },
+    "presentation-media/photos/festival-critique-collage-2172.webp": {
+      "bytes": 281988,
+      "sha256": "acf3bf35bd5d22ec6e04f877e003a7443721a28ac4fe35dca7a65305525213e7"
+    },
+    "presentation-media/photos/festival-critique-collage-660.webp": {
+      "bytes": 46422,
+      "sha256": "4567e8cc3ab5730928f86907db2928c43ec62c4b3ba191e910a6e0b4bda0c95f"
+    },
+    "presentation-media/photos/films-audience-1280.webp": {
+      "bytes": 64568,
+      "sha256": "6521fb3111dacd7a5fef822d87943fc6980c36a9412b7fd9d3e31a756b54a5ea"
+    },
+    "presentation-media/photos/films-audience-1920.webp": {
+      "bytes": 182812,
+      "sha256": "04acc5c272c946c63c5837ab10772f629eb65cea57bac3b4b2a59a8baba368c4"
+    },
+    "presentation-media/photos/films-audience-640.webp": {
+      "bytes": 22998,
+      "sha256": "a8bbfb1e69ed9884f4137c81f6605399a3a32c150034e512e9824fca511e7412"
+    },
+    "presentation-media/photos/foyer-1280.webp": {
+      "bytes": 133782,
+      "sha256": "8f5c26af71fddb7f178ff877bc27a9b18408e388a7c2584d08022f51fda3ffc7"
+    },
+    "presentation-media/photos/foyer-640.webp": {
+      "bytes": 38176,
+      "sha256": "ee9fbab97e73c7c31814f6ae74b2553f85c6432e4092f510bb7b3d7783324ce5"
+    },
+    "presentation-media/photos/portrait-1280.webp": {
+      "bytes": 34528,
+      "sha256": "d0995257c660bad67c13d539585457cc2a1dbf040d85032d95e3174cc7f9df58"
+    },
+    "presentation-media/photos/portrait-640.webp": {
+      "bytes": 13176,
+      "sha256": "445ff1b04b53bd3c991df0863168c383e48dcffa7aeac3c82ee43b404acd02f9"
+    },
+    "presentation-media/photos/screening-1280.webp": {
+      "bytes": 58386,
+      "sha256": "295b8b56e86ed3022c995b5d56fe8350aa8cbbc48f1f8ba3f539f80b5f4b580b"
+    },
+    "presentation-media/photos/screening-640.webp": {
+      "bytes": 21850,
+      "sha256": "97f92f52be5a983584677c3501af127b1787711ad97e0ec17b8a82a91ee58f5d"
+    },
+    "presentation-media/photos/soft-landing-1000.webp": {
+      "bytes": 67958,
+      "sha256": "79d9575166df12387eb8f445b94060e07502adfa0bb8d26703d6af3f58a7e320"
+    },
+    "presentation-media/photos/soft-landing-480.webp": {
+      "bytes": 23650,
+      "sha256": "14ee5fc63ec018763708ac18c329eac3aaa0928db713d52902b8cca71a375a79"
+    },
+    "presentation-media/photos/soft-landing-800.webp": {
+      "bytes": 44928,
+      "sha256": "269b1475728ee61f5625ba9991251d6c201a57db7f4d96fb5ac78816063fe4f1"
+    },
+    "presentation-media/photos/soft-landing-mobile.webp": {
+      "bytes": 44678,
+      "sha256": "3badcef6cd8de6cf82af81e3ea68635001824dafd527a9064b995e25f021ec99"
+    },
+    "presentation-media/photos/speaker-1280.webp": {
+      "bytes": 85940,
+      "sha256": "10d2926bd8c739df0fc96acf46812ef6d8444f6d560ec59b3ba168f74096d626"
+    },
+    "presentation-media/photos/speaker-640.webp": {
+      "bytes": 24238,
+      "sha256": "01e56a66b280c662a6c858867f692f4dc84a1cc2b5747092c54be08eab92320c"
+    },
+    "presentation-media/photos/taxidrivers-cover-1.webp": {
+      "bytes": 18344,
+      "sha256": "73e51f4c4e602942cc4a1292827f983ea5906c63b7da35280f8a1a52891cd41f"
+    },
+    "presentation-media/photos/taxidrivers-cover-2.webp": {
+      "bytes": 20776,
+      "sha256": "1b90e66f83d1e6a0ce6b56cefa494d022627a9eac44921753d9430b93596f1a5"
+    },
+    "presentation-media/photos/taxidrivers-cover-3.webp": {
+      "bytes": 27642,
+      "sha256": "65ee586f43ab120f7955826526ee8fc5beec647c335697ac92d8dc56e7c15399"
+    },
+    "presentation-media/photos/taxidrivers-cover-4.webp": {
+      "bytes": 28130,
+      "sha256": "3aae6e5ccefb46d6f5f1d1c83e5635d2fd3fa7f1820203383ce65975c93d4a9a"
+    },
+    "presentation-media/photos/taxidrivers-cover-5.webp": {
+      "bytes": 25542,
+      "sha256": "7214c626bb89e536d18bd1e0f984ba906426710ee6d9c8fd78be9f38f166c748"
+    },
+    "presentation-media/photos/taxidrivers-cover-6.webp": {
+      "bytes": 34394,
+      "sha256": "f439ef5ae1e3842dd54cc4d2cc5cf7183e0005f79603a13061180ead8595a5db"
+    },
+    "presentation-media/photos/taxidrivers-gallery-archive-1200.webp": {
+      "bytes": 177942,
+      "sha256": "4daa959f4ab22a1834354865c30b8a8251ed8d0bcf471f9ac1966ba72ffd05e7"
+    },
+    "presentation-media/photos/taxidrivers-gallery-archive-1536.webp": {
+      "bytes": 264584,
+      "sha256": "dd510a0d696016d76c3ad16e37740c5988a0b23b995d548cd7951ec404dc34a1"
+    },
+    "presentation-media/photos/taxidrivers-gallery-archive-640.webp": {
+      "bytes": 65506,
+      "sha256": "002a732625e1a916ec44d82a5d9789890970979354e71d97cea182ac93962993"
+    },
+    "presentation-media/photos/taxidrivers-gallery-cinematic-1200.webp": {
+      "bytes": 205548,
+      "sha256": "96749e97b5a6a862419c00f7a4465fb356ec41dd8103ca1a4011cf740bee8bc2"
+    },
+    "presentation-media/photos/taxidrivers-gallery-cinematic-1672.webp": {
+      "bytes": 340414,
+      "sha256": "4574d58f2da53fb9115ce616599bd5c2793e47ff695769c771ae5de623b82b72"
+    },
+    "presentation-media/photos/taxidrivers-gallery-cinematic-640.webp": {
+      "bytes": 73778,
+      "sha256": "56714ffee368aa76895d66e224b6e8ff020ecf0b80379ca7e7ba2683ba1035d2"
+    },
+    "presentation-media/photos/taxidrivers-gallery-contemporary-1200.webp": {
+      "bytes": 176702,
+      "sha256": "59a2ce041e464e427b005ce21128ec37db902eebec951152bcb64f0020c090f1"
+    },
+    "presentation-media/photos/taxidrivers-gallery-contemporary-1672.webp": {
+      "bytes": 295462,
+      "sha256": "821f0651e108c29a2374bc390a70839c284c73c934a6daad0bb175e2a71da9fe"
+    },
+    "presentation-media/photos/taxidrivers-gallery-contemporary-640.webp": {
+      "bytes": 62220,
+      "sha256": "1d80d6a54e0aecb76195e7d1f2d97ff938d295c89493e220bf0a30d375d487f0"
+    }
+  },
+  "credits": "Preserve existing displayed credits; no new photographer or event-identity claims inferred."
+}

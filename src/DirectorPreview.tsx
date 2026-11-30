@@ -1,4 +1,5 @@
-import { useState, type FormEvent } from "react";
+import { ReviewPhoto, photoReviewEnabled } from "./ReviewPhoto";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowUpRight, Aperture, Play, QrCode } from "lucide-react";
 import { l, visible, type Festival, type Locale } from "./content";
 import { link } from "./routes";
@@ -6,7 +7,7 @@ import { ui } from "./copy";
 import { FilmCard } from "./Experience";
 import { releaseV61 } from "./release-mode";
 import { festivalTrailerId, festivalTrailerUrl } from "./festival-trailer";
-import { FestivalPartners } from "./FestivalPartners";
+import { allowsVideoPreview, claimPlayback, releasePlayback } from "./video-playback";
 
 const copy = {
   preview: l(
@@ -58,6 +59,16 @@ const copy = {
       "Redaktion und Gastfreundschaft",
     ),
   ],
+  historic: l(
+    "2026 festival partners",
+    "Partner del festival 2026",
+    "Festivalpartner 2026",
+  ),
+  sponsor: l(
+    "2026 main sponsor",
+    "Sponsor principale 2026",
+    "Hauptsponsor 2026",
+  ),
   deck: l(
     "Partnership presentation",
     "Presentazione per i partner",
@@ -150,53 +161,78 @@ export function PreviewMark({ locale }: { locale: Locale }) {
 
 const trailerUrl = "https://www.youtube.com/watch?v=kCt7OSTjVGY";
 export function Trailer({ locale }: { locale: Locale }) {
-  const [loaded, setLoaded] = useState(false);
+  const stage = useRef<HTMLDivElement>(null);
+  const [mode, setMode] = useState<"preview" | "manual">();
+  const id = releaseV61 ? festivalTrailerId : "kCt7OSTjVGY";
+  const website = releaseV61 ? festivalTrailerUrl : trailerUrl;
+
+  function activate(next: "preview" | "manual") {
+    if (!stage.current || mode === next || mode === "manual" ||
+      !claimPlayback(stage.current, next, () => setMode(undefined))) return;
+    setMode(next);
+  }
+
+  function stopPreview() {
+    if (mode !== "preview") return;
+    if (stage.current) releasePlayback(stage.current);
+    setMode(undefined);
+  }
+
+  useEffect(() => {
+    const node = stage.current;
+    if (node) return () => releasePlayback(node);
+  }, []);
+
+  useEffect(() => {
+    const node = stage.current;
+    if (mode !== "preview" || !node) return;
+    const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    function suspend() {
+      if (!motion.matches || !node) return;
+      releasePlayback(node);
+      setMode(undefined);
+    }
+    motion.addEventListener("change", suspend);
+    suspend();
+    return () => motion.removeEventListener("change", suspend);
+  }, [mode]);
+
   return (
-    <section
-      className="v3-trailer"
-      aria-labelledby="trailer-title"
-      id="trailer-2026"
-    >
-      <div className="v3-trailer-frame">
-        {loaded ? (
-          <iframe
-            ref={(frame) => {
-              frame?.focus();
-            }}
-            title={copy.trailer[locale]}
-            src={releaseV61 ? `https://www.youtube-nocookie.com/embed/${festivalTrailerId}?autoplay=0` : "https://www.youtube-nocookie.com/embed/kCt7OSTjVGY?autoplay=1"}
-            allow={releaseV61 ? "encrypted-media; picture-in-picture; fullscreen" : "autoplay; encrypted-media; picture-in-picture; fullscreen"}
-            allowFullScreen
-            referrerPolicy="strict-origin-when-cross-origin"
-          />
-        ) : (
-          <button
-            type="button"
-            className="v3-play"
-            onClick={() => setLoaded(true)}
-            aria-label={copy.play[locale]}
-          >
-            <span className="v3-reel" aria-hidden="true">
-              <Aperture />
-            </span>
-            <span>
-              <Play size={17} aria-hidden="true" />
-              {copy.play[locale]}
-            </span>
-          </button>
-        )}
+    <section className="v3-trailer" aria-labelledby="trailer-title" id="trailer-2026">
+      <div className="v3-trailer-frame v8-youtube-trailer" ref={stage} data-mode={mode}
+        onPointerEnter={(event) => {
+          if (event.pointerType === "mouse" && allowsVideoPreview()) activate("preview");
+        }}
+        onPointerLeave={stopPreview}
+        onFocusCapture={(event) => {
+          if (event.target.matches(":focus-visible") && allowsVideoPreview(false)) activate("preview");
+        }}
+        onBlurCapture={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget)) stopPreview();
+        }}>
+        {releaseV61 && !mode && <img src="/v61-media/hero-poster-small.webp" alt="" width={640} height={360} loading="lazy" />}
+        {mode && <iframe
+          title={copy.trailer[locale]}
+          src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1${mode === "preview" ? "&mute=1&controls=0" : ""}`}
+          aria-hidden={mode === "preview" || undefined} tabIndex={mode === "preview" ? -1 : undefined}
+          allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+          allowFullScreen referrerPolicy="strict-origin-when-cross-origin"
+        />}
+        {mode !== "manual" && <button type="button" className="v8-media-button v8-youtube-open"
+          onClick={() => activate("manual")} aria-label={copy.play[locale]} title={copy.play[locale]}>
+          <Play size={18} aria-hidden="true" />
+        </button>}
       </div>
       <div className="v3-trailer-copy">
         <h2 id="trailer-title">{copy.trailer[locale]}</h2>
-        <p>{(loaded ? copy.trailerFallback : copy.privacyTrailer)[locale]}</p>
-        <a className="editorial-link" href={releaseV61 ? festivalTrailerUrl : trailerUrl}>
-          {copy.youtube[locale]} <ArrowUpRight size={16} />
-        </a>
+        <p>{mode === "manual" ? copy.trailerFallback[locale] : l(
+          "Preview or play to load the YouTube player.", "Apri l’anteprima o riproduci per caricare YouTube.", "Vorschau oder Wiedergabe lädt YouTube.",
+        )[locale]}</p>
+        <a className="editorial-link" href={website}>{copy.youtube[locale]} <ArrowUpRight size={16} /></a>
       </div>
     </section>
   );
 }
-
 // Add a reviewed PDF URL here when the team supplies the presentation.
 const partnerDeck: string | undefined = undefined;
 export function PartnersPreview({ locale }: { locale: Locale }) {
@@ -212,7 +248,16 @@ export function PartnersPreview({ locale }: { locale: Locale }) {
           </article>
         ))}
       </div>
-      <FestivalPartners locale={locale} />
+      <section>
+        <h2>{copy.historic[locale]}</h2>
+        <p>TaxiDrivers · INSURGENCE ({copy.sponsor[locale]})</p>
+        <a
+          className="editorial-link"
+          href="https://www.italyshortfilmdays.com/en/about"
+        >
+          {ui.source[locale]} <ArrowUpRight size={16} />
+        </a>
+      </section>
       <section className="v3-chapter-card">
         <h2>{copy.deck[locale]}</h2>
         {partnerDeck ? (
@@ -347,9 +392,18 @@ export function TicketsPreview({ locale }: { locale: Locale }) {
     }
   }
   return (
-    <div className="v3-chapter">
-      <p className="v3-lede">{copy.ticketPitch[locale]}</p>
-      <p>{copy.ticketPending[locale]}</p>
+    <div className="v3-chapter v8-tickets">
+      <div className="v8-ticket-intro" data-photo={photoReviewEnabled || undefined}>
+        <div className="v8-ticket-copy">
+          <p className="eyebrow">{ui.dates[locale]}</p>
+          <p className="v3-lede">{copy.ticketPitch[locale]}</p>
+          <p>{copy.ticketPending[locale]}</p>
+        </div>
+        {photoReviewEnabled && <div className="v8-ticket-image">
+          <ReviewPhoto photo="screening" locale={locale} />
+          <p className="eyebrow">{l("2026 festival audience", "Pubblico del festival 2026", "Festivalpublikum 2026")[locale]}</p>
+        </div>}
+      </div>
       <div className="editorial-grid v3-formats">
         {ticketCategories.map((category) => (
           <article className="v3-chapter-card" key={category.label.en}>

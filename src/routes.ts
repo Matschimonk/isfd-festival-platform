@@ -7,6 +7,7 @@ import {
   type Locale,
 } from "./content";
 import { pages } from "./copy";
+import { softLandingId, softLandingSlug } from "./soft-landing";
 
 function siteOrigin(value: string) {
   const url = new URL(value);
@@ -34,8 +35,14 @@ const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const isPage = (value: string): value is Page => Object.hasOwn(pages, value);
 
 export function link(locale: Locale, page: Page = "home", id?: string) {
-  return `/${locale}/${page === "home" ? "" : page + "/"}${id ? id + "/" : ""}`;
+  const slug = page === "programme" && id === softLandingId ? softLandingSlug : id;
+  return `/${locale}/${page === "home" ? "" : page + "/"}${slug ? slug + "/" : ""}`;
 }
+
+const eventId = (page: Page, id?: string) =>
+  page === "programme" && id === softLandingSlug ? softLandingId : id;
+
+export const legacySoftLandingPath = (locale: Locale) => `/${locale}/programme/${softLandingId}/`;
 
 export function pathRoute(pathname: string) {
   const path = pathname.replace(/\/index\.html$/, "/").replace(/\/?$/, "/");
@@ -45,10 +52,10 @@ export function pathRoute(pathname: string) {
     !isPage(section) ||
     rest.length ||
     (id !== undefined && !slug.test(id)) ||
-    link(lang, section, id) !== path
+    (link(lang, section, id) !== path && path !== legacySoftLandingPath(lang))
   )
     return;
-  return { locale: lang, route: { page: section, id } };
+  return { locale: lang, route: { page: section, id: eventId(section, id) } };
 }
 
 export function legacyRoute(params: URLSearchParams, preferred: Locale) {
@@ -58,7 +65,7 @@ export function legacyRoute(params: URLSearchParams, preferred: Locale) {
   const id = params.get("id");
   const route =
     isPage(section) && (id === null || slug.test(id))
-      ? { page: section, id: id ?? undefined }
+      ? { page: section, id: eventId(section, id ?? undefined) }
       : null;
   return { locale, route };
 }

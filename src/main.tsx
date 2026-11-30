@@ -2,7 +2,7 @@ import { createRoot, hydrateRoot } from "react-dom/client";
 import "@fontsource/barlow-condensed/latin-800.css";
 import "@fontsource-variable/inter/wght.css";
 import { App } from "./App";
-import { repository } from "./archive";
+import { repository } from "./repository";
 import { defaultLocale, isLocale } from "./content";
 import { ui } from "./copy";
 import { legacyRoute, link, pathRoute, resolvePage } from "./routes";
@@ -11,11 +11,17 @@ import "./style.css";
 import "./experience-v2.css";
 import "./director-preview.css";
 import "./programme-timetable.css";
+import "./my-festival.css";
 import "./editorial-cinema.css";
 import "./experience-v5.css";
 import "./v6-motion.css";
 import "./awards.css";
+import "./cinematic-polish.css";
+import "./public-experience.css";
+import "./soft-landing.css";
+import "./beyond-the-screen.css";
 import { releaseV61, v6Development } from "./release-mode";
+import { installVideoPlayback } from "./video-playback";
 import { activateV6 } from "./v6-motion";
 
 function savedLocale() {
@@ -97,6 +103,7 @@ async function start() {
   }
 }
 
+installVideoPlayback();
 void start().catch(() => {
   // Retain the static document if hydration is unavailable.
   const root = document.getElementById("root")!;

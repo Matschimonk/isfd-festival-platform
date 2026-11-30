@@ -1,0 +1,5081 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "12b6ceba6f203a5957a67612a1086004f182cc3f",
+  "archive": {
+    "filename": "ISFD-V6.2-production.zip",
+    "sha256": "4e56ccd6b8afe53acae4dc8300c12db16e048259c1c9494c60a41e680e8da337"
+  },
+  "publicHost": "hostinger",
+  "assets": [
+    {
+      "id": "images--editorial--isfd-artwork-1280-webp",
+      "hostingerPath": "/images/editorial/isfd-artwork-1280.webp",
+      "sha256": "62f698de30486ca24b239825c1442654e4df700ffbe2a2a2c477ee9fd3237b33",
+      "bytes": 13446,
+      "width": 1280,
+      "height": 427,
+      "input": "tracked-public",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Grafica dell’anteprima ISFD"
+        ],
+        "de": [
+          "ISFD-Motiv der Vorschau"
+        ],
+        "en": [
+          "ISFD preview artwork"
+        ]
+      },
+      "altSource": "source-fallback",
+      "credit": "ISFD · Director’s Preview artwork",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "images--editorial--isfd-artwork-768-webp",
+      "hostingerPath": "/images/editorial/isfd-artwork-768.webp",
+      "sha256": "9ea763ec4abe64f24ae6a3d87ba06f5b7ba5aa63b356797fd67b8369bfb95f9a",
+      "bytes": 6338,
+      "width": 768,
+      "height": 256,
+      "input": "tracked-public",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Grafica dell’anteprima ISFD"
+        ],
+        "de": [
+          "ISFD-Motiv der Vorschau"
+        ],
+        "en": [
+          "ISFD preview artwork"
+        ]
+      },
+      "altSource": "source-fallback",
+      "credit": "ISFD · Director’s Preview artwork",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "images--hero-webp",
+      "hostingerPath": "/images/hero.webp",
+      "sha256": "d90228bb9f985c4da93ac0a32618f151d491b70b5948095e2f8ca598e99deff0",
+      "bytes": 44650,
+      "width": 2100,
+      "height": 700,
+      "input": "tracked-public",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Grafica dell’anteprima ISFD"
+        ],
+        "de": [
+          "ISFD-Motiv der Vorschau"
+        ],
+        "en": [
+          "ISFD preview artwork"
+        ]
+      },
+      "altSource": "source-fallback",
+      "credit": "ISFD · Director’s Preview artwork",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "images--v59--archive-trophy-webp",
+      "hostingerPath": "/images/v59/archive-trophy.webp",
+      "sha256": "0e62fc96634a561b27b83bb112345a8f854b24d95bef2f4fd1740bf045ad906c",
+      "bytes": 17642,
+      "width": 960,
+      "height": 540,
+      "input": "tracked-public",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Il trofeo dorato TaxiDrivers accanto al logo del trailer",
+          "Il trofeo dorato accanto al logo TaxiDrivers",
+          "La statuetta dorata del Cameraman di TaxiDrivers"
+        ],
+        "de": [
+          "Die goldene TaxiDrivers-Kameramann-Trophäe",
+          "Die goldene TaxiDrivers-Trophäe neben dem Schriftzug des Festivaltrailers",
+          "Die goldene Trophäe neben dem TaxiDrivers-Schriftzug"
+        ],
+        "en": [
+          "The golden TaxiDrivers Cameraman trophy",
+          "The golden TaxiDrivers trophy beside the festival trailer’s wordmark",
+          "The golden trophy beside the TaxiDrivers wordmark"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "ISFD / TaxiDrivers · official festival trailer",
+      "captions": {
+        "it": [
+          "Fotogramma dal trailer originale · ISFD / TaxiDrivers",
+          "Fotogramma dal trailer ufficiale del festival · ISFD / TaxiDrivers",
+          "Trailer originale del festival 2026 · ISFD / TaxiDrivers"
+        ],
+        "de": [
+          "Originaltrailer des Festivals 2026 · ISFD / TaxiDrivers",
+          "Standbild aus dem Originaltrailer · ISFD / TaxiDrivers",
+          "Standbild aus dem offiziellen Festivaltrailer · ISFD / TaxiDrivers"
+        ],
+        "en": [
+          "Frame from the official festival trailer · ISFD / TaxiDrivers",
+          "Original 2026 festival trailer · ISFD / TaxiDrivers",
+          "Still from the original festival trailer · ISFD / TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "images--v59--taxidrivers-cameraman-webp",
+      "hostingerPath": "/images/v59/taxidrivers-cameraman.webp",
+      "sha256": "3cbd80260b24700a4f9dc2e29a11397ea80dc8f085b63d0c1dd065e19b20e485",
+      "bytes": 19662,
+      "width": 256,
+      "height": 600,
+      "input": "tracked-public",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "",
+          "Grafica dell’operatore TaxiDrivers"
+        ],
+        "de": [
+          "",
+          "TaxiDrivers-Kameramann-Grafik"
+        ],
+        "en": [
+          "",
+          "TaxiDrivers cameraman artwork"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers Cameraman",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "images--v62--cursor-active-svg",
+      "hostingerPath": "/images/v62/cursor-active.svg",
+      "sha256": "6d0a4d06af835939e1a1d7a5440542a4554551f426b1711f5ac7ecd505c21447",
+      "bytes": 521,
+      "width": 40,
+      "height": 40,
+      "input": "tracked-public",
+      "kind": "interface",
+      "alt": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "altSource": "not-used-as-html-image",
+      "credit": "ISFD website interface asset",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "images--v62--cursor-svg",
+      "hostingerPath": "/images/v62/cursor.svg",
+      "sha256": "4fa2f328d9c8d8fbdb935a739839a7f1de692a958ff1e1361500b07390ce7944",
+      "bytes": 520,
+      "width": 40,
+      "height": 40,
+      "input": "tracked-public",
+      "kind": "interface",
+      "alt": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "altSource": "not-used-as-html-image",
+      "credit": "ISFD website interface asset",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "images--v62--trophy-reveal-mp4",
+      "hostingerPath": "/images/v62/trophy-reveal.mp4",
+      "sha256": "2e7e4288bf34b9db40d67f0306d9236b3a9dc5fb153b9a0101ed9f62473a4426",
+      "bytes": 34418,
+      "width": 432,
+      "height": 432,
+      "input": "tracked-public",
+      "kind": "video",
+      "alt": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "altSource": "not-used-as-html-image",
+      "credit": "Original trophy by Kevin Anthony Lavandero and Glenn Beekhof",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "images--v62--trophy-small-webp",
+      "hostingerPath": "/images/v62/trophy-small.webp",
+      "sha256": "7987b46741c7033131ad07aaedc530de158d3e7294b498a958681fffc63ad057",
+      "bytes": 8206,
+      "width": 480,
+      "height": 480,
+      "input": "tracked-public",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "La statuetta dorata del Cameraman di TaxiDrivers"
+        ],
+        "de": [
+          "Die goldene TaxiDrivers-Kameramann-Trophäe"
+        ],
+        "en": [
+          "The golden TaxiDrivers Cameraman trophy"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Original trophy by Kevin Anthony Lavandero and Glenn Beekhof",
+      "captions": {
+        "it": [
+          "Render dal modello originale per la stampa 3D"
+        ],
+        "de": [
+          "Rendering des ursprünglichen 3D-Druckmodells"
+        ],
+        "en": [
+          "Rendered from the original 3D-print model"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "images--v62--trophy-webp",
+      "hostingerPath": "/images/v62/trophy.webp",
+      "sha256": "c7baa9f733e812000776f6db351c0c62468ff6d501caab2f1984be5375640552",
+      "bytes": 19008,
+      "width": 900,
+      "height": 900,
+      "input": "tracked-public",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "La statuetta dorata del Cameraman di TaxiDrivers"
+        ],
+        "de": [
+          "Die goldene TaxiDrivers-Kameramann-Trophäe"
+        ],
+        "en": [
+          "The golden TaxiDrivers Cameraman trophy"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Original trophy by Kevin Anthony Lavandero and Glenn Beekhof",
+      "captions": {
+        "it": [
+          "Render dal modello originale per la stampa 3D"
+        ],
+        "de": [
+          "Rendering des ursprünglichen 3D-Druckmodells"
+        ],
+        "en": [
+          "Rendered from the original 3D-print model"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "media--v59--archive-trophy-mp4",
+      "hostingerPath": "/media/v59/archive-trophy.mp4",
+      "sha256": "9374b6a25ce303eaa0eba3dbad4a277b0876e201351b69e3a30175c54af7fe1a",
+      "bytes": 175831,
+      "width": 768,
+      "height": 432,
+      "input": "tracked-public",
+      "kind": "video",
+      "alt": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "altSource": "not-used-as-html-image",
+      "credit": "ISFD / TaxiDrivers · official festival trailer",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--1799-diario-1120-webp",
+      "hostingerPath": "/v61-media/1799-diario-1120.webp",
+      "sha256": "6d175a3d590006b7bf5e64e01b453ba1bce754fed9042af7f3045cdc5125b131",
+      "bytes": 126560,
+      "width": 1120,
+      "height": 648,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · 1799, diario"
+        ],
+        "de": [
+          "Filmbild · 1799, diario"
+        ],
+        "en": [
+          "Film image · 1799, diario"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--1799-diario-480-webp",
+      "hostingerPath": "/v61-media/1799-diario-480.webp",
+      "sha256": "55058aa73fd5b2db685a6f2852cecb830f306a2da6a6d6ca443ec8fab748f028",
+      "bytes": 27098,
+      "width": 480,
+      "height": 278,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · 1799, diario"
+        ],
+        "de": [
+          "Filmbild · 1799, diario"
+        ],
+        "en": [
+          "Film image · 1799, diario"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--a-domani-small-webp",
+      "hostingerPath": "/v61-media/a-domani-small.webp",
+      "sha256": "e8e8715480624ee3893e6bff9092fb87b65c93e30fd991756259dec2ada64b43",
+      "bytes": 19796,
+      "width": 640,
+      "height": 427,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · A domani",
+          "Una persona cammina lungo una riva rocciosa in bianco e nero."
+        ],
+        "de": [
+          "Eine Person geht in Schwarz-Weiß an einem felsigen Ufer entlang.",
+          "Filmbild · A domani"
+        ],
+        "en": [
+          "A person walks along a rocky shore in black and white.",
+          "Film image · A domani"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Pathos Distribution",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Pathos Distribution"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Pathos Distribution"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Pathos Distribution"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--a-domani-webp",
+      "hostingerPath": "/v61-media/a-domani.webp",
+      "sha256": "e3bf13d1cfbd3a4bd203f77346333e4c6d44410ce828b692de40fb1af521078a",
+      "bytes": 90384,
+      "width": 1425,
+      "height": 950,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · A domani",
+          "Una persona cammina lungo una riva rocciosa in bianco e nero."
+        ],
+        "de": [
+          "Eine Person geht in Schwarz-Weiß an einem felsigen Ufer entlang.",
+          "Filmbild · A domani"
+        ],
+        "en": [
+          "A person walks along a rocky shore in black and white.",
+          "Film image · A domani"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Pathos Distribution",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Pathos Distribution"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Pathos Distribution"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Pathos Distribution"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--afternoon-call-1120-webp",
+      "hostingerPath": "/v61-media/afternoon-call-1120.webp",
+      "sha256": "a2cbdfacf684da185f30263ddde3f6dc8cf49ee2b7579ab681401498b1b2f401",
+      "bytes": 83360,
+      "width": 1120,
+      "height": 812,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Afternoon Call"
+        ],
+        "de": [
+          "Filmbild · Afternoon Call"
+        ],
+        "en": [
+          "Film image · Afternoon Call"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--afternoon-call-480-webp",
+      "hostingerPath": "/v61-media/afternoon-call-480.webp",
+      "sha256": "d4a3626a56f42eabdf951fadd6f7817ff0b38836d07e3efaaa9c183aeebced91",
+      "bytes": 12078,
+      "width": 480,
+      "height": 348,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Afternoon Call"
+        ],
+        "de": [
+          "Filmbild · Afternoon Call"
+        ],
+        "en": [
+          "Film image · Afternoon Call"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--anime-vive-1120-webp",
+      "hostingerPath": "/v61-media/anime-vive-1120.webp",
+      "sha256": "612d07fe0642eceee5a78f0bbcad223771fdc9b310855e60740357266106d648",
+      "bytes": 26362,
+      "width": 1120,
+      "height": 605,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Anime vive"
+        ],
+        "de": [
+          "Filmbild · Anime vive"
+        ],
+        "en": [
+          "Film image · Anime vive"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--anime-vive-480-webp",
+      "hostingerPath": "/v61-media/anime-vive-480.webp",
+      "sha256": "378d292e9f9013ed48f5378d91e0ec68c43bd21170bd904b29cecd79ce37a1d3",
+      "bytes": 9190,
+      "width": 480,
+      "height": 259,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Anime vive"
+        ],
+        "de": [
+          "Filmbild · Anime vive"
+        ],
+        "en": [
+          "Film image · Anime vive"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-01-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-01-1120.webp",
+      "sha256": "77a8409b21dc73dd517f2a0c7f10cb556b7ece35be0e88fc76e38d1ab66a80b7",
+      "bytes": 17418,
+      "width": 750,
+      "height": 1334,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Alessandro Capitani"
+        ],
+        "de": [
+          "Alessandro Capitani"
+        ],
+        "en": [
+          "Alessandro Capitani"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-01-480-webp",
+      "hostingerPath": "/v61-media/archive-person-01-480.webp",
+      "sha256": "76b3741e9d80b449864a37d34ad03f09b50871d0693574bd667032fab6dbade0",
+      "bytes": 4232,
+      "width": 378,
+      "height": 672,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Alessandro Capitani"
+        ],
+        "de": [
+          "Alessandro Capitani"
+        ],
+        "en": [
+          "Alessandro Capitani"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-02-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-02-1120.webp",
+      "sha256": "03c3344ce8e35a5c19578eff57983ae4f7ebf005d74b28d1475da68671a581d8",
+      "bytes": 97092,
+      "width": 1120,
+      "height": 1400,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Enrico Motti"
+        ],
+        "de": [
+          "Enrico Motti"
+        ],
+        "en": [
+          "Enrico Motti"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-02-480-webp",
+      "hostingerPath": "/v61-media/archive-person-02-480.webp",
+      "sha256": "65c28c54e655c6b67b98a491d5c89a6839c74d6c5ed6e145bccf6eccbd9a8710",
+      "bytes": 10792,
+      "width": 480,
+      "height": 600,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Enrico Motti"
+        ],
+        "de": [
+          "Enrico Motti"
+        ],
+        "en": [
+          "Enrico Motti"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-03-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-03-1120.webp",
+      "sha256": "87b730101c18547f0f5824b1529ce491da54ebb6bdd9385ec3fdc05baa520b62",
+      "bytes": 153334,
+      "width": 1100,
+      "height": 1184,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Emanuele Motti"
+        ],
+        "de": [
+          "Emanuele Motti"
+        ],
+        "en": [
+          "Emanuele Motti"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-03-480-webp",
+      "hostingerPath": "/v61-media/archive-person-03-480.webp",
+      "sha256": "9492b119f691cf811a21e025e38664ca459be28b0851313e817c8986d7009276",
+      "bytes": 24276,
+      "width": 480,
+      "height": 517,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Emanuele Motti"
+        ],
+        "de": [
+          "Emanuele Motti"
+        ],
+        "en": [
+          "Emanuele Motti"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-04-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-04-1120.webp",
+      "sha256": "f6e68318ef5e44840c2a25baf55116eb88d05189178fe7a3fce2ae6d0ad6ff17",
+      "bytes": 23500,
+      "width": 1120,
+      "height": 747,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Antonio Rezza & Flavia Mastrella"
+        ],
+        "de": [
+          "Antonio Rezza & Flavia Mastrella"
+        ],
+        "en": [
+          "Antonio Rezza & Flavia Mastrella"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-04-480-webp",
+      "hostingerPath": "/v61-media/archive-person-04-480.webp",
+      "sha256": "05ba601bc264c0df10bdbb1424d67725278dbe513631adbd06438e0873055398",
+      "bytes": 6276,
+      "width": 480,
+      "height": 320,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Antonio Rezza & Flavia Mastrella"
+        ],
+        "de": [
+          "Antonio Rezza & Flavia Mastrella"
+        ],
+        "en": [
+          "Antonio Rezza & Flavia Mastrella"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-05-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-05-1120.webp",
+      "sha256": "7aa9081d84233588cded3956d41194e1054b668808b960eb334a4d4ab3ddf5c7",
+      "bytes": 100734,
+      "width": 1120,
+      "height": 1568,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Matteo Burani"
+        ],
+        "de": [
+          "Matteo Burani"
+        ],
+        "en": [
+          "Matteo Burani"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-05-480-webp",
+      "hostingerPath": "/v61-media/archive-person-05-480.webp",
+      "sha256": "0b286ebe624baedafbe5948644d13913e2055cd47b98894d86cc487b017d0980",
+      "bytes": 19750,
+      "width": 480,
+      "height": 672,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Matteo Burani"
+        ],
+        "de": [
+          "Matteo Burani"
+        ],
+        "en": [
+          "Matteo Burani"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-06-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-06-1120.webp",
+      "sha256": "50d9ecb78cd630e785d353e409356d889d660217c26376bfd43e60f6468e003c",
+      "bytes": 41664,
+      "width": 1120,
+      "height": 747,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Nicola Sorcinelli"
+        ],
+        "de": [
+          "Nicola Sorcinelli"
+        ],
+        "en": [
+          "Nicola Sorcinelli"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Alessandro Cantarini",
+      "captions": {
+        "it": [
+          "Alessandro Cantarini"
+        ],
+        "de": [
+          "Alessandro Cantarini"
+        ],
+        "en": [
+          "Alessandro Cantarini"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-06-480-webp",
+      "hostingerPath": "/v61-media/archive-person-06-480.webp",
+      "sha256": "fdf5baa53f81f3c8501bce2e873da59f06d0badbe2207185367b4136314712ee",
+      "bytes": 11488,
+      "width": 480,
+      "height": 320,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Nicola Sorcinelli"
+        ],
+        "de": [
+          "Nicola Sorcinelli"
+        ],
+        "en": [
+          "Nicola Sorcinelli"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Alessandro Cantarini",
+      "captions": {
+        "it": [
+          "Alessandro Cantarini"
+        ],
+        "de": [
+          "Alessandro Cantarini"
+        ],
+        "en": [
+          "Alessandro Cantarini"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-07-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-07-1120.webp",
+      "sha256": "ae2fe7d3ab62f9dec47945e95202b6aac3d5f9ad3586724e8f600675c88f811f",
+      "bytes": 184014,
+      "width": 1120,
+      "height": 748,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Antonio Romagnoli"
+        ],
+        "de": [
+          "Antonio Romagnoli"
+        ],
+        "en": [
+          "Antonio Romagnoli"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-07-480-webp",
+      "hostingerPath": "/v61-media/archive-person-07-480.webp",
+      "sha256": "fdef44c495bb38556f5b4ebab6424d5f7192455549c79cdb6c2cdfa02d195c0a",
+      "bytes": 18994,
+      "width": 480,
+      "height": 321,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Antonio Romagnoli"
+        ],
+        "de": [
+          "Antonio Romagnoli"
+        ],
+        "en": [
+          "Antonio Romagnoli"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-08-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-08-1120.webp",
+      "sha256": "c0daeecca85fe5fc8fb31ac79a68281892f1426dedcedd52e2fe07a0428bbe37",
+      "bytes": 57494,
+      "width": 1120,
+      "height": 840,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Ludovica Galletta"
+        ],
+        "de": [
+          "Ludovica Galletta"
+        ],
+        "en": [
+          "Ludovica Galletta"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-08-480-webp",
+      "hostingerPath": "/v61-media/archive-person-08-480.webp",
+      "sha256": "1466566c28328689c6f6804da39487adf185587c54f762ed4432807682ad1604",
+      "bytes": 20772,
+      "width": 480,
+      "height": 360,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Ludovica Galletta"
+        ],
+        "de": [
+          "Ludovica Galletta"
+        ],
+        "en": [
+          "Ludovica Galletta"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-09-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-09-1120.webp",
+      "sha256": "f51332bfa7cd65ceb2215860ecc071e8d71b02f9ba3509c1bc245b01434d4d58",
+      "bytes": 88096,
+      "width": 1066,
+      "height": 1066,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Irene Belluzzi"
+        ],
+        "de": [
+          "Irene Belluzzi"
+        ],
+        "en": [
+          "Irene Belluzzi"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-09-480-webp",
+      "hostingerPath": "/v61-media/archive-person-09-480.webp",
+      "sha256": "3e880b24e3f064b7338216d145583f26f4c545f24ffb137467ec9998450b4fca",
+      "bytes": 25162,
+      "width": 480,
+      "height": 480,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Irene Belluzzi"
+        ],
+        "de": [
+          "Irene Belluzzi"
+        ],
+        "en": [
+          "Irene Belluzzi"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-11-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-11-1120.webp",
+      "sha256": "3c8f18a794b630c529dda4bd48abcdd887569149745a8bb9010cf5036f29e7a4",
+      "bytes": 38056,
+      "width": 1120,
+      "height": 950,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Alessandro Padovani"
+        ],
+        "de": [
+          "Alessandro Padovani"
+        ],
+        "en": [
+          "Alessandro Padovani"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-11-480-webp",
+      "hostingerPath": "/v61-media/archive-person-11-480.webp",
+      "sha256": "35bc8128bfb0b053328c85372386fa56ce5d257db33a603b8138992d4e83c294",
+      "bytes": 10866,
+      "width": 480,
+      "height": 407,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Alessandro Padovani"
+        ],
+        "de": [
+          "Alessandro Padovani"
+        ],
+        "en": [
+          "Alessandro Padovani"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-12-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-12-1120.webp",
+      "sha256": "b865e0024850689401eee9363648293bfa54d2fcdbef70e051e5da0d692e158f",
+      "bytes": 83838,
+      "width": 1120,
+      "height": 1400,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Maurizio Lombardi"
+        ],
+        "de": [
+          "Maurizio Lombardi"
+        ],
+        "en": [
+          "Maurizio Lombardi"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-12-480-webp",
+      "hostingerPath": "/v61-media/archive-person-12-480.webp",
+      "sha256": "07a07c506689c677e276a33441aef9b280ff0e5dc83d5f92e666d2f14033b721",
+      "bytes": 22018,
+      "width": 480,
+      "height": 600,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Maurizio Lombardi"
+        ],
+        "de": [
+          "Maurizio Lombardi"
+        ],
+        "en": [
+          "Maurizio Lombardi"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-13-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-13-1120.webp",
+      "sha256": "8c47447cb1e2373b393ff65f06a6f9ac69cbbff36f1347fa597bb14110ce6228",
+      "bytes": 217300,
+      "width": 1046,
+      "height": 1568,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Antonio La Camera"
+        ],
+        "de": [
+          "Antonio La Camera"
+        ],
+        "en": [
+          "Antonio La Camera"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Alice Durigatto",
+      "captions": {
+        "it": [
+          "Alice Durigatto"
+        ],
+        "de": [
+          "Alice Durigatto"
+        ],
+        "en": [
+          "Alice Durigatto"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-13-480-webp",
+      "hostingerPath": "/v61-media/archive-person-13-480.webp",
+      "sha256": "7f2bbe83a62f29daa3d6f4edcad8a2728fd8deb42cc9c7de6588eacf6e1e2a30",
+      "bytes": 50412,
+      "width": 448,
+      "height": 672,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Antonio La Camera"
+        ],
+        "de": [
+          "Antonio La Camera"
+        ],
+        "en": [
+          "Antonio La Camera"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Alice Durigatto",
+      "captions": {
+        "it": [
+          "Alice Durigatto"
+        ],
+        "de": [
+          "Alice Durigatto"
+        ],
+        "en": [
+          "Alice Durigatto"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-14-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-14-1120.webp",
+      "sha256": "f11768f0ec02879e7ef92267517892924cf2fca013a92d94d0e5a05a1e44d5c3",
+      "bytes": 61372,
+      "width": 1120,
+      "height": 1115,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Fratelli Rosa"
+        ],
+        "de": [
+          "Fratelli Rosa"
+        ],
+        "en": [
+          "Fratelli Rosa"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-14-480-webp",
+      "hostingerPath": "/v61-media/archive-person-14-480.webp",
+      "sha256": "8d5a09cb3a068d1c6d37f48a3a62c9dba0c4ea21e9d457bb8259de65a1574500",
+      "bytes": 23196,
+      "width": 480,
+      "height": 478,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Fratelli Rosa"
+        ],
+        "de": [
+          "Fratelli Rosa"
+        ],
+        "en": [
+          "Fratelli Rosa"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-15-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-15-1120.webp",
+      "sha256": "e174452cf074ccd7347246af7a80106718d9c96a6b8cea22b1c896b99837be45",
+      "bytes": 21998,
+      "width": 1120,
+      "height": 897,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Giulia Grandinetti"
+        ],
+        "de": [
+          "Giulia Grandinetti"
+        ],
+        "en": [
+          "Giulia Grandinetti"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Arianna Del Grosso",
+      "captions": {
+        "it": [
+          "Arianna Del Grosso"
+        ],
+        "de": [
+          "Arianna Del Grosso"
+        ],
+        "en": [
+          "Arianna Del Grosso"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-15-480-webp",
+      "hostingerPath": "/v61-media/archive-person-15-480.webp",
+      "sha256": "8b07d05d63f3c27ab3adfd150d7ffe0395159c49cd3ed4924a7779db3b520242",
+      "bytes": 7670,
+      "width": 480,
+      "height": 385,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Giulia Grandinetti"
+        ],
+        "de": [
+          "Giulia Grandinetti"
+        ],
+        "en": [
+          "Giulia Grandinetti"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Arianna Del Grosso",
+      "captions": {
+        "it": [
+          "Arianna Del Grosso"
+        ],
+        "de": [
+          "Arianna Del Grosso"
+        ],
+        "en": [
+          "Arianna Del Grosso"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-16-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-16-1120.webp",
+      "sha256": "fe7c3ca4467f71bf0e4429cedd0f42cea2c27da862f348273cabf24e5f256bee",
+      "bytes": 46746,
+      "width": 1120,
+      "height": 1528,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Nico Bonomolo"
+        ],
+        "de": [
+          "Nico Bonomolo"
+        ],
+        "en": [
+          "Nico Bonomolo"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-16-480-webp",
+      "hostingerPath": "/v61-media/archive-person-16-480.webp",
+      "sha256": "3cda57f573a7825157eca63d8b33e475e5f126c1bdef4a1da3331f759c75d8b1",
+      "bytes": 13892,
+      "width": 480,
+      "height": 655,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Nico Bonomolo"
+        ],
+        "de": [
+          "Nico Bonomolo"
+        ],
+        "en": [
+          "Nico Bonomolo"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-17-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-17-1120.webp",
+      "sha256": "b4858cb06e586f0ba20f9d441287630f8a9f80a3d4ebb1ce47a061fa427d7ade",
+      "bytes": 19388,
+      "width": 1120,
+      "height": 800,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Andrea Lamedica"
+        ],
+        "de": [
+          "Andrea Lamedica"
+        ],
+        "en": [
+          "Andrea Lamedica"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-17-480-webp",
+      "hostingerPath": "/v61-media/archive-person-17-480.webp",
+      "sha256": "515cf89dacacf9a92270ba9156e0b85fb271825919b7d7e8c9d5f3aae538c18c",
+      "bytes": 5816,
+      "width": 480,
+      "height": 343,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Andrea Lamedica"
+        ],
+        "de": [
+          "Andrea Lamedica"
+        ],
+        "en": [
+          "Andrea Lamedica"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-18-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-18-1120.webp",
+      "sha256": "e0db88202a6d66e99b4c73f375df4df987ba61b1569ff25aea53488f7f43002c",
+      "bytes": 68272,
+      "width": 1120,
+      "height": 1137,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Federico Papagna"
+        ],
+        "de": [
+          "Federico Papagna"
+        ],
+        "en": [
+          "Federico Papagna"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-18-480-webp",
+      "hostingerPath": "/v61-media/archive-person-18-480.webp",
+      "sha256": "b934ad57c544a21e81464555c341ba0d4d354a2cd5b73cbecc78b97be85b621f",
+      "bytes": 10870,
+      "width": 480,
+      "height": 487,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Federico Papagna"
+        ],
+        "de": [
+          "Federico Papagna"
+        ],
+        "en": [
+          "Federico Papagna"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-19-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-19-1120.webp",
+      "sha256": "1948cf1cdad331f39976969873ae6dca2bd6cbd4e3b24968f27a6bed063240a6",
+      "bytes": 37858,
+      "width": 1120,
+      "height": 746,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Matteo Cirillo"
+        ],
+        "de": [
+          "Matteo Cirillo"
+        ],
+        "en": [
+          "Matteo Cirillo"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-19-480-webp",
+      "hostingerPath": "/v61-media/archive-person-19-480.webp",
+      "sha256": "3f6f274b144d39209577b57ae4bde22f8517c99ca41b731f2385146b8d408f83",
+      "bytes": 9054,
+      "width": 480,
+      "height": 320,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Matteo Cirillo"
+        ],
+        "de": [
+          "Matteo Cirillo"
+        ],
+        "en": [
+          "Matteo Cirillo"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-20-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-20-1120.webp",
+      "sha256": "321f076573d6d1ff8ac46f75bc5bff4a6651cd37d4ef4d4f20eb6fbd0a1c5e62",
+      "bytes": 11002,
+      "width": 300,
+      "height": 300,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Matteo Tortone"
+        ],
+        "de": [
+          "Matteo Tortone"
+        ],
+        "en": [
+          "Matteo Tortone"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-20-480-webp",
+      "hostingerPath": "/v61-media/archive-person-20-480.webp",
+      "sha256": "321f076573d6d1ff8ac46f75bc5bff4a6651cd37d4ef4d4f20eb6fbd0a1c5e62",
+      "bytes": 11002,
+      "width": 300,
+      "height": 300,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Matteo Tortone"
+        ],
+        "de": [
+          "Matteo Tortone"
+        ],
+        "en": [
+          "Matteo Tortone"
+        ]
+      },
+      "altSource": "source-fallback",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-21-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-21-1120.webp",
+      "sha256": "9d5e87ab3ec16327759ed74764031054599b185dc82760dafb6b875a22674ce3",
+      "bytes": 31000,
+      "width": 1079,
+      "height": 1568,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Diletta Di Nicolantonio"
+        ],
+        "de": [
+          "Diletta Di Nicolantonio"
+        ],
+        "en": [
+          "Diletta Di Nicolantonio"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-21-480-webp",
+      "hostingerPath": "/v61-media/archive-person-21-480.webp",
+      "sha256": "215759db249b456c3847002eca9d123ead5c11d678853df868056040dfb8e8a8",
+      "bytes": 9754,
+      "width": 462,
+      "height": 672,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Diletta Di Nicolantonio"
+        ],
+        "de": [
+          "Diletta Di Nicolantonio"
+        ],
+        "en": [
+          "Diletta Di Nicolantonio"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-22-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-22-1120.webp",
+      "sha256": "537d3d49bd5929b43336fba90d928b0ca7c55762dd29e514b33ac74f3b243291",
+      "bytes": 28704,
+      "width": 1120,
+      "height": 1120,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Paoli De Luca"
+        ],
+        "de": [
+          "Paoli De Luca"
+        ],
+        "en": [
+          "Paoli De Luca"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-22-480-webp",
+      "hostingerPath": "/v61-media/archive-person-22-480.webp",
+      "sha256": "663f123c3563be0dee7c01e0e54d01c51996c5cd4220585ab6f7b6448438ce1f",
+      "bytes": 7110,
+      "width": 480,
+      "height": 480,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Paoli De Luca"
+        ],
+        "de": [
+          "Paoli De Luca"
+        ],
+        "en": [
+          "Paoli De Luca"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-23-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-23-1120.webp",
+      "sha256": "8474532a91036c5b9bbb46bc16ab610f7c6b4b53f0bfcf5af5d56e30b7f44cec",
+      "bytes": 107746,
+      "width": 721,
+      "height": 1568,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Alessandro Prato"
+        ],
+        "de": [
+          "Alessandro Prato"
+        ],
+        "en": [
+          "Alessandro Prato"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-23-480-webp",
+      "hostingerPath": "/v61-media/archive-person-23-480.webp",
+      "sha256": "be7570b46b20a46bb8209b178e3acecf4473da16ed394c6d092349f135a2385c",
+      "bytes": 25604,
+      "width": 309,
+      "height": 672,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Alessandro Prato"
+        ],
+        "de": [
+          "Alessandro Prato"
+        ],
+        "en": [
+          "Alessandro Prato"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-24-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-24-1120.webp",
+      "sha256": "2681254cf1e5b6001e8b9e0894e835ead4ec3decb2e80eec8f51c8e82cca2b62",
+      "bytes": 87254,
+      "width": 1120,
+      "height": 1032,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Fulvio Risuleo"
+        ],
+        "de": [
+          "Fulvio Risuleo"
+        ],
+        "en": [
+          "Fulvio Risuleo"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-24-480-webp",
+      "hostingerPath": "/v61-media/archive-person-24-480.webp",
+      "sha256": "3025e6bd10fd7af146b0baedaf1362803c8cf384e1f22c946cfea3b0bac5d602",
+      "bytes": 22234,
+      "width": 480,
+      "height": 442,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Fulvio Risuleo"
+        ],
+        "de": [
+          "Fulvio Risuleo"
+        ],
+        "en": [
+          "Fulvio Risuleo"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-25-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-25-1120.webp",
+      "sha256": "88c78a6564fee3fca220d18cf19cdf015a770375f4508dff43287aa7892fe686",
+      "bytes": 76342,
+      "width": 589,
+      "height": 892,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Carlotta Gamba"
+        ],
+        "de": [
+          "Carlotta Gamba"
+        ],
+        "en": [
+          "Carlotta Gamba"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-25-480-webp",
+      "hostingerPath": "/v61-media/archive-person-25-480.webp",
+      "sha256": "acd12d42f3bda22efe833e1f966106c52a72d767ee89fb0557680704c9542171",
+      "bytes": 40416,
+      "width": 444,
+      "height": 672,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Carlotta Gamba"
+        ],
+        "de": [
+          "Carlotta Gamba"
+        ],
+        "en": [
+          "Carlotta Gamba"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-26-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-26-1120.webp",
+      "sha256": "d40586fd74dcc6c2f2b7a654281a61f816ad553ae1fca3f7115202ec3e2597c8",
+      "bytes": 53506,
+      "width": 1046,
+      "height": 1568,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Valentina Lodovini"
+        ],
+        "de": [
+          "Valentina Lodovini"
+        ],
+        "en": [
+          "Valentina Lodovini"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-26-480-webp",
+      "hostingerPath": "/v61-media/archive-person-26-480.webp",
+      "sha256": "290320a6b71f5ec59c4a9c6d8727af5b413857cf63dc8750bd5378142d8b349a",
+      "bytes": 17004,
+      "width": 448,
+      "height": 672,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Valentina Lodovini"
+        ],
+        "de": [
+          "Valentina Lodovini"
+        ],
+        "en": [
+          "Valentina Lodovini"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual photographer unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-27-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-27-1120.webp",
+      "sha256": "6676ff7a1aee3ef0f34b3add3ae4ae7cd48f40f95d86c5fabefd2f6fb3fe525b",
+      "bytes": 32620,
+      "width": 1024,
+      "height": 684,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Antonio Bannò"
+        ],
+        "de": [
+          "Antonio Bannò"
+        ],
+        "en": [
+          "Antonio Bannò"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Luca Carlino",
+      "captions": {
+        "it": [
+          "Luca Carlino"
+        ],
+        "de": [
+          "Luca Carlino"
+        ],
+        "en": [
+          "Luca Carlino"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-27-480-webp",
+      "hostingerPath": "/v61-media/archive-person-27-480.webp",
+      "sha256": "a1c4d9bf8bfa48275089a48a44d20b836d4b4fbb700032b24b7b06c863181d30",
+      "bytes": 11512,
+      "width": 480,
+      "height": 321,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Antonio Bannò"
+        ],
+        "de": [
+          "Antonio Bannò"
+        ],
+        "en": [
+          "Antonio Bannò"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Luca Carlino",
+      "captions": {
+        "it": [
+          "Luca Carlino"
+        ],
+        "de": [
+          "Luca Carlino"
+        ],
+        "en": [
+          "Luca Carlino"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-28-1120-webp",
+      "hostingerPath": "/v61-media/archive-person-28-1120.webp",
+      "sha256": "024e16805d29195449dd8a19a8348198b17e3734d99ee73085dcf42e6c47c5f1",
+      "bytes": 46080,
+      "width": 1046,
+      "height": 1568,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Sara Serraiocco"
+        ],
+        "de": [
+          "Sara Serraiocco"
+        ],
+        "en": [
+          "Sara Serraiocco"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Dirk Vogel",
+      "captions": {
+        "it": [
+          "Dirk Vogel"
+        ],
+        "de": [
+          "Dirk Vogel"
+        ],
+        "en": [
+          "Dirk Vogel"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-person-28-480-webp",
+      "hostingerPath": "/v61-media/archive-person-28-480.webp",
+      "sha256": "1f6f4fd8465a80eeee65080e326685b233860af2af5179796911f019ae5c856a",
+      "bytes": 10826,
+      "width": 448,
+      "height": 672,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Sara Serraiocco"
+        ],
+        "de": [
+          "Sara Serraiocco"
+        ],
+        "en": [
+          "Sara Serraiocco"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Dirk Vogel",
+      "captions": {
+        "it": [
+          "Dirk Vogel"
+        ],
+        "de": [
+          "Dirk Vogel"
+        ],
+        "en": [
+          "Dirk Vogel"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--archive-poster-small-webp",
+      "hostingerPath": "/v61-media/archive-poster-small.webp",
+      "sha256": "e7646748ceeee0a099cf318ec8de7f0542b9ed4b277ede3b432d9b3662686f12",
+      "bytes": 108808,
+      "width": 535,
+      "height": 756,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Manifesto illustrato da Madame per il festival 2026"
+        ],
+        "de": [
+          "Illustriertes Plakat von Madame für das Festival 2026"
+        ],
+        "en": [
+          "Illustrated poster by Madame for the 2026 festival"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Artwork Madame",
+      "captions": {
+        "it": [
+          "Manifesto del festival 2026 · Artwork MadameGuarda il trailer ufficiale"
+        ],
+        "de": [
+          "Festivalplakat 2026 · Artwork MadameOffiziellen Trailer ansehen"
+        ],
+        "en": [
+          "2026 festival poster · Artwork MadameWatch the official trailer"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--aspis-1120-webp",
+      "hostingerPath": "/v61-media/aspis-1120.webp",
+      "sha256": "297e76b752588b76967d6fa425cdf24fc6b85f3d5db0e064acaaa477b9c7a82c",
+      "bytes": 31524,
+      "width": 1120,
+      "height": 459,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Aspis"
+        ],
+        "de": [
+          "Filmbild · Aspis"
+        ],
+        "en": [
+          "Film image · Aspis"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--aspis-480-webp",
+      "hostingerPath": "/v61-media/aspis-480.webp",
+      "sha256": "e2f8a7f8868f7b2b75663b93f7290e73620ea76efaa52fe217dd39e77d970aa6",
+      "bytes": 10060,
+      "width": 480,
+      "height": 197,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Aspis"
+        ],
+        "de": [
+          "Filmbild · Aspis"
+        ],
+        "en": [
+          "Film image · Aspis"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--bellissima-1120-webp",
+      "hostingerPath": "/v61-media/bellissima-1120.webp",
+      "sha256": "8991eb6ee83894adecfdb0003f61c7dcc9f660e01462dae05b91350c3ba8d90b",
+      "bytes": 53754,
+      "width": 1120,
+      "height": 747,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Bellissima"
+        ],
+        "de": [
+          "Filmbild · Bellissima"
+        ],
+        "en": [
+          "Film image · Bellissima"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--bellissima-480-webp",
+      "hostingerPath": "/v61-media/bellissima-480.webp",
+      "sha256": "c293bb04d223dea62e8c9b7cddabf08617023404f2dbcc863e3d2149d0cf4364",
+      "bytes": 17554,
+      "width": 480,
+      "height": 320,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Bellissima"
+        ],
+        "de": [
+          "Filmbild · Bellissima"
+        ],
+        "en": [
+          "Film image · Bellissima"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--cane-gatto-1120-webp",
+      "hostingerPath": "/v61-media/cane-gatto-1120.webp",
+      "sha256": "00066a1f165020603ef755ffb86d806654e931eabbd8bc519e8eb70285bcc3be",
+      "bytes": 38684,
+      "width": 1120,
+      "height": 464,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Un cane miagola, un gatto abbaia"
+        ],
+        "de": [
+          "Filmbild · Un cane miagola, un gatto abbaia"
+        ],
+        "en": [
+          "Film image · Un cane miagola, un gatto abbaia"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--cane-gatto-480-webp",
+      "hostingerPath": "/v61-media/cane-gatto-480.webp",
+      "sha256": "97c963e9da684b16829fa50677e2e2b065e8ba805ff2837b89578128fa684dfc",
+      "bytes": 12660,
+      "width": 480,
+      "height": 199,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Un cane miagola, un gatto abbaia"
+        ],
+        "de": [
+          "Filmbild · Un cane miagola, un gatto abbaia"
+        ],
+        "en": [
+          "Film image · Un cane miagola, un gatto abbaia"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--ciao-varsavia-1120-webp",
+      "hostingerPath": "/v61-media/ciao-varsavia-1120.webp",
+      "sha256": "f23ad1bdd46f2ab59d98b009527b3192e9448c83e7786981a1a26a1f2e9851c6",
+      "bytes": 76030,
+      "width": 1120,
+      "height": 675,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Ciao Varsavia"
+        ],
+        "de": [
+          "Filmbild · Ciao Varsavia"
+        ],
+        "en": [
+          "Film image · Ciao Varsavia"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--ciao-varsavia-480-webp",
+      "hostingerPath": "/v61-media/ciao-varsavia-480.webp",
+      "sha256": "6c7a92f4f4902281bec8a5d07bc9eff7f7f6002bb60d812cc7655ec25ceb9015",
+      "bytes": 15992,
+      "width": 480,
+      "height": 289,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Ciao Varsavia"
+        ],
+        "de": [
+          "Filmbild · Ciao Varsavia"
+        ],
+        "en": [
+          "Film image · Ciao Varsavia"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--confessione-small-webp",
+      "hostingerPath": "/v61-media/confessione-small.webp",
+      "sha256": "c8b3be1782b72c48488c6ca1d85ae1a25208fca423ce2ddd344e3a685aa61e60",
+      "bytes": 23190,
+      "width": 640,
+      "height": 360,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Due persone sono distese fianco a fianco sotto il cielo.",
+          "Immagine del film · La confessione"
+        ],
+        "de": [
+          "Filmbild · La confessione",
+          "Zwei Menschen liegen nebeneinander unter freiem Himmel."
+        ],
+        "en": [
+          "Film image · La confessione",
+          "Two people lie side by side under an open sky."
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Nieminen Film Distribution",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Nieminen Film Distribution"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Nieminen Film Distribution"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Nieminen Film Distribution"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--confessione-webp",
+      "hostingerPath": "/v61-media/confessione.webp",
+      "sha256": "b5a4593b54eff3b5c6cc4769eca0afba7aa358d7e84c5a22f5bd8f6ee8cbaeb2",
+      "bytes": 95292,
+      "width": 1280,
+      "height": 720,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Due persone sono distese fianco a fianco sotto il cielo.",
+          "Immagine del film · La confessione"
+        ],
+        "de": [
+          "Filmbild · La confessione",
+          "Zwei Menschen liegen nebeneinander unter freiem Himmel."
+        ],
+        "en": [
+          "Film image · La confessione",
+          "Two people lie side by side under an open sky."
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Nieminen Film Distribution",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Nieminen Film Distribution"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Nieminen Film Distribution"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Nieminen Film Distribution"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--domenica-1120-webp",
+      "hostingerPath": "/v61-media/domenica-1120.webp",
+      "sha256": "1bb4862ceae6c51a47a485421b295aa1125f671e72a0095a25c9fa9e3a9c9833",
+      "bytes": 21096,
+      "width": 1120,
+      "height": 630,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Domenica Sera"
+        ],
+        "de": [
+          "Filmbild · Domenica Sera"
+        ],
+        "en": [
+          "Film image · Domenica Sera"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--domenica-480-webp",
+      "hostingerPath": "/v61-media/domenica-480.webp",
+      "sha256": "3743b2635b5ab0138639d98966e25a5096b6a42ee90fb19959136c5f6818f056",
+      "bytes": 6276,
+      "width": 480,
+      "height": 270,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Domenica Sera"
+        ],
+        "de": [
+          "Filmbild · Domenica Sera"
+        ],
+        "en": [
+          "Film image · Domenica Sera"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--fantasmi-small-webp",
+      "hostingerPath": "/v61-media/fantasmi-small.webp",
+      "sha256": "5b2c1e6520d6b514d087b2ec7753926d55c7d0669b93eeb348db5effc21e9710",
+      "bytes": 19054,
+      "width": 640,
+      "height": 360,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · I fantasmi",
+          "Un volto si intravede dietro una rete metallica."
+        ],
+        "de": [
+          "Ein Gesicht ist hinter einem Maschendrahtzaun zu sehen.",
+          "Filmbild · I fantasmi"
+        ],
+        "en": [
+          "A face is seen through a chain-link fence.",
+          "Film image · I fantasmi"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Circuito Totale · Outta Hillsdale · One Shot Production",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Circuito Totale · Outta Hillsdale · One Shot Production"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Circuito Totale · Outta Hillsdale · One Shot Production"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Circuito Totale · Outta Hillsdale · One Shot Production"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--fantasmi-webp",
+      "hostingerPath": "/v61-media/fantasmi.webp",
+      "sha256": "b213c6e5d7d2ff3e0f76c19b0c7c55e45a2194a709c3796dd88df565abacba0c",
+      "bytes": 75404,
+      "width": 1440,
+      "height": 810,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · I fantasmi",
+          "Un volto si intravede dietro una rete metallica."
+        ],
+        "de": [
+          "Ein Gesicht ist hinter einem Maschendrahtzaun zu sehen.",
+          "Filmbild · I fantasmi"
+        ],
+        "en": [
+          "A face is seen through a chain-link fence.",
+          "Film image · I fantasmi"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Circuito Totale · Outta Hillsdale · One Shot Production",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Circuito Totale · Outta Hillsdale · One Shot Production"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Circuito Totale · Outta Hillsdale · One Shot Production"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Circuito Totale · Outta Hillsdale · One Shot Production"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--fiji-small-webp",
+      "hostingerPath": "/v61-media/fiji-small.webp",
+      "sha256": "1228a32a9dca55678d2227f75194428ba9c637b1a556bd65da682891459e361b",
+      "bytes": 10272,
+      "width": 640,
+      "height": 384,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Fiji",
+          "Una persona con un foulard rosso alza un braccio accanto a un letto."
+        ],
+        "de": [
+          "Eine Person mit rotem Halstuch hebt neben einem Bett einen Arm.",
+          "Filmbild · Fiji"
+        ],
+        "en": [
+          "A person with a red scarf lifts an arm beside a bed.",
+          "Film image · Fiji"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Lights On",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Lights On"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Lights On"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Lights On"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--fiji-webp",
+      "hostingerPath": "/v61-media/fiji.webp",
+      "sha256": "b37190de9395873d3548c82875d6ce2b17a8c31d8ade6942276319cb5faaa637",
+      "bytes": 90940,
+      "width": 1440,
+      "height": 864,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Fiji",
+          "Una persona con un foulard rosso alza un braccio accanto a un letto."
+        ],
+        "de": [
+          "Eine Person mit rotem Halstuch hebt neben einem Bett einen Arm.",
+          "Filmbild · Fiji"
+        ],
+        "en": [
+          "A person with a red scarf lifts an arm beside a bed.",
+          "Film image · Fiji"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Lights On",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Lights On"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Lights On"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Lights On"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--fiori-1120-webp",
+      "hostingerPath": "/v61-media/fiori-1120.webp",
+      "sha256": "b260575b6ea1ea38019d3bf565889cfbc3409e33b020d2be52f85723c0a0339f",
+      "bytes": 76360,
+      "width": 1120,
+      "height": 630,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Fiori cadono"
+        ],
+        "de": [
+          "Filmbild · Fiori cadono"
+        ],
+        "en": [
+          "Film image · Fiori cadono"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--fiori-480-webp",
+      "hostingerPath": "/v61-media/fiori-480.webp",
+      "sha256": "9f1cc3f4d6689206fea7bc247f510f9c11916e97db932d673fe9945fa5c74cea",
+      "bytes": 22156,
+      "width": 480,
+      "height": 270,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Fiori cadono"
+        ],
+        "de": [
+          "Filmbild · Fiori cadono"
+        ],
+        "en": [
+          "Film image · Fiori cadono"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--hero-poster-small-webp",
+      "hostingerPath": "/v61-media/hero-poster-small.webp",
+      "sha256": "b1ef1e8579a219dedf237627c3d80632346a1d26eca6e3f039a2b7c386d8c9bb",
+      "bytes": 45134,
+      "width": 640,
+      "height": 360,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          ""
+        ],
+        "de": [
+          ""
+        ],
+        "en": [
+          ""
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "ISFD / TaxiDrivers · 2026 festival closing recap",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--hero-poster-webp",
+      "hostingerPath": "/v61-media/hero-poster.webp",
+      "sha256": "440dd5641a37284a8ec357acc3f2d0e0deb0d2dc0f5577d6ea7eb74f606ed256",
+      "bytes": 138126,
+      "width": 1280,
+      "height": 720,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          ""
+        ],
+        "de": [
+          ""
+        ],
+        "en": [
+          ""
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "ISFD / TaxiDrivers · 2026 festival closing recap",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--hero-mp4",
+      "hostingerPath": "/v61-media/hero.mp4",
+      "sha256": "51b6ca4c7602ede87e28f524c14b054d8bc2fed8674a3e6cd7aa7206d3ff2d89",
+      "bytes": 1898924,
+      "width": 1088,
+      "height": 612,
+      "input": "archive",
+      "kind": "video",
+      "alt": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "altSource": "not-used-as-html-image",
+      "credit": "ISFD / TaxiDrivers · 2026 festival closing recap",
+      "captions": {
+        "it": [],
+        "de": [],
+        "en": []
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--journal-audience-small-webp",
+      "hostingerPath": "/v61-media/journal-audience-small.webp",
+      "sha256": "45d641d2caef340a49820a77dc9909cef9121370d8fe9fec3c0a3e8de74c543a",
+      "bytes": 10792,
+      "width": 640,
+      "height": 360,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Pubblico seduto in una sala buia"
+        ],
+        "de": [
+          "Publikum in einem dunklen Kinosaal"
+        ],
+        "en": [
+          "Audience seated in a dark cinema"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "ISFD 2026 festival closing recap",
+      "captions": {
+        "it": [
+          "Video di chiusura 2026 · 00:23.30"
+        ],
+        "de": [
+          "Festivalrückblick 2026 · 00:23.30"
+        ],
+        "en": [
+          "2026 closing recap · 00:23.30"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--juggernaut-1120-webp",
+      "hostingerPath": "/v61-media/juggernaut-1120.webp",
+      "sha256": "6e7f93115c911004dd89d48e2961353f213d684fcc5160af267ee908c10790d4",
+      "bytes": 12904,
+      "width": 1120,
+      "height": 630,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Juggernaut"
+        ],
+        "de": [
+          "Filmbild · Juggernaut"
+        ],
+        "en": [
+          "Film image · Juggernaut"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--juggernaut-480-webp",
+      "hostingerPath": "/v61-media/juggernaut-480.webp",
+      "sha256": "f4afb42d6cb1f6cb812e73916722cc8660c0aabb8d08179a81e06e1b86482b9f",
+      "bytes": 3870,
+      "width": 480,
+      "height": 270,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Juggernaut"
+        ],
+        "de": [
+          "Filmbild · Juggernaut"
+        ],
+        "en": [
+          "Film image · Juggernaut"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--lichtblick-crowd-webp",
+      "hostingerPath": "/v61-media/lichtblick-crowd.webp",
+      "sha256": "4dc4fe392163d074b526bb346ba853f46f04e12b81477770e81b9c6bd43da110",
+      "bytes": 143574,
+      "width": 1280,
+      "height": 720,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Lichtblick Kino",
+          "Persone riunite davanti al Lichtblick Kino"
+        ],
+        "de": [
+          "Lichtblick Kino",
+          "Menschen vor dem Lichtblick Kino"
+        ],
+        "en": [
+          "Lichtblick Kino",
+          "People gather outside Lichtblick Kino"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Recorded contextual captions",
+      "captions": {
+        "it": [
+          "Lichtblick Kino · video di chiusura 2026, 00:19",
+          "Video di chiusura del festival 2026 · 00:19"
+        ],
+        "de": [
+          "Festivalrückblick 2026 · 00:19",
+          "Lichtblick Kino · Festivalrückblick 2026, 00:19"
+        ],
+        "en": [
+          "2026 festival closing recap · 00:19",
+          "Lichtblick Kino · 2026 closing recap, 00:19"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--maestrale-small-webp",
+      "hostingerPath": "/v61-media/maestrale-small.webp",
+      "sha256": "17346a6db4e94c3e343f7674b5cd231397c1660a25b345a71a7cf870bc41e6e5",
+      "bytes": 18430,
+      "width": 640,
+      "height": 360,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Maestrale",
+          "Una figura scura appare in una strada illustrata dai toni chiari."
+        ],
+        "de": [
+          "Eine dunkle Figur steht in einer hell gezeichneten Straße.",
+          "Filmbild · Maestrale"
+        ],
+        "en": [
+          "A dark figure stands in a pale illustrated street.",
+          "Film image · Maestrale"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Tramp Limited",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Tramp Limited"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Tramp Limited"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Tramp Limited"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--maestrale-webp",
+      "hostingerPath": "/v61-media/maestrale.webp",
+      "sha256": "cd3418e6d766e0037b38be796b3cf27fd3035cc27abe23f3031dfb17e3fbab89",
+      "bytes": 73634,
+      "width": 1440,
+      "height": 810,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Maestrale",
+          "Una figura scura appare in una strada illustrata dai toni chiari."
+        ],
+        "de": [
+          "Eine dunkle Figur steht in einer hell gezeichneten Straße.",
+          "Filmbild · Maestrale"
+        ],
+        "en": [
+          "A dark figure stands in a pale illustrated street.",
+          "Film image · Maestrale"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Tramp Limited",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Tramp Limited"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Tramp Limited"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Tramp Limited"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--majoneze-1120-webp",
+      "hostingerPath": "/v61-media/majoneze-1120.webp",
+      "sha256": "179f3c3a631613fe18d01a489755c75fbf68ac664f2d16b3f4af4bc3e04f6613",
+      "bytes": 98712,
+      "width": 1120,
+      "height": 627,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Majonezë"
+        ],
+        "de": [
+          "Filmbild · Majonezë"
+        ],
+        "en": [
+          "Film image · Majonezë"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--majoneze-480-webp",
+      "hostingerPath": "/v61-media/majoneze-480.webp",
+      "sha256": "76ce4ce169e514200861fba602562c305fa0b15908b00497b81fed3ac6b38c76",
+      "bytes": 19892,
+      "width": 480,
+      "height": 269,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Majonezë"
+        ],
+        "de": [
+          "Filmbild · Majonezë"
+        ],
+        "en": [
+          "Film image · Majonezë"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--marcello-1120-webp",
+      "hostingerPath": "/v61-media/marcello-1120.webp",
+      "sha256": "6b51da3dd73b503a4fd0f8c76250157d4ad93fbe75d3978f3c27f7db157c0ee7",
+      "bytes": 31702,
+      "width": 1120,
+      "height": 591,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Marcello"
+        ],
+        "de": [
+          "Filmbild · Marcello"
+        ],
+        "en": [
+          "Film image · Marcello"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--marcello-480-webp",
+      "hostingerPath": "/v61-media/marcello-480.webp",
+      "sha256": "cb289ba97112b960f34166e6ae409904a0482796c96c18e59f3cb46f5a747363",
+      "bytes": 11066,
+      "width": 480,
+      "height": 253,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Marcello"
+        ],
+        "de": [
+          "Filmbild · Marcello"
+        ],
+        "en": [
+          "Film image · Marcello"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--marina-1120-webp",
+      "hostingerPath": "/v61-media/marina-1120.webp",
+      "sha256": "b6deec0ca8c23ccd69510226b43c397ebbcca3cd54f90f537fe20add191c1853",
+      "bytes": 39484,
+      "width": 1120,
+      "height": 463,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Marina"
+        ],
+        "de": [
+          "Filmbild · Marina"
+        ],
+        "en": [
+          "Film image · Marina"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--marina-480-webp",
+      "hostingerPath": "/v61-media/marina-480.webp",
+      "sha256": "b96c73f7b8ec909e257e7e6d4543c8d246e3cc3452204287614e8709e172a5a1",
+      "bytes": 11560,
+      "width": 480,
+      "height": 198,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Marina"
+        ],
+        "de": [
+          "Filmbild · Marina"
+        ],
+        "en": [
+          "Film image · Marina"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--matilde-1120-webp",
+      "hostingerPath": "/v61-media/matilde-1120.webp",
+      "sha256": "c0309d723659507a05699e4558d10bbadf3c67256a2bdd6d5220f146a2c1ef3d",
+      "bytes": 11344,
+      "width": 1120,
+      "height": 474,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Il primo giorno di Matilde"
+        ],
+        "de": [
+          "Filmbild · Il primo giorno di Matilde"
+        ],
+        "en": [
+          "Film image · Il primo giorno di Matilde"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--matilde-480-webp",
+      "hostingerPath": "/v61-media/matilde-480.webp",
+      "sha256": "0db60c26219b4367594ed4be7ccb0ef3c6bb034f53e9e24d26bad2ceba6058c5",
+      "bytes": 3248,
+      "width": 480,
+      "height": 203,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Il primo giorno di Matilde"
+        ],
+        "de": [
+          "Filmbild · Il primo giorno di Matilde"
+        ],
+        "en": [
+          "Film image · Il primo giorno di Matilde"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--mur-du-son-1120-webp",
+      "hostingerPath": "/v61-media/mur-du-son-1120.webp",
+      "sha256": "3e9050f1cb2371206853c1c56ca930080e15056f09b06cb3595c34166fcd6a2f",
+      "bytes": 61924,
+      "width": 1120,
+      "height": 840,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Le Mur du Son"
+        ],
+        "de": [
+          "Filmbild · Le Mur du Son"
+        ],
+        "en": [
+          "Film image · Le Mur du Son"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--mur-du-son-480-webp",
+      "hostingerPath": "/v61-media/mur-du-son-480.webp",
+      "sha256": "ce7073e340ff709e59572b7d09751aa7ca150e3c9737bca593c909ac05b23359",
+      "bytes": 14022,
+      "width": 480,
+      "height": 360,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Le Mur du Son"
+        ],
+        "de": [
+          "Filmbild · Le Mur du Son"
+        ],
+        "en": [
+          "Film image · Le Mur du Son"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--parru-1120-webp",
+      "hostingerPath": "/v61-media/parru-1120.webp",
+      "sha256": "79faf67bab4cfaac54ce07502b283ec3f9dabb1546c9a1e1218e257dfb543f5d",
+      "bytes": 25350,
+      "width": 1120,
+      "height": 630,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Parru pi tia"
+        ],
+        "de": [
+          "Filmbild · Parru pi tia"
+        ],
+        "en": [
+          "Film image · Parru pi tia"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--parru-480-webp",
+      "hostingerPath": "/v61-media/parru-480.webp",
+      "sha256": "ad740301a85fefa302758883f43efa52292672f2585912b3ce21235e649ba550",
+      "bytes": 8876,
+      "width": 480,
+      "height": 270,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Parru pi tia"
+        ],
+        "de": [
+          "Filmbild · Parru pi tia"
+        ],
+        "en": [
+          "Film image · Parru pi tia"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--piantone-1120-webp",
+      "hostingerPath": "/v61-media/piantone-1120.webp",
+      "sha256": "0bdb57151fd8045d4b6324f74b0ef9a6d6d5f1d93431314b7e17d7eb2e257f94",
+      "bytes": 68768,
+      "width": 1120,
+      "height": 775,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Fotografia di produzione · Il piantone"
+        ],
+        "de": [
+          "Produktionsfoto · Il piantone"
+        ],
+        "en": [
+          "Production photograph · Il piantone"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--piantone-480-webp",
+      "hostingerPath": "/v61-media/piantone-480.webp",
+      "sha256": "f07cc5e76e4373d3b07896609fe2b5b6d7b5ef862acfec64ce2197957cc4430f",
+      "bytes": 19090,
+      "width": 480,
+      "height": 332,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Fotografia di produzione · Il piantone"
+        ],
+        "de": [
+          "Produktionsfoto · Il piantone"
+        ],
+        "en": [
+          "Production photograph · Il piantone"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--pinocchio-1120-webp",
+      "hostingerPath": "/v61-media/pinocchio-1120.webp",
+      "sha256": "04bf2ed05d313facdc89800b24715aca4dc1caf1abb113b7bc42e79df634f4c6",
+      "bytes": 19610,
+      "width": 1120,
+      "height": 630,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Pinocchio Reborn"
+        ],
+        "de": [
+          "Filmbild · Pinocchio Reborn"
+        ],
+        "en": [
+          "Film image · Pinocchio Reborn"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--pinocchio-480-webp",
+      "hostingerPath": "/v61-media/pinocchio-480.webp",
+      "sha256": "dd8ae549edd946ce5ec97bb72f925ae239d62f925205c5a4eae13f5d920f2fda",
+      "bytes": 7294,
+      "width": 480,
+      "height": 270,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Pinocchio Reborn"
+        ],
+        "de": [
+          "Filmbild · Pinocchio Reborn"
+        ],
+        "en": [
+          "Film image · Pinocchio Reborn"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--playing-god-small-webp",
+      "hostingerPath": "/v61-media/playing-god-small.webp",
+      "sha256": "b079c9de6ed6021944cf30018559c4000d60d04cfc7a279967768b2fa6c73104",
+      "bytes": 15608,
+      "width": 640,
+      "height": 360,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Playing God",
+          "Un riflettore caldo illumina alcune figure su un palco scuro."
+        ],
+        "de": [
+          "Ein warmer Scheinwerfer beleuchtet Figuren auf einer dunklen Bühne.",
+          "Filmbild · Playing God"
+        ],
+        "en": [
+          "A warm spotlight illuminates figures on a dark stage.",
+          "Film image · Playing God"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Sayonara Film",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Sayonara Film"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Sayonara Film"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Sayonara Film"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--playing-god-webp",
+      "hostingerPath": "/v61-media/playing-god.webp",
+      "sha256": "d08405a4b9293f322bcaa6dcbcc9560ce2b038ff47bfaeb2d2e5ce6fbf482919",
+      "bytes": 59504,
+      "width": 1440,
+      "height": 810,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Playing God",
+          "Un riflettore caldo illumina alcune figure su un palco scuro."
+        ],
+        "de": [
+          "Ein warmer Scheinwerfer beleuchtet Figuren auf einer dunklen Bühne.",
+          "Filmbild · Playing God"
+        ],
+        "en": [
+          "A warm spotlight illuminates figures on a dark stage.",
+          "Film image · Playing God"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy · Sayonara Film",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers · Crediti del film: Sayonara Film"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers · Filmcredit: Sayonara Film"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers · Film credit: Sayonara Film"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--plutone-1120-webp",
+      "hostingerPath": "/v61-media/plutone-1120.webp",
+      "sha256": "285d61f8b0eb5eecf74286a44e34b7b6c7d1c026681ac28d08fd16016d982d11",
+      "bytes": 14126,
+      "width": 1120,
+      "height": 700,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Plutone"
+        ],
+        "de": [
+          "Filmbild · Plutone"
+        ],
+        "en": [
+          "Film image · Plutone"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--plutone-480-webp",
+      "hostingerPath": "/v61-media/plutone-480.webp",
+      "sha256": "e0d48c75c8f1e3d635d1403d3fa0ebf0bd34b9b3bca28ee833afc41c32a6b013",
+      "bytes": 4288,
+      "width": 480,
+      "height": 300,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Plutone"
+        ],
+        "de": [
+          "Filmbild · Plutone"
+        ],
+        "en": [
+          "Film image · Plutone"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--portrait-cellerino-1120-webp",
+      "hostingerPath": "/v61-media/portrait-cellerino-1120.webp",
+      "sha256": "0fb820ffc07cacdbb665fba0da6541af1edf3ac1bfed416920b53d3a504035a9",
+      "bytes": 118384,
+      "width": 1120,
+      "height": 1680,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Maddalena Cellerino"
+        ],
+        "de": [
+          "Maddalena Cellerino"
+        ],
+        "en": [
+          "Maddalena Cellerino"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Vasyl Protsiuk",
+      "captions": {
+        "it": [
+          "Maddalena Cellerino · Vasyl Protsiuk",
+          "Vasyl Protsiuk"
+        ],
+        "de": [
+          "Maddalena Cellerino · Vasyl Protsiuk",
+          "Vasyl Protsiuk"
+        ],
+        "en": [
+          "Maddalena Cellerino · Vasyl Protsiuk",
+          "Vasyl Protsiuk"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--portrait-cellerino-480-webp",
+      "hostingerPath": "/v61-media/portrait-cellerino-480.webp",
+      "sha256": "4b60363f5aac0c8bbf69c37604c663927137a157e87c7045386b2599e8dfe69d",
+      "bytes": 32752,
+      "width": 480,
+      "height": 720,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Maddalena Cellerino"
+        ],
+        "de": [
+          "Maddalena Cellerino"
+        ],
+        "en": [
+          "Maddalena Cellerino"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "Vasyl Protsiuk",
+      "captions": {
+        "it": [
+          "Maddalena Cellerino · Vasyl Protsiuk",
+          "Vasyl Protsiuk"
+        ],
+        "de": [
+          "Maddalena Cellerino · Vasyl Protsiuk",
+          "Vasyl Protsiuk"
+        ],
+        "en": [
+          "Maddalena Cellerino · Vasyl Protsiuk",
+          "Vasyl Protsiuk"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--quand-tu-dors-1120-webp",
+      "hostingerPath": "/v61-media/quand-tu-dors-1120.webp",
+      "sha256": "35a75acf78f458d5fd9dc854061786f23f4bcb56dd56648dd4f14664c58f2ad6",
+      "bytes": 64406,
+      "width": 1120,
+      "height": 747,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Quand tu dors"
+        ],
+        "de": [
+          "Filmbild · Quand tu dors"
+        ],
+        "en": [
+          "Film image · Quand tu dors"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--quand-tu-dors-480-webp",
+      "hostingerPath": "/v61-media/quand-tu-dors-480.webp",
+      "sha256": "8f27df57f33499e600a4007c0e46efbb3ff36117faa132cb5e2d39fd779d17cb",
+      "bytes": 8632,
+      "width": 480,
+      "height": 320,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Quand tu dors"
+        ],
+        "de": [
+          "Filmbild · Quand tu dors"
+        ],
+        "en": [
+          "Film image · Quand tu dors"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--randaghi-1120-webp",
+      "hostingerPath": "/v61-media/randaghi-1120.webp",
+      "sha256": "8ea37fe74bfbf2738bc76724dace352763fb7709105ce7305dcbd73e1136e42a",
+      "bytes": 71804,
+      "width": 1024,
+      "height": 640,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Randaghi"
+        ],
+        "de": [
+          "Filmbild · Randaghi"
+        ],
+        "en": [
+          "Film image · Randaghi"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--randaghi-480-webp",
+      "hostingerPath": "/v61-media/randaghi-480.webp",
+      "sha256": "52f80b33c98c608afad9d9bb6bee50e0c3d84bc304583aa7749b954dda2ec90e",
+      "bytes": 23922,
+      "width": 480,
+      "height": 300,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Randaghi"
+        ],
+        "de": [
+          "Filmbild · Randaghi"
+        ],
+        "en": [
+          "Film image · Randaghi"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--tempi-1120-webp",
+      "hostingerPath": "/v61-media/tempi-1120.webp",
+      "sha256": "2974c340f7a1415bd5752a7c0bac10b287a28d88d15ea20b7dac97552bb643e2",
+      "bytes": 72494,
+      "width": 1120,
+      "height": 840,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Tempi supplementari"
+        ],
+        "de": [
+          "Filmbild · Tempi supplementari"
+        ],
+        "en": [
+          "Film image · Tempi supplementari"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--tempi-480-webp",
+      "hostingerPath": "/v61-media/tempi-480.webp",
+      "sha256": "1989bef5394d21c672a6480357c839d90d080e5c97672f5e548e14618c6db191",
+      "bytes": 25526,
+      "width": 480,
+      "height": 360,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Tempi supplementari"
+        ],
+        "de": [
+          "Filmbild · Tempi supplementari"
+        ],
+        "en": [
+          "Film image · Tempi supplementari"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--teresina-1120-webp",
+      "hostingerPath": "/v61-media/teresina-1120.webp",
+      "sha256": "ba883ce82495fb86f482aa29715bc4ac0c703f6a2eccf142c7685eb7fda27e15",
+      "bytes": 59482,
+      "width": 1120,
+      "height": 630,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Teresina"
+        ],
+        "de": [
+          "Filmbild · Teresina"
+        ],
+        "en": [
+          "Film image · Teresina"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    },
+    {
+      "id": "v61-media--teresina-480-webp",
+      "hostingerPath": "/v61-media/teresina-480.webp",
+      "sha256": "faf0faab6046f4ea5a24fc1bf34471d825cbf0869a65cd2230cec4b7800a0870",
+      "bytes": 15174,
+      "width": 480,
+      "height": 270,
+      "input": "archive",
+      "kind": "image",
+      "alt": {
+        "it": [
+          "Immagine del film · Teresina"
+        ],
+        "de": [
+          "Filmbild · Teresina"
+        ],
+        "en": [
+          "Film image · Teresina"
+        ]
+      },
+      "altSource": "captured-html",
+      "credit": "TaxiDrivers courtesy (individual credit unresolved)",
+      "captions": {
+        "it": [
+          "Immagine per gentile concessione di TaxiDrivers"
+        ],
+        "de": [
+          "Bild mit freundlicher Genehmigung von TaxiDrivers"
+        ],
+        "en": [
+          "Image courtesy of TaxiDrivers"
+        ]
+      },
+      "rights": {
+        "status": "approved",
+        "scope": "verified-v6.2-release",
+        "expiresAt": null
+      }
+    }
+  ]
+}

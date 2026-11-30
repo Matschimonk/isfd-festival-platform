@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import {
   l,
@@ -9,25 +9,11 @@ import {
 } from "./content";
 import { FestivalTheme } from "./FestivalTheme";
 import { pages, ui } from "./copy";
+import { experience } from "./experience-content";
 import { link, type Page } from "./routes";
-import { menuSoundAvailable, playMenuSound } from "./menu-sound";
-import "./silver-glass-menu.css";
 
 type NavItem = { label: LocalizedContent; page: Page; anchor?: string };
-const people: NavItem = {
-  label: l("People & Stories", "Persone e storie", "Menschen & Geschichten"),
-  page: "academy",
-};
-const visit: NavItem = { label: l("Visit", "Visita", "Besuch"), page: "venues" };
-const archive: NavItem = { label: pages.archive, page: "archive" };
-const partners: NavItem = { label: pages.partners, page: "partners" };
-const rivista: NavItem = { label: pages.journal, page: "journal" };
-const information: NavItem[] = [
-  { label: l("Press", "Stampa", "Presse"), page: "media" },
-  { label: pages.contact, page: "contact" },
-  { label: pages.newsletter, page: "newsletter" },
-];
-const explore: NavItem[] = [
+const primary: NavItem[] = [
   { label: l("Discover", "Scopri", "Entdecken"), page: "home" },
   {
     label: l("Films & Events", "Film ed eventi", "Filme & Events"),
@@ -35,70 +21,25 @@ const explore: NavItem[] = [
   },
   { label: pages.programme, page: "programme" },
   { label: pages.awards, page: "awards" },
-];
-const primary: NavItem[] = [
-  ...explore,
-  people,
-  {
-    label: l("Beyond Cinema", "Oltre il cinema", "Jenseits des Kinos"),
-    page: "programme",
-    anchor: "#social",
-  },
+  { label: pages.journal, page: "journal" },
 ];
 const secondary: NavItem[] = [
+  { label: l("People & Stories", "Persone e storie", "Menschen & Geschichten"), page: "academy" },
+  { label: experience.social, page: "programme", anchor: "#social" },
   { label: l("About", "Chi siamo", "Über uns"), page: "festival" },
-  archive,
-  rivista,
-  partners,
-  visit,
-  ...information,
+  { label: pages.archive, page: "archive" },
+  { label: pages.partners, page: "partners" },
+  { label: l("Visit", "Visita", "Besuch"), page: "venues" },
+  { label: l("Press", "Stampa", "Presse"), page: "media" },
+  { label: pages.contact, page: "contact" },
+  { label: pages.newsletter, page: "newsletter" },
 ];
+const primaryLabel = l("Explore the festival", "Esplora il festival", "Festival entdecken");
 const secondaryLabel = l(
   "Festival information",
   "Informazioni sul festival",
   "Festivalinformationen",
 );
-const expandedLabel = l(
-  "Expanded festival navigation",
-  "Navigazione estesa del festival",
-  "Erweiterte Festivalnavigation",
-);
-const soundLabel = l("Menu sound", "Suono del menù", "Menüton");
-const soundPreference = "isfd-menu-sound";
-const menuGroups: { heading: string; items: NavItem[] }[] = [
-  {
-    heading: "EXPLORE",
-    items: [
-      ...explore,
-      { label: l("Jury", "Giuria", "Jury"), page: "awards", anchor: "#jury" },
-      { label: l("Line-up", "Line-up", "Line-up"), page: "films", anchor: "#line-up" },
-      rivista,
-    ],
-  },
-  {
-    heading: "FESTIVAL EXPERIENCE",
-    items: [
-      { label: l("Beyond the Screen", "Oltre lo schermo", "Jenseits der Leinwand"), page: "programme", anchor: "#social" },
-      people,
-      visit,
-      archive,
-    ],
-  },
-  {
-    heading: "ISFD INFO",
-    items: [
-      { label: l("About Us", "Chi siamo", "Über uns"), page: "festival" },
-      partners,
-      { label: l("Italian Week", "Italian Week", "Italian Week"), page: "partners", anchor: "#italian-week" },
-      ...information,
-    ],
-  },
-];
-
-function subscribeToHash(callback: () => void) {
-  window.addEventListener("hashchange", callback);
-  return () => window.removeEventListener("hashchange", callback);
-}
 
 export function Brand({ locale }: { locale: Locale }) {
   return (
@@ -129,74 +70,18 @@ export function Header({
   missing: boolean;
 }) {
   const [open, setOpen] = useState(false);
-  const [sound, setSound] = useState(false);
-  const header = useRef<HTMLElement>(null);
   const toggle = useRef<HTMLButtonElement>(null);
-  const panel = useRef<HTMLElement>(null);
-  const focusOnOpen = useRef(false);
-  const audio = useRef<AudioContext | null>(null);
-  const hash = useSyncExternalStore(subscribeToHash, () => location.hash, () => "");
-  const activeSection = !missing && !id && menuGroups.some(({ items }) =>
-    items.some(({ page: target, anchor }) => target === page && anchor && anchor === hash),
-  );
-
-  useEffect(() => {
-    try {
-      setSound(localStorage.getItem(soundPreference) === "on");
-    } catch {
-      // The preference also works for the current page without storage.
-    }
-    return () => {
-      void audio.current?.close().catch(() => undefined);
-      audio.current = null;
-    };
-  }, []);
-
-  const changeMenu = useCallback((next: boolean) => {
-    if (sound && menuSoundAvailable()) {
-      try {
-        audio.current ??= new AudioContext();
-        void playMenuSound(audio.current, next).catch(() => undefined);
-      } catch {
-        // Audio availability does not affect the disclosure.
-      }
-    }
-    setOpen(next);
-  }, [sound]);
-
+  const panel = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!open) return;
-    if (focusOnOpen.current) panel.current?.querySelector("a")?.focus();
-    focusOnOpen.current = false;
-    function dismiss(event: PointerEvent) {
-      if (event.target instanceof Node && !header.current?.contains(event.target)) {
-        changeMenu(false);
-      }
+    panel.current?.querySelector("a")?.focus();
+    function outside(event: PointerEvent) {
+      if (event.target instanceof Node &&
+          !panel.current?.contains(event.target) && !toggle.current?.contains(event.target)) setOpen(false);
     }
-    function escape(event: KeyboardEvent) {
-      if (event.key !== "Escape" || event.defaultPrevented) return;
-      event.preventDefault();
-      changeMenu(false);
-      toggle.current?.focus();
-    }
-    document.addEventListener("pointerdown", dismiss);
-    document.addEventListener("keydown", escape);
-    return () => {
-      document.removeEventListener("pointerdown", dismiss);
-      document.removeEventListener("keydown", escape);
-    };
-  }, [open, changeMenu]);
-
-  function toggleSound() {
-    const enabled = !sound;
-    setSound(enabled);
-    try {
-      localStorage.setItem(soundPreference, enabled ? "on" : "off");
-    } catch {
-      // The current selection still applies.
-    }
-  }
-
+    document.addEventListener("pointerdown", outside);
+    return () => document.removeEventListener("pointerdown", outside);
+  }, [open]);
   function nav(items: NavItem[]) {
     return items.map(({ page: target, label, anchor }) => (
       <a
@@ -205,16 +90,22 @@ export function Header({
         aria-current={
           !missing && !anchor && target === page ? "page" : undefined
         }
-        onClick={() => {
-          if (open) changeMenu(false);
-        }}
+        onClick={() => setOpen(false)}
       >
         {label[locale]}
       </a>
     ));
   }
   return (
-    <header className="header festival-header" ref={header}>
+    <header
+      className="header festival-header"
+      onKeyDown={(event) => {
+        if (open && event.key === "Escape") {
+          setOpen(false);
+          toggle.current?.focus();
+        }
+      }}
+    >
       <div className="shell header-inner">
         <Brand locale={locale} />
         <div className="header-tools">
@@ -232,11 +123,8 @@ export function Header({
             ref={toggle}
             type="button"
             aria-expanded={open}
-            aria-controls="expanded-site-nav"
-            onClick={(event) => {
-              focusOnOpen.current = !open && event.detail === 0;
-              changeMenu(!open);
-            }}
+            aria-controls="festival-menu"
+            onClick={() => setOpen(!open)}
             aria-label={ui.menu[locale]}
           >
             {open ? (
@@ -264,59 +152,23 @@ export function Header({
           </div>
         </div>
         <div id="site-links">
-          <nav id="main-nav" aria-label={ui.nav[locale]}>
+          <nav id="main-nav" aria-label={ui.nav[locale]}>{nav(primary)}</nav>
+        </div>
+        <div className="v8-nav-panel" id="festival-menu" ref={panel} data-open={open}
+          inert={!open} onBlur={(event) => {
+            if (event.relatedTarget instanceof Node && !event.currentTarget.contains(event.relatedTarget) &&
+                event.relatedTarget !== toggle.current) setOpen(false);
+          }}>
+          <nav aria-label={primaryLabel[locale]}>
+            <p>{primaryLabel[locale]}</p>
             {nav(primary)}
           </nav>
-          <nav className="secondary-nav" aria-label={secondaryLabel[locale]}>
+          <nav aria-label={secondaryLabel[locale]}>
+            <p>{secondaryLabel[locale]}</p>
             {nav(secondary)}
           </nav>
         </div>
       </div>
-      <nav
-        id="expanded-site-nav"
-        className="silver-menu"
-        aria-label={expandedLabel[locale]}
-        ref={panel}
-        hidden={!open}
-      >
-        {open && (
-          <div className="silver-menu-content">
-            <div className="silver-menu-columns">
-              {menuGroups.map(({ heading, items }) => (
-                <section key={heading} className="silver-menu-group">
-                  <h2 lang="en">{heading}</h2>
-                  <ul>
-                    {items.map(({ page: target, label, anchor }, index) => {
-                      const href = link(locale, target) + (anchor ?? "");
-                      const current = !missing && target === page
-                        ? anchor
-                          ? !id && hash === anchor ? "location" : undefined
-                          : activeSection ? undefined : "page"
-                        : undefined;
-                      return (
-                        <li key={href} style={{ animationDelay: `${index * 18}ms` }}>
-                          <a
-                            href={href}
-                            aria-current={current}
-                            onClick={() => changeMenu(false)}
-                          >
-                            <span>{label[locale]}</span>
-                          </a>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </section>
-              ))}
-            </div>
-            <div className="silver-menu-preferences">
-              <button type="button" aria-pressed={sound} onClick={toggleSound}>
-                {soundLabel[locale]}
-              </button>
-            </div>
-          </div>
-        )}
-      </nav>
     </header>
   );
 }

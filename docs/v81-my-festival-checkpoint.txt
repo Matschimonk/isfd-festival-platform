@@ -1,0 +1,249 @@
+ISFD V8.1 — My Festival Personal Planner
+24 November 2026 — local implementation complete
+
+Review URL http://127.0.0.1:4198/en/my-festival/
+Programme http://127.0.0.1:4198/en/programme/
+IT http://127.0.0.1:4198/it/my-festival/
+DE http://127.0.0.1:4198/de/my-festival/
+Branch feature/isfd-v81-my-festival
+Worktree /Users/marcello/Documents/Codex/2026-11-22/we-are-starting-isfd-v8-public/work/isfd-v81
+Baseline checkpoint commit ca7133f31334af27e97dd6675db8113156634426
+
+Baseline protection
+The approved deployed V8 remains ISFD-V8-full-local-parity-20261124.
+Its exact frozen artifact remains work/v8-gallery/preview and its private
+remote release and backups remain unchanged. No remote actions performed.
+V8 original branch HEAD remains 8369b8683f0670f691618776d3261bcd5089d40e.
+A separate temporary Git index captured all current tracked and untracked
+source changes into the recoverable local checkpoint commit above. Original
+V8 HEAD, index and uncommitted edits were preserved. A source archive is
+work/v81-checkpoint/approved-v8-source.tar. The new branch was created from
+this checkpoint, never directly from the outdated committed V8 HEAD.
+Current source also includes the earlier public-video fallback handling;
+its private-media-enabled behavior matches the presented local V8 baseline.
+Review derivatives and dependencies are reused through ignored symlinks.
+The approved media authorization ledger is retained without re-investigation.
+
+Existing functionality reused
+The exact existing isfd-my-festival-v1 localStorage key and string-array
+format, stable edition/id identities, useSyncExternalStore subscription,
+SaveEvent component, theme system, route/localization conventions,
+Programme filters, status rules, data records and visual tokens.
+There is one saved-event store. No migration or second selection system.
+Older valid stored IDs remain intact, including currently unavailable IDs;
+the counter reflects currently visible 2027 events. Sets prevent duplicates.
+Same-page custom events and browser storage events synchronize consumers.
+Browser storage failure retains selections for the current page only.
+
+Implemented
+Dedicated /en|it|de/my-festival/ routes, included in prerender and metadata.
+Programme My Festival action now navigates to this route and shows count.
+Calendar/List switch uses the shared selection. Seven weekday groups remain
+visible in Calendar, with a separate To be scheduled group when applicable.
+List groups only saved days. Both views show title, category, existing
+confirmation status, actual confirmed scheduling/venue data when available,
+event link and the existing remove bookmark. Empty state links to Programme.
+Saved counter is a polite live status. Bookmark propagation/default action
+is stopped to avoid activating surrounding cards. Keyboard pressed-state
+semantics and existing focus/cursor styling are retained. On removal,
+focus moves to the planner heading and count announcement updates.
+
+Scheduling
+No synthetic dates, times, durations or venues were introduced.
+Proposed entries are grouped by their proposed weekday and show localized
+Time to be confirmed and Venue to be confirmed. No arbitrary time grid.
+Confirmed entries sort by verified date/start time before undated proposals.
+Optional endTime/endDate fields extend the existing FestivalEvent type for
+future verified data. Complete sourced confirmed intervals alone produce
+conflict warnings. Touching boundaries, different dates, missing endpoints,
+provisional records and invalid dates do not generate false conflicts.
+The calendar compares festival wall times in the shared festival timezone;
+it does not convert them to the visitor's timezone.
+
+Responsive and visual
+Existing DAY/NIGHT typography, pearl/graphite surfaces, coral accents,
+silver borders and interaction rules reused. Desktop shows seven columns
+when wide enough; smaller desktops/tablets scroll inside the calendar.
+Mobile <=600 px stacks days into a readable agenda. No page-width overflow.
+List uses compact full-width entries. No new decorative animation added;
+existing reduced-motion media and interaction rules remain effective.
+
+QA results
+TypeScript and build/prerender passed. 265 generated HTML pages, including
+all three new localized planner routes. 11 existing/new Node tests pass.
+Two focused scheduling tests exercise overlap and chronology with fixtures.
+git diff --check passes.
+Actual browser checks covered empty state, four bookmarks across weekdays,
+keyboard add/remove, count updates, removal reflected in Programme, repeated
+toggling without duplicate rendered entries, List/Calendar synchronization,
+refresh persistence using the existing storage format and an event detail
+route. Italian and German texts and selections verified. Programme Week/Day,
+social category and Night filter regression checks passed.
+Screenshots recorded at desktop, 768 px tablet and 390 px mobile. DAY/NIGHT
+checked. Current provisional cards show no fabricated times or conflicts.
+Physical devices and assistive-technology announcements were not tested.
+Reduced-motion behavior was preserved by source inspection, not OS toggling.
+The test browser on port 4198 retains four QA selections; visitors with no
+saved events see the empty state. No default selections are seeded in code.
+Selections on the existing 4197/live origins were not altered.
+
+Files changed
+ M .gitignore
+ M src/App.tsx
+ M src/ProgrammeTimetable.tsx
+ M src/content.ts
+ M src/copy.ts
+ M src/main.tsx
+ M src/seo.ts
+?? src/MyFestival.tsx
+?? src/my-festival.css
+?? src/planner-schedule.ts
+?? tests/planner-schedule.test.mjs
+
+
+Screenshots
+outputs/ISFD-V81-QA/Programme-Bookmarks.jpg
+outputs/ISFD-V81-QA/Calendar-Night.jpg
+outputs/ISFD-V81-QA/Calendar-Day.jpg
+outputs/ISFD-V81-QA/List.jpg
+outputs/ISFD-V81-QA/Mobile.jpg
+outputs/ISFD-V81-QA/Empty-State.jpg
+Gallery outputs/ISFD-V81-Visual-QA.html
+
+Dependencies and next approval gate
+The live provisional programme contains no complete confirmed intervals;
+conflicts and unassigned weekdays were verified using focused fixtures.
+Future WordPress projection must supply verified date/time/endTime/endDate
+and venue/source records to activate chronological conflict information.
+No CMS changes were made. Staging requires explicit user approval, a reviewed
+source snapshot, the 265-route release inventory and the existing authorized
+static-media packaging procedure. No staging package or deployment was made.
+V8.1 changes remain uncommitted on the isolated branch.
+No live changes, hosting changes, pushes, merges, ticketing or backend work.
+
+Proposed progress-report update
+My Festival Personal Planner — local implementation and focused QA complete;
+visual review and protected staging approval pending. Tracks shared saved
+events, personal Calendar/List, persistence, localization and accessibility.
+Ticketing / Stripe / QR — separate workstream, unchanged by this milestone.
+No unrelated project percentages were recalculated or modified.
+
+Resume
+Continue only in the V8.1 worktree. Preview process serves dist on 4198.
+Source checkpoint and original V8 preview on 4197 are preserved.
+Read this file and inspect the small current diff before further changes.
+Await explicit protected-staging approval before any publication work.
+
+
+LATEST CHECKPOINT — VISUAL REFINEMENT
+ISFD V8.1 — My Festival visual refinement — 24 November 2026
+
+Local preview: http://127.0.0.1:4198/en/my-festival/
+Worktree: work/isfd-v81
+Branch: feature/isfd-v81-my-festival
+Baseline checkpoint: ca7133f31334af27e97dd6675db8113156634426
+Changes remain uncommitted. No push, merge, staging or deployment.
+
+Refinement scope
+src/MyFestival.tsx: subtle empty-day states with existing Programme #day-N navigation; expandable provisional venue information using existing localized labels. Confirmed information, event details and bookmark behavior retained.
+src/my-festival.css: compact header and toolbar, saved-count pill, seven-column desktop proportions, lighter empty days, compact silver/charcoal cards, coral 44px bookmark targets, shared hover/focus treatment. Mobile remains a single-column agenda. No new decorative animation.
+No changes to bookmark storage, scheduling logic, localization definitions or persistence during this refinement.
+
+Browser verification (DAY and NIGHT)
+1280px: page width 1280, calendar width/content 1138/1138; all seven columns visible (154px each).
+1440px: page width 1440, calendar width/content 1280/1280; all seven columns visible (174px each).
+1920px: page width 1920, calendar width/content 1600/1600; all seven columns visible (220px each).
+768px: page width 768, calendar width/content 683/1320; horizontal overflow contained within keyboard-focusable calendar. ArrowRight scroll verified.
+390px: page width 390, calendar width/content 346/346; readable vertical agenda. Mobile List also has no page overflow.
+Keyboard: provisional venue disclosure opens with Enter; bookmark removal updates count 4→3, Programme re-add restores 4; reload preserves 4. Empty Tuesday Explore Programme opens /en/programme/#day-1 with Tuesday selected in existing Day view.
+Screenshots use actual viewports (1000px high), without cropping/compositing. Mobile screenshots show the visible viewport; remaining agenda continues below.
+Four real provisional records were selected through the local test browser; no default bookmarks or fictional confirmed schedules were introduced.
+
+Validation
+TypeScript --noEmit: passed through scripts/build.mjs.
+Client + SSR build: passed.
+Prerender: 261 canonical pages plus root, 265 total HTML including retained aliases.
+Existing tests: 11 passed, 0 failed.
+git diff --check: passed.
+Logs: work/v81-checkpoint/visual-refinement-build.log and visual-refinement-tests.log.
+
+Review captures
+ISFD-V81-Refinement-Visual-QA.html
+ISFD-V81-Refinement/Desktop-1440-Day.jpg
+ISFD-V81-Refinement/Desktop-1440-Night.jpg
+ISFD-V81-Refinement/Mobile-390-Night.jpg
+ISFD-V81-Refinement/List-Day.jpg
+Additional 1280/1920/tablet/mobile theme captures and measurement JSON are included in the gallery folder.
+
+Remaining gate
+Visual approval is pending. No known blocking regression found in this focused pass.
+Scheduling remains provisional according to existing source data; unconfirmed venue text is available in the expandable scheduling row.
+Original V8 branch, port 4197 and live website were not modified.
+
+
+LATEST CHECKPOINT — UNIFIED PROGRAMME
+ISFD V8.1 — Unified Programme & My Festival checkpoint
+24 November 2026 — local visual and functional approval pending
+
+Preview
+http://127.0.0.1:4198/en/programme/#planner
+http://127.0.0.1:4198/en/my-festival/
+Equivalent /it/ and /de/ routes retained.
+Branch feature/isfd-v81-my-festival
+HEAD ca7133f31334af27e97dd6675db8113156634426
+Changes uncommitted. No push, merge, staging or deployment.
+
+Implementation
+One SharedProgramme component in src/MyFestival.tsx renders both Programme and direct My Festival routes. Programme retains its cinematic video, SocialProgramme and archive outside this shared calendar.
+ALL PROGRAMME | MY FESTIVAL (count) switches locally, without navigation/reload.
+Week, Day and List views share compact cards and seven weekday structure.
+Category and DAY/NIGHT filters apply in both modes. Verified venue/genre filters remain supported and disabled when source records are insufficient.
+Localized weekday navigation preserves #day-N functionality.
+
+Selection
+The existing store, key isfd-my-festival-v1, edition/event ID format, storage subscription, memory fallback and individual SaveEvent contract are retained in src/planner-saved.tsx. The existing storage write path is shared with batch updates; there is no second persistence system.
+Weekday selection uses all source events for that day, independent of temporary category/period filters. Controls use aria-checked false/mixed/true, a saved/total count and keyboard-operable buttons.
+Multiple weekdays and individual selections coexist; partial days become fully selected when toggled. Fully selected weekdays toggle off without changing other days.
+Clear selection requires an explicit second confirmation, with Cancel available.
+Selected cards receive a fine silver border/glow; calendar interaction tokens are scoped pearl/silver/graphite. Global logo, Tickets and festival branding retain coral.
+Unselected cards dissolve for 280ms when entering My Festival, become inert during exit, then leave the layout. Selected cards stay mounted. Reduced-motion CSS removes transitions and JavaScript skips the delay when the preference is active.
+Existing source scheduling, confirmation rules and planner conflict helper are retained. No dates, times, venues, events or editorial records were invented.
+
+Focused verification
+TypeScript, client/SSR build and prerender: PASS.
+265 HTML pages; 261 canonical pages plus root and retained aliases.
+13 tests passed, 0 failed (11 existing plus 2 weekday selection tests).
+git diff --check: PASS.
+Build/test logs: work/v81-checkpoint/unified-build.log and unified-tests.log.
+
+Browser checks
+All Programme: 32 source events. Personal test state: 13 selected events; switching removed the other 19, retained all seven weekdays and kept the Programme URL unchanged.
+Multiple whole days: Monday 5/5 and Thursday 3/3. Thursday selected while Screenings category active still included its hidden Q&A event. Actor Talks selected independently; partial Wednesday state verified. Removing Thursday removed exactly three selections.
+Personal Talks filter showed two selected talks. Personal Night period showed one selected entry. Reset restored the personal selection without changing bookmarks.
+Day view Tuesday showed its two selected events and reused #day-1. List showed all 13 selections.
+Clear Cancel preserved 13; confirmed clear produced zero events with seven subtle empty weekdays. Original five browser bookmarks were restored via the UI and survived reload.
+EN/IT/DE Programme and direct personal routes verified. Counters and selected records synchronize across these routes.
+Desktop and mobile controls were exercised with pointer clicks and Enter/Space; no physical-device touch test was performed.
+Reduced-motion stylesheet verified in the rendered browser; JavaScript preference branch reviewed. OS-level reduced-motion emulation is unavailable through this browser connection, so live reduced-motion animation suppression remains a manual review check.
+
+Responsive checks — DAY and NIGHT, both shared modes
+1280: page 1280; calendar viewport/content 1138/1138.
+1440: page 1440; calendar viewport/content 1280/1280.
+1920: page 1920; calendar viewport/content 1600/1600.
+768: page 768; calendar viewport/content 683/1320; contained horizontal scrolling.
+390: page 390; calendar viewport/content 346/346; vertical agenda.
+No page-level horizontal overflow. Screenshots are actual viewport captures, not cropped composites. Complete Programme screenshot is a full-page capture of the real Programme route, including preserved surrounding sections. Other calendar-only review captures use /my-festival/ with the same shared component in the indicated mode.
+
+Changed files for this checkpoint
+src/ProgrammeTimetable.tsx — thin shared-calendar wrapper, preserved SocialProgramme, compatibility exports.
+src/MyFestival.tsx — shared calendar, mode/filter/view controls, bulk selection, confirmation, transition.
+src/planner-saved.tsx — existing bookmark implementation extracted with a shared batch writer.
+src/planner-selection.ts — pure weekday state/toggle helpers.
+src/my-festival.css — scoped metallic styling and compact shared structure.
+tests/planner-selection.test.mjs — bulk-state, independent weekday and deduplication tests.
+docs/v81-my-festival-checkpoint.txt — this durable continuation checkpoint.
+Pre-change copies: work/v81-checkpoint/unified-before/.
+
+Review gate
+No known blocking regression found in focused checks. Source schedule remains provisional. Manual visual approval, physical-device touch and reduced-motion review remain before staging authorization.
+Original V8 worktree, port 4197, live website, editorial WordPress, hosting, DNS and publishing bridge were not modified.

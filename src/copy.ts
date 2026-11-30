@@ -1,6 +1,11 @@
 import { l } from "./content";
 
+const awardBrand = l("Award", "Award", "Award");
+
+export const taxiDriversAward = "TaxiDrivers Award";
+
 export const pages = {
+  "my-festival": l("My Festival", "Il mio festival", "Mein Festival"),
   home: l("Home", "Home", "Startseite"),
   films: l("Films", "Film", "Filme"),
   programme: l("Programme", "Programma", "Programm"),
@@ -15,7 +20,7 @@ export const pages = {
   tickets: l("Tickets", "Biglietti", "Tickets"),
   festival: l("Festival", "Festival", "Festival"),
   archive: l("Archive", "Archivio", "Archiv"),
-  awards: l("Awards", "Premi", "Preise"),
+  awards: awardBrand,
   partners: l(
     "Partners & Sponsors",
     "Partner e sponsor",
@@ -66,7 +71,7 @@ export const ui = {
   daytime: l("Daytime", "Diurno", "Tagsüber"),
   night: l("Evening / night", "Sera / notte", "Abends / nachts"),
   screening: l("Screenings", "Proiezioni", "Vorführungen"),
-  award: l("Awards", "Premi", "Preise"),
+  award: awardBrand,
   source: l("Source", "Fonte", "Quelle"),
   lineup: l("2026 Film Selection", "Selezione film 2026", "Filmauswahl 2026"),
   archive: l("2026 Archive", "Archivio 2026", "Archiv 2026"),

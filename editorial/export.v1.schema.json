@@ -1,0 +1,1167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ISFD approved editorial export v1",
+  "description": "Published website projection. Legacy journal aliases are compatibility records, independent of editorial drafts.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "snapshotId": {
+      "$ref": "#/$defs/slug"
+    },
+    "locales": {
+      "const": [
+        "it",
+        "de",
+        "en"
+      ]
+    },
+    "festival": {
+      "$ref": "#/$defs/festival"
+    },
+    "legacyJournalAliases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/legacyAlias"
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "snapshotId",
+    "locales",
+    "festival",
+    "legacyJournalAliases"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "https": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$"
+    },
+    "mediaPath": {
+      "type": "string",
+      "pattern": "^/(?:images|v61-media|media)/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*\\.(?:webp|svg|mp4|vtt)$"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1900,
+      "maximum": 2200
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "time": {
+      "type": "string",
+      "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+    },
+    "localized": {
+      "type": "object",
+      "properties": {
+        "it": {
+          "$ref": "#/$defs/text"
+        },
+        "de": {
+          "$ref": "#/$defs/text"
+        },
+        "en": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "it",
+        "de",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "partialLocalized": {
+      "type": "object",
+      "properties": {
+        "it": {
+          "$ref": "#/$defs/text"
+        },
+        "de": {
+          "$ref": "#/$defs/text"
+        },
+        "en": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "alt": {
+      "type": "object",
+      "properties": {
+        "it": {
+          "type": "string"
+        },
+        "de": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "it",
+        "de",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "image": {
+      "type": "object",
+      "properties": {
+        "src": {
+          "$ref": "#/$defs/mediaPath"
+        },
+        "alt": {
+          "$ref": "#/$defs/alt"
+        },
+        "credit": {
+          "$ref": "#/$defs/text"
+        },
+        "rights": {
+          "const": "approved"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "$ref": "#/$defs/mediaPath"
+              },
+              "width": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "src",
+              "width"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "src",
+        "alt",
+        "credit",
+        "rights",
+        "width",
+        "height"
+      ],
+      "additionalProperties": false
+    },
+    "captions": {
+      "type": "object",
+      "properties": {
+        "src": {
+          "$ref": "#/$defs/mediaPath"
+        },
+        "locale": {
+          "enum": [
+            "it",
+            "de",
+            "en"
+          ]
+        },
+        "label": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "src",
+        "locale",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "preview": {
+      "type": "object",
+      "properties": {
+        "src": {
+          "$ref": "#/$defs/mediaPath"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "credit": {
+          "$ref": "#/$defs/text"
+        },
+        "rights": {
+          "const": "approved"
+        },
+        "captions": {
+          "$ref": "#/$defs/captions"
+        }
+      },
+      "required": [
+        "src",
+        "title",
+        "credit",
+        "rights"
+      ],
+      "additionalProperties": false
+    },
+    "edition": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "year": {
+          "$ref": "#/$defs/year"
+        },
+        "label": {
+          "$ref": "#/$defs/localized"
+        },
+        "starts": {
+          "$ref": "#/$defs/date"
+        },
+        "ends": {
+          "$ref": "#/$defs/date"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "year",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "film": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "directors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "year": {
+          "$ref": "#/$defs/year"
+        },
+        "country": {
+          "$ref": "#/$defs/localized"
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "language": {
+          "$ref": "#/$defs/localized"
+        },
+        "subtitles": {
+          "$ref": "#/$defs/localized"
+        },
+        "synopsis": {
+          "$ref": "#/$defs/partialLocalized"
+        },
+        "verifiedGenres": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "experimental",
+              "classic",
+              "innovative",
+              "comedy",
+              "documentary"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "discoveryPoster": {
+          "$ref": "#/$defs/image"
+        },
+        "discoveryPreview": {
+          "$ref": "#/$defs/preview"
+        },
+        "approvedTrailer": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "$ref": "#/$defs/https"
+            },
+            "credit": {
+              "$ref": "#/$defs/text"
+            },
+            "rights": {
+              "const": "approved"
+            }
+          },
+          "required": [
+            "url",
+            "credit",
+            "rights"
+          ],
+          "additionalProperties": false
+        },
+        "poster": {
+          "$ref": "#/$defs/mediaPath"
+        },
+        "stills": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mediaPath"
+          }
+        },
+        "trailer": {
+          "$ref": "#/$defs/https"
+        },
+        "cast": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "crew": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/https"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "title",
+        "edition"
+      ],
+      "additionalProperties": false
+    },
+    "screening": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "times": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/time"
+          },
+          "uniqueItems": true
+        },
+        "venueId": {
+          "$ref": "#/$defs/slug"
+        },
+        "filmIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/slug"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "edition",
+        "filmIds",
+        "title"
+      ],
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "day": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "time": {
+          "$ref": "#/$defs/time"
+        },
+        "category": {
+          "enum": [
+            "press",
+            "education",
+            "industry",
+            "screenings",
+            "community",
+            "talks",
+            "workshops",
+            "schools",
+            "exhibitions",
+            "social"
+          ]
+        },
+        "venueId": {
+          "$ref": "#/$defs/slug"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "description": {
+          "$ref": "#/$defs/localized"
+        },
+        "participants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "filmIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/slug"
+          },
+          "uniqueItems": true
+        },
+        "registration": {
+          "$ref": "#/$defs/https"
+        },
+        "period": {
+          "enum": [
+            "day",
+            "night"
+          ]
+        },
+        "confirmation": {
+          "enum": [
+            "concept",
+            "confirmed"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "edition",
+        "day",
+        "category",
+        "title"
+      ],
+      "additionalProperties": false
+    },
+    "workshop": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "day": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "time": {
+          "$ref": "#/$defs/time"
+        },
+        "category": {
+          "enum": [
+            "press",
+            "education",
+            "industry",
+            "screenings",
+            "community",
+            "talks",
+            "workshops",
+            "schools",
+            "exhibitions",
+            "social"
+          ]
+        },
+        "venueId": {
+          "$ref": "#/$defs/slug"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "description": {
+          "$ref": "#/$defs/localized"
+        },
+        "participants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "filmIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/slug"
+          },
+          "uniqueItems": true
+        },
+        "registration": {
+          "$ref": "#/$defs/https"
+        },
+        "period": {
+          "enum": [
+            "day",
+            "night"
+          ]
+        },
+        "confirmation": {
+          "enum": [
+            "concept",
+            "confirmed"
+          ]
+        },
+        "facilitator": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "edition",
+        "day",
+        "category",
+        "title"
+      ],
+      "additionalProperties": false
+    },
+    "venue": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "address": {
+          "$ref": "#/$defs/text"
+        },
+        "map": {
+          "$ref": "#/$defs/https"
+        },
+        "accessibility": {
+          "$ref": "#/$defs/localized"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "name",
+        "edition"
+      ],
+      "additionalProperties": false
+    },
+    "award": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "recipient": {
+          "$ref": "#/$defs/text"
+        },
+        "filmId": {
+          "$ref": "#/$defs/slug"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "edition",
+        "title",
+        "recipient"
+      ],
+      "additionalProperties": false
+    },
+    "press": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "summary": {
+          "$ref": "#/$defs/localized"
+        },
+        "url": {
+          "$ref": "#/$defs/https"
+        },
+        "kind": {
+          "enum": [
+            "press",
+            "interview",
+            "video",
+            "news",
+            "editorial"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "title",
+        "summary",
+        "url",
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "person": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "role": {
+          "$ref": "#/$defs/localized"
+        },
+        "portrait": {
+          "$ref": "#/$defs/image"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "name"
+      ],
+      "additionalProperties": false
+    },
+    "partner": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "url": {
+          "$ref": "#/$defs/https"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "name",
+        "edition"
+      ],
+      "additionalProperties": false
+    },
+    "ticket": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "label": {
+          "$ref": "#/$defs/localized"
+        },
+        "url": {
+          "$ref": "#/$defs/https"
+        },
+        "kind": {
+          "enum": [
+            "pass",
+            "screening",
+            "registration"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "edition",
+        "label",
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "podcast": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "edition": {
+          "$ref": "#/$defs/year"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "url": {
+          "$ref": "#/$defs/https"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "title"
+      ],
+      "additionalProperties": false
+    },
+    "archiveMedia": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "year": {
+          "$ref": "#/$defs/year"
+        },
+        "kind": {
+          "enum": [
+            "featured",
+            "gallery",
+            "clips",
+            "aftermovie",
+            "interviews",
+            "screenings",
+            "awards",
+            "backstage",
+            "press"
+          ]
+        },
+        "format": {
+          "enum": [
+            "image",
+            "video",
+            "link"
+          ]
+        },
+        "url": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/mediaPath"
+            },
+            {
+              "$ref": "#/$defs/https"
+            }
+          ]
+        },
+        "caption": {
+          "$ref": "#/$defs/localized"
+        },
+        "credit": {
+          "$ref": "#/$defs/text"
+        },
+        "rights": {
+          "const": "approved"
+        },
+        "captions": {
+          "$ref": "#/$defs/captions"
+        },
+        "language": {
+          "enum": [
+            "it",
+            "de",
+            "en"
+          ]
+        },
+        "filmIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/slug"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "year",
+        "kind",
+        "format",
+        "url",
+        "caption",
+        "credit",
+        "rights"
+      ],
+      "additionalProperties": false
+    },
+    "journal": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "status": {
+          "const": "published"
+        },
+        "source": {
+          "$ref": "#/$defs/https"
+        },
+        "category": {
+          "enum": [
+            "interviews",
+            "festival",
+            "backstage",
+            "perspectives"
+          ]
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "subtitle": {
+          "$ref": "#/$defs/localized"
+        },
+        "author": {
+          "$ref": "#/$defs/localized"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "hero": {
+          "$ref": "#/$defs/image"
+        },
+        "body": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/localized"
+          },
+          "minItems": 1
+        },
+        "pullQuote": {
+          "$ref": "#/$defs/localized"
+        },
+        "pullQuoteSource": {
+          "$ref": "#/$defs/text"
+        },
+        "filmId": {
+          "$ref": "#/$defs/slug"
+        },
+        "eventId": {
+          "$ref": "#/$defs/slug"
+        },
+        "reading": {
+          "type": "object",
+          "properties": {
+            "page": {
+              "enum": [
+                "archive",
+                "media"
+              ]
+            },
+            "id": {
+              "$ref": "#/$defs/slug"
+            },
+            "anchor": {
+              "$ref": "#/$defs/slug"
+            },
+            "label": {
+              "$ref": "#/$defs/localized"
+            }
+          },
+          "required": [
+            "page",
+            "label"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "category",
+        "title",
+        "subtitle",
+        "author",
+        "date",
+        "body"
+      ],
+      "additionalProperties": false
+    },
+    "legacyAlias": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "filmId": {
+          "$ref": "#/$defs/slug"
+        },
+        "category": {
+          "enum": [
+            "interviews",
+            "festival",
+            "backstage",
+            "perspectives"
+          ]
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        }
+      },
+      "required": [
+        "id",
+        "filmId",
+        "category",
+        "date"
+      ],
+      "additionalProperties": false
+    },
+    "festival": {
+      "type": "object",
+      "properties": {
+        "editions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edition"
+          }
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        },
+        "films": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/film"
+          }
+        },
+        "screenings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/screening"
+          }
+        },
+        "venues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/venue"
+          }
+        },
+        "awards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/award"
+          }
+        },
+        "articles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/press"
+          }
+        },
+        "journal": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/journal"
+          }
+        },
+        "people": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/person"
+          }
+        },
+        "partners": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/partner"
+          }
+        },
+        "tickets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ticket"
+          }
+        },
+        "workshops": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/workshop"
+          }
+        },
+        "podcasts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/podcast"
+          }
+        },
+        "archiveMedia": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/archiveMedia"
+          }
+        }
+      },
+      "required": [
+        "editions",
+        "events",
+        "films",
+        "screenings",
+        "venues",
+        "awards",
+        "articles",
+        "journal",
+        "people",
+        "partners",
+        "tickets",
+        "workshops",
+        "podcasts"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
