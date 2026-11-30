@@ -13,7 +13,9 @@ import {
 } from "./routes";
 import { alternates, escapeMarkup, renderHead } from "./seo";
 
-const output = "dist";
+const output = process.env.VITE_ISFD_DIRECTOR_BUILD === "1"
+  ? "docs/review/experience-v5/director-build"
+  : "dist";
 const templatePath = join(output, "index.html");
 const template = await readFile(templatePath, "utf8");
 const data = await repository.getFestival();
@@ -66,5 +68,5 @@ await writeFile(
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join("\n")}\n</urlset>\n`,
 );
 console.log(
-  `Prerendered ${routes.length * locales.length} canonical pages and the root homepage. Wrote ${entries.length} URLs to dist/sitemap.xml.`,
+  `Prerendered ${routes.length * locales.length} canonical pages and the root homepage. Wrote ${entries.length} URLs to ${output}/sitemap.xml.`,
 );

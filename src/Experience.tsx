@@ -1,12 +1,9 @@
 import { useId, useState, type ReactNode } from "react";
 import {
   ArrowUpRight,
-  Aperture,
   Clapperboard,
   Play,
   Mic,
-  Moon,
-  Coffee,
   Headphones,
   MapPin,
   Sparkles,
@@ -31,8 +28,13 @@ import {
   socialHighlights,
 } from "./experience-content";
 import { pages, ui } from "./copy";
+import { TaxiDriversReading } from "./TaxiDriversReading";
+import { ArchiveDirectorGallery, ArchiveFilmVisual, ArchiveVisual, hasArchiveFilmVisual } from "./ArchiveVisuals";
+import archiveMedia from "./archive-media.json";
 import { EditorialPicture } from "./EditorialPicture";
+import { ArchiveTrailer } from "./ArchiveTrailer";
 import { link } from "./routes";
+import { cinematicExperience, releaseV61 } from "./release-mode";
 
 type Props = { data: Festival; locale: Locale };
 type Titled = { title: string; children: ReactNode; id?: string };
@@ -111,18 +113,14 @@ export function FilmCard({ film, locale }: { film: Film; locale: Locale }) {
   return (
     <article className="film-tile" data-frame={film.id.length % 4}>
       <a className="film-card-link" href={link(locale, "films", film.id)}>
-        <div className="film-visual">
+        <div className={poster || hasArchiveFilmVisual(film) ? "film-visual" : "film-visual film-visual-text"}>
           {poster ? (
             <EditorialPicture
               image={poster}
               locale={locale}
               sizes="(max-width: 640px) 92vw, 340px"
             />
-          ) : (
-            <span className="film-geometry" aria-hidden="true">
-              <Clapperboard size={20} />
-            </span>
-          )}
+          ) : <ArchiveFilmVisual film={film} locale={locale} sizes="(max-width: 640px) 92vw, 340px" />}
           <span className="film-year">{film.edition}</span>
           <ArrowUpRight className="card-arrow" size={22} aria-hidden="true" />
         </div>
@@ -252,29 +250,31 @@ export function GenreExplorer({
 }
 
 export function SocialProgramme({ locale }: { locale: Locale }) {
-  const icons = [Aperture, Moon, Coffee];
+  const exhibitionCredit = l("TaxiDrivers artwork", "Grafica TaxiDrivers", "TaxiDrivers-Grafik");
   return (
     <EditorialSection title={x.social[locale]} id="social">
+      <ArchiveVisual asset="lichtblick-crowd" alt="Lichtblick Kino"
+        credit={l("2026 festival closing recap · 00:19", "Video di chiusura del festival 2026 · 00:19", "Festivalrückblick 2026 · 00:19")[locale]} />
       <div className="editorial-grid">
-        {socialHighlights.map(({ id, day, title, description }, i) => {
-          const Icon = icons[i];
-          return (
-            <article className="story-card" key={id}>
-              <div className={"story-art story-art-" + i} aria-hidden="true">
-                <Icon size={45} />
-              </div>
-              <div className="story-copy">
-                <p className="eyebrow">{days[day][locale]}</p>
-                <h3>{title[locale]}</h3>
-                <p>{description[locale]}</p>
-                <small>{x.proposed[locale]}</small>
-                <EditorialLink href={link(locale, "programme", id)}>
-                  {pages.programme[locale]}
-                </EditorialLink>
-              </div>
-            </article>
-          );
-        })}
+        {socialHighlights.map(({ id, day, title, description }) => (
+          <article className="story-card" key={id}>
+            <div className={`social-key-visual social-key-visual--${id}`}>
+              {id === "taxidrivers-exhibition" && (
+                <img src="/images/v59/taxidrivers-cameraman.webp" alt="" width={256} height={600} loading="lazy" decoding="async" />
+              )}
+            </div>
+            <div className="story-copy">
+              {id === "taxidrivers-exhibition" && <small className="social-visual-credit">{exhibitionCredit[locale]}</small>}
+              <p className="eyebrow">{days[day][locale]}</p>
+              <h3>{title[locale]}</h3>
+              <p>{description[locale]}</p>
+              <small>{x.proposed[locale]}</small>
+              <EditorialLink href={link(locale, "programme", id)}>
+                {pages.programme[locale]}
+              </EditorialLink>
+            </div>
+          </article>
+        ))}
       </div>
     </EditorialSection>
   );
@@ -332,6 +332,7 @@ export function TalksAndSchools({ data, locale }: Props) {
           </div>
         </div>
       </EditorialSection>
+      <TaxiDriversReading subject="academy" locale={locale} />
       <EditorialSection title={x.young[locale]} id="young-eyes">
         <div className="young-art" aria-hidden="true">
           <Sparkles size={54} />
@@ -426,6 +427,45 @@ export function PeopleStories({ data, locale }: Props) {
           <Profile key={person.id} person={person} locale={locale} />
         ))}
       </div>
+      <ArchiveDirectorGallery films={data.films} locale={locale} />
+      <section className="archive-people">
+        {!releaseV61 && <>
+        <h3>{l("Filmmakers in the 2026 archive", "Registi nell’archivio 2026", "Filmschaffende im Archiv 2026")[locale]}</h3>
+        <div className="editorial-grid">
+          {[
+            { id: "afternoon-call", asset: "portrait-cellerino", name: "Maddalena Cellerino", credit: "Vasyl Protsiuk" },
+            { id: "confessione", asset: "portrait-sorcinelli", name: "Nicola Sorcinelli", credit: "Alessandro Cantarini" },
+            { id: "majoneze", asset: "portrait-grandinetti", name: "Giulia Grandinetti", credit: "Arianna Del Grosso" },
+          ].map(({ id, asset, name, credit }) => {
+            const film = data.films.find((item) => item.id === id && item.edition === 2026 && visible(item));
+            if (!film) return null;
+            return <article className="archive-person" key={id}>
+              <ArchiveVisual asset={asset} alt={name} credit={credit} sizes="(max-width: 740px) 88vw, 31vw" />
+              <h4>{name}</h4>
+              <EditorialLink href={link(locale, "films", id)}>{film.title}</EditorialLink>
+            </article>;
+          })}
+        </div>
+        </>}
+        {data.awards.some((award) => award.id === "guests" && award.edition === 2026 && visible(award)) && (
+          <div className="archive-guests">
+            <h3>Special Guest Awards · 2026</h3>
+            <div className="editorial-grid">
+              {[
+                { asset: "portrait-serraiocco", name: "Sara Serraiocco", credit: "Dirk Vogel" },
+                { asset: "portrait-banno", name: "Antonio Bannò", credit: "Luca Carlino" },
+              ].map(({ asset, name, credit }) => (
+                <article className="archive-person" key={asset}>
+                  <ArchiveVisual asset={releaseV61 ? archiveMedia.portraits.find((portrait) => portrait.name === name)?.asset ?? asset : asset} alt={name} credit={credit} sizes="(max-width: 740px) 88vw, 31vw" />
+                  <h4><EditorialLink href={link(locale, "awards") + "#winners-2026"}>{name}</EditorialLink></h4>
+                  <TaxiDriversReading person={name} locale={locale} />
+                </article>
+              ))}
+            </div>
+          </div>
+        )}
+        <EditorialLink href={link(locale, "journal")}>{pages.journal[locale]}</EditorialLink>
+      </section>
       <EditorialLink href={link(locale, "media")}>
         {pages.media[locale]}
       </EditorialLink>
@@ -484,7 +524,7 @@ function ArchiveAsset({
   );
 }
 
-export function ArchiveFeature({ data, locale }: Props) {
+export function ArchiveFeature({ data, locale, intro }: Props & { intro?: ReactNode }) {
   const assets = (data.archiveMedia ?? []).filter(
     (asset) =>
       visible(asset) && asset.year === 2026 && asset.rights === "approved",
@@ -503,12 +543,12 @@ export function ArchiveFeature({ data, locale }: Props) {
   );
   return (
     <>
-      <div className="retrospective-intro">
-        <div className="archive-frame" aria-hidden="true">
-          <span>2026</span>
+      {intro ?? (
+        <div className="retrospective-intro">
+          <ArchiveTrailer locale={locale} />
+          <p>{x.archiveIntro[locale]}</p>
         </div>
-        <p>{x.archiveIntro[locale]}</p>
-      </div>
+      )}
       <EditorialSection title={x.archiveMedia[locale]} id="visual-archive">
         <div className="editorial-grid archive-links">
           {highlights.map(({ kind, href, Icon }) => (
@@ -531,7 +571,7 @@ export function ArchiveFeature({ data, locale }: Props) {
             ))}
           </div>
         )}
-        {missing.length > 0 && (
+        {!releaseV61 && missing.length > 0 && (
           <details className="archive-pending">
             <summary>
               {
@@ -556,6 +596,7 @@ export function ArchiveFeature({ data, locale }: Props) {
 }
 
 export function HomeFeatures({ data, locale }: Props) {
+  const v6 = cinematicExperience();
   const cards = [
     {
       title: x.talks,
@@ -600,13 +641,11 @@ export function HomeFeatures({ data, locale }: Props) {
       </div>
       <SocialProgramme locale={locale} />
       <section className="archive-promo">
-        <div className="archive-frame" aria-hidden="true">
-          <span>2026</span>
-        </div>
+        <ArchiveTrailer locale={locale} />
         <div>
           <h2>{x.archiveTitle[locale]}</h2>
           <p>{x.archiveIntro[locale]}</p>
-          <EditorialLink href={link(locale, "archive") + "#visual-archive"}>
+          <EditorialLink href={link(locale, "archive") + (v6 ? "" : "#visual-archive")}>
             {x.archiveMedia[locale]}
           </EditorialLink>
         </div>

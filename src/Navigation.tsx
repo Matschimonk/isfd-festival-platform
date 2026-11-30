@@ -19,6 +19,7 @@ const primary: NavItem[] = [
     page: "films",
   },
   { label: pages.programme, page: "programme" },
+  { label: pages.awards, page: "awards" },
   {
     label: l("People & Stories", "Persone e storie", "Menschen & Geschichten"),
     page: "academy",

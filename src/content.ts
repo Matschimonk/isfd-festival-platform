@@ -163,6 +163,7 @@ export interface JournalStory extends RecordBase {
   hero?: EditorialImage;
   body: LocalizedContent[];
   pullQuote?: LocalizedContent;
+  pullQuoteSource?: string;
   filmId?: string;
   eventId?: string;
   reading?: {

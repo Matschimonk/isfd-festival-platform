@@ -4,6 +4,8 @@ import { l, visible, type Festival, type Locale } from "./content";
 import { link } from "./routes";
 import { ui } from "./copy";
 import { FilmCard } from "./Experience";
+import { releaseV61 } from "./release-mode";
+import { festivalTrailerId, festivalTrailerUrl } from "./festival-trailer";
 
 const copy = {
   preview: l(
@@ -152,7 +154,7 @@ const copy = {
 };
 
 export function PreviewMark({ locale }: { locale: Locale }) {
-  return <div className="v3-preview-mark">{copy.preview[locale]}</div>;
+  return releaseV61 ? null : <div className="v3-preview-mark">{copy.preview[locale]}</div>;
 }
 
 const trailerUrl = "https://www.youtube.com/watch?v=kCt7OSTjVGY";
@@ -171,8 +173,8 @@ export function Trailer({ locale }: { locale: Locale }) {
               frame?.focus();
             }}
             title={copy.trailer[locale]}
-            src="https://www.youtube-nocookie.com/embed/kCt7OSTjVGY?autoplay=1"
-            allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+            src={releaseV61 ? `https://www.youtube-nocookie.com/embed/${festivalTrailerId}?autoplay=0` : "https://www.youtube-nocookie.com/embed/kCt7OSTjVGY?autoplay=1"}
+            allow={releaseV61 ? "encrypted-media; picture-in-picture; fullscreen" : "autoplay; encrypted-media; picture-in-picture; fullscreen"}
             allowFullScreen
             referrerPolicy="strict-origin-when-cross-origin"
           />
@@ -196,7 +198,7 @@ export function Trailer({ locale }: { locale: Locale }) {
       <div className="v3-trailer-copy">
         <h2 id="trailer-title">{copy.trailer[locale]}</h2>
         <p>{(loaded ? copy.trailerFallback : copy.privacyTrailer)[locale]}</p>
-        <a className="editorial-link" href={trailerUrl}>
+        <a className="editorial-link" href={releaseV61 ? festivalTrailerUrl : trailerUrl}>
           {copy.youtube[locale]} <ArrowUpRight size={16} />
         </a>
       </div>
@@ -280,6 +282,10 @@ export interface NewsletterAdapter {
 
 export function NewsletterPreview({ locale }: { locale: Locale }) {
   const [submitted, setSubmitted] = useState(false);
+  if (releaseV61) {
+    const unavailable = l("Newsletter sign-up is currently unavailable.", "L’iscrizione alla newsletter non è al momento disponibile.", "Die Anmeldung zum Newsletter ist derzeit nicht verfügbar.");
+    return <p>{unavailable[locale]}</p>;
+  }
   function validate(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     event.currentTarget.reset();
@@ -376,7 +382,7 @@ export function TicketsPreview({ locale }: { locale: Locale }) {
           </article>
         ))}
       </div>
-      <section className="v3-chapter-card" id="ticket-demo">
+      {!releaseV61 && <section className="v3-chapter-card" id="ticket-demo">
         <h2>{copy.ticketDemo[locale]}</h2>
         <p>{copy.demoNote[locale]}</p>
         {!qr && (
@@ -403,7 +409,7 @@ export function TicketsPreview({ locale }: { locale: Locale }) {
         <a className="editorial-link" href={destination}>
           {copy.ticketDemo[locale]}
         </a>
-      </section>
+      </section>}
     </div>
   );
 }

@@ -12,6 +12,11 @@ import "./experience-v2.css";
 import "./director-preview.css";
 import "./programme-timetable.css";
 import "./editorial-cinema.css";
+import "./experience-v5.css";
+import "./v6-motion.css";
+import "./awards.css";
+import { releaseV61, v6Development } from "./release-mode";
+import { activateV6 } from "./v6-motion";
 
 function savedLocale() {
   try {
@@ -60,6 +65,23 @@ async function start() {
     localStorage.setItem("festival-locale", locale);
   } catch {
     // The current language remains available through the URL.
+  }
+  if (releaseV61) {
+    activateV6();
+  } else if (v6Development) {
+    const requested = params.get("v6");
+    let enabled = requested === "1" || requested === "fade";
+    try {
+      if (requested === "off") {
+        sessionStorage.removeItem("isfd-local-v6-mode");
+        sessionStorage.removeItem("isfd-local-v6-cut");
+      } else {
+        enabled ||= Boolean(sessionStorage.getItem("isfd-local-v6-mode"));
+      }
+    } catch {
+      // An explicit comparison URL still works without storage.
+    }
+    if (enabled) activateV6();
   }
   const element = <App data={data} route={route} locale={locale} />;
   if (!missing && root.hasChildNodes()) {

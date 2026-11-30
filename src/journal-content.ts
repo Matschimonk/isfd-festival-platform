@@ -1,3 +1,4 @@
+import { releaseV61 } from "./release-mode";
 import { l, type JournalStory } from "./content";
 
 export const journalCategories = {
@@ -9,9 +10,9 @@ export const journalCategories = {
 
 export const journalCopy = {
   metaTitle: l(
-    "Journal · Italian short cinema",
-    "Magazine · Cinema breve italiano",
-    "Journal · Italienischer Kurzfilm",
+    "RIVISTA · Italian short cinema",
+    "RIVISTA · Cinema breve italiano",
+    "RIVISTA · Italienischer Kurzfilm",
   ),
   intro: l(
     "Notes on short cinema, the people who make it and the city that brings us together.",
@@ -58,7 +59,18 @@ const demo = {
   author: journalCopy.author,
 } as const;
 
-export const journal: JournalStory[] = [
+// The old study URLs continue to provide the existing archive landing in the release.
+const archiveRoute = (id: string, filmId: string, category: JournalStory["category"]): JournalStory => ({
+  id, filmId, category, demo: true, status: "published", date: "2026-06-04",
+  title: l("RIVISTA", "RIVISTA", "RIVISTA"), subtitle: l("", "", ""), author: l("ISFD", "ISFD", "ISFD"), body: [],
+});
+
+export const journal: JournalStory[] = releaseV61 ? [
+  archiveRoute("after-the-lights", "bellissima", "festival"),
+  archiveRoute("before-the-first-question", "ciao-varsavia", "interviews"),
+  archiveRoute("what-the-cut-leaves-out", "playing-god", "backstage"),
+  archiveRoute("short-is-a-form", "majoneze", "perspectives"),
+] : [
   {
     ...demo,
     id: "after-the-lights",

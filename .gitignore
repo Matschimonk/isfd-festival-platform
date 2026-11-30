@@ -2,3 +2,9 @@ node_modules/
 dist/
 work/
 /.prerender/
+
+/source-assets/
+.DS_Store
+
+# Local review materials contain uncleared media previews.
+/docs/review/experience-v5/

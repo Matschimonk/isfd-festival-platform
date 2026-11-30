@@ -1,0 +1,41 @@
+.awards-page { display: grid; gap: clamp(3rem, 7vw, 6rem); }
+.awards-page h2 { margin-block: 0 1.25rem; }
+.awards-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: clamp(1.25rem, 4vw, 4rem);
+  align-items: center;
+  padding: clamp(1.4rem, 5vw, 4rem);
+  border-radius: 24px;
+  color: #f7f7f8;
+  background: #111115;
+}
+.awards-hero .eyebrow { color: #ff8a80; }
+.awards-hero h2 { font-size: clamp(2.5rem, 6vw, 5rem); }
+.awards-hero figure, .awards-grid figure { margin: 0; }
+.awards-hero img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.awards-hero > div > p:not(.eyebrow) { color: inherit; }
+.awards-hero figcaption, .awards-hero > div > p.awards-credit { font-size: .9rem; color: #d0d0d6; }
+.awards-hero figcaption { padding-top: .65rem; }
+.awards-juries, .awards-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2rem); }
+.awards-grid { padding: 0; list-style: none; margin-block: 0 2rem; }
+.awards-grid > li { border-radius: 18px; padding: 1rem; border: 1px solid var(--v3-border); }
+.awards-grid > li h3 { margin: 1rem 0 .25rem; }
+.awards-grid > li p { margin: .35rem 0 .65rem; }
+.awards-grid .archive-visual img { aspect-ratio: 16 / 9; width: 100%; height: auto; object-fit: cover; }
+.awards-recognitions { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.awards-recognitions .archive-visual img { aspect-ratio: 4 / 3; object-position: center 30%; }
+.awards-jury-list { display: grid; gap: .65rem; }
+.awards-jury-list dt { font-weight: 700; }
+.awards-jury-list dd { margin: 0; color: var(--muted); }
+.awards-links { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
+.archive-director-gallery .archive-visual img { aspect-ratio: 4 / 3; width: 100%; height: auto; object-fit: cover; object-position: center 30%; }
+.archive-directors { margin-block: 2rem; }
+.v6-related .archive-visual img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+@media (max-width: 700px) {
+  .awards-hero, .awards-grid, .awards-juries { grid-template-columns: minmax(0, 1fr); }
+}
+.awards-roster { padding-inline-start: 1.25rem; }
+.award-winner { display: flex; flex-wrap: wrap; align-items: start; gap: .85rem; margin-block: .7rem; }
+.award-winner .archive-visual { flex: 0 0 8rem; }
+.award-winner .archive-visual img { aspect-ratio: 4 / 3; object-position: center 30%; }

@@ -109,7 +109,7 @@ const blocks = [
     },
     film(
       "cane-gatto",
-      "Un cane miagola un gatto abbaia",
+      "Un cane miagola, un gatto abbaia",
       ["Alessandro Prato"],
       18,
     ),
@@ -253,11 +253,13 @@ const festival: Festival = {
       id: "actress",
       title: l("Best Actress", "Migliore attrice", "Beste Darstellerin"),
       recipient: "Carlotta Gamba",
+      filmId: "ciao-varsavia",
     },
     {
       id: "actor",
       title: l("Best Actor", "Miglior attore", "Bester Darsteller"),
       recipient: "Giovanni Crozza Signoris",
+      filmId: "cane-gatto",
     },
     {
       id: "audience",

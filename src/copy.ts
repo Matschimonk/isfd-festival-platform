@@ -10,11 +10,12 @@ export const pages = {
     "Akademie und Gespräche",
   ),
   media: l("Media Hub", "Multimedia", "Mediathek"),
-  journal: l("Journal", "Magazine", "Journal"),
+  journal: l("RIVISTA", "RIVISTA", "RIVISTA"),
   venues: l("Venues", "Sedi", "Spielorte"),
   tickets: l("Tickets", "Biglietti", "Tickets"),
   festival: l("Festival", "Festival", "Festival"),
   archive: l("Archive", "Archivio", "Archiv"),
+  awards: l("Awards", "Premi", "Preise"),
   partners: l(
     "Partners & Sponsors",
     "Partner e sponsor",

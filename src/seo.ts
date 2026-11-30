@@ -24,6 +24,11 @@ const artworkAlt = l(
 );
 const publisher = { "@id": origin + "/#festival-organisation" };
 const descriptions = {
+  awards: l(
+    "The TaxiDrivers Cameraman trophy, jury and 2026 award winners of Italy Short Film Days Berlin.",
+    "La statuetta Cameraman di TaxiDrivers, la giuria e i premi di Italy Short Film Days Berlin 2026.",
+    "Die TaxiDrivers-Kameramann-Trophäe, die Jury und die Preisträger der Italy Short Film Days Berlin 2026.",
+  ),
   journal: journalCopy.intro,
   partners: pages.partners,
   contact: pages.contact,
@@ -109,8 +114,10 @@ export function pageMetadata(
     title = `${venue.name} · ${t(pages.venues)}`;
     description = `${venue.name} · ${t(ui.city)} · ${t(pages.archive)} ${venue.edition}`;
   } else if (story) {
-    title = t(story.title);
-    description = t(story.subtitle);
+    if (!story.demo) {
+      title = t(story.title);
+      description = t(story.subtitle);
+    }
   } else if (article) {
     title = t(article.title);
     description = t(article.summary);
