@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { isHistoryTraversal } from "./discovery-scroll";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Maximize2, Play } from "lucide-react";
 import { l, visible, type EditorialImage, type Festival, type Film, type Locale } from "./content";
 import { ui } from "./copy";
@@ -52,7 +53,7 @@ const copy = {
     "Zum vollständigen Filmarchiv",
   ),
   archiveTitle: l("Explore the 2026 selection", "Esplora la selezione 2026", "Die Filmauswahl 2026 entdecken"),
-  archiveIntro: l("A look back at the films that shaped our inaugural edition.", "Uno sguardo ai film che hanno segnato la prima edizione.", "Ein Rückblick auf die Filme, die unsere erste Festivalausgabe geprägt haben."),
+  archiveIntro: l("A look back at the films that shaped our inaugural edition", "Uno sguardo ai film che hanno segnato la prima edizione", "Ein Rückblick auf die Filme, die unsere erste Festivalausgabe geprägt haben"),
   fullArchive: l("Explore the 2026 archive", "Esplora l’archivio 2026", "Das Archiv 2026 entdecken"),
   previous: l("Previous films", "Film precedenti", "Vorherige Filme"),
   next: l("Next films", "Film successivi", "Weitere Filme"),
@@ -291,7 +292,7 @@ export function FilmDiscovery({
   }, [cinematicPilot, films.length]);
 
   useEffect(() => {
-    if (variant && location.hash === "#film-discovery") {
+    if (variant && location.hash === "#film-discovery" && !isHistoryTraversal()) {
       document.getElementById("film-discovery")?.scrollIntoView({ behavior: "instant" });
     }
   }, [variant]);
@@ -345,6 +346,7 @@ export function FilmDiscovery({
         ref={track}
         id={id}
         className="cinema-rail-track"
+        data-discovery-rail={filmsPage ? "archive-films" : "selected-films"}
         data-film-card-variant={experiment ?? undefined}
         aria-labelledby={`${id}-title`}
         aria-description={copy.keyboard[locale]}

@@ -15,9 +15,9 @@ export const journalCopy = {
     "RIVISTA · Italienischer Kurzfilm",
   ),
   intro: l(
-    "Notes on short cinema, the people who make it and the city that brings us together.",
-    "Appunti sul cinema breve, su chi lo fa e sulla città che ci fa incontrare.",
-    "Notizen zum Kurzfilm, zu den Menschen dahinter und zu der Stadt, die uns zusammenbringt.",
+    "Notes on short cinema, the people who make it and the city that brings us together",
+    "Appunti sul cinema breve, su chi lo fa e sulla città che ci fa incontrare",
+    "Notizen zum Kurzfilm, zu den Menschen dahinter und zu der Stadt, die uns zusammenbringt",
   ),
   demo: l("Editorial demo", "Prototipo editoriale", "Redaktionelle Vorschau"),
   demoNote: l(

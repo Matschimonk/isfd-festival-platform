@@ -8,6 +8,7 @@ import { link } from "./routes";
 import { cinematicExperience } from "./release-mode";
 import { archiveEditorialDraft } from "./ArchiveEditorialReview";
 import { playingGodTrailer } from "./TaxiDriversReading";
+import { useTouchPreview } from "./card-preview";
 import "./cinematic-film-cards.css";
 
 export type FilmCardVariant = "current" | "overlay" | "expanded";
@@ -174,6 +175,23 @@ export function CinematicFilmCard(props: CardProps) {
   const [opener, setOpener] = useState<HTMLButtonElement | null>(null);
   const [dismissed, setDismissed] = useState(false);
   const [hovering, setHovering] = useState(false);
+  const [touchExpanded, setTouchExpanded] = useState(false);
+  const [touchSource, setTouchSource] = useState<string>();
+  const touch = useTouchPreview(card, {
+    enabled: !opener,
+    automatic: film.discoveryPreview?.rights === "approved" && image?.rights === "approved" &&
+      film.discoveryPreview.src.startsWith("/") && !film.discoveryPreview.src.startsWith("//"),
+    start: () => {
+      const source = image?.rights === "approved" ? approvedPreview(film.discoveryPreview) : undefined;
+      setTouchSource(source);
+      setTouchExpanded(true);
+      return true;
+    },
+    stop: () => {
+      setTouchSource(undefined);
+      setTouchExpanded(false);
+    },
+  });
 
   const collapse = useCallback(() => {
     window.clearTimeout(openTimer.current);
@@ -300,8 +318,9 @@ export function CinematicFilmCard(props: CardProps) {
   }, [collapse, enterCard, hovering, position, preview, opener]);
 
   return (
-    <li ref={card} className="cinema-rail-item cinematic-card" data-film={film.id}
+    <li ref={card} className="cinema-rail-item cinematic-card" data-film={film.id} {...touch}
       data-expanded={position ? "" : undefined} data-dismissed={dismissed ? "" : undefined}
+      data-touch-preview={touchExpanded ? "" : undefined}
       onPointerEnter={(event) => enterCard(event.pointerType)}
       onFocusCapture={(event) => { if (event.target.matches(":focus-visible")) enterCard("keyboard"); }}
       onBlurCapture={(event) => {
@@ -312,6 +331,7 @@ export function CinematicFilmCard(props: CardProps) {
         leaveCard(event.relatedTarget);
       }}
       onPointerLeave={(event) => {
+        if (event.pointerType === "touch") return;
         if (keyboardPreview.current && card.current?.contains(document.activeElement)) return;
         if (!(event.relatedTarget instanceof Node && floating.current?.contains(event.relatedTarget))) {
           suppressHover.current = false;
@@ -326,7 +346,7 @@ export function CinematicFilmCard(props: CardProps) {
         }
       }}>
       <div className="cinematic-card-image">
-        <FilmArtwork image={image} locale={locale} eager={props.eager} preview={variant === "overlay" ? preview : undefined} />
+        <FilmArtwork image={image} locale={locale} eager={props.eager} preview={touchSource ?? (variant === "overlay" ? preview : undefined)} />
         <button className="cinematic-card-trigger" type="button" aria-haspopup="dialog"
           aria-label={`${copy.preview[locale]} · ${film.title}`}
           onClick={(event) => {
@@ -347,7 +367,7 @@ export function CinematicFilmCard(props: CardProps) {
         </button>
         <div className="cinematic-card-copy">
           {cinematicExperience() ? (
-            <a className="cinematic-card-title v6-card-title" href={link(locale, "films", film.id)}
+            <a className="cinematic-card-title v6-card-title touch-preview-surface" href={link(locale, "films", film.id)}
               data-v6-film-link="">{film.title}</a>
           ) : <strong className="cinematic-card-title">{film.title}</strong>}
           <div className="cinematic-card-extra"><div><FilmInformation {...props} /></div></div>

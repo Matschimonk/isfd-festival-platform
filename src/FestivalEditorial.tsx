@@ -8,8 +8,8 @@ import { experience } from "./experience-content";
 export function FestivalLife({ locale }: { locale: Locale }) {
   return <section className="v8-festival-life" aria-labelledby="festival-life-title">
     <div className="v8-section-heading"><p className="eyebrow">ISFD · 2026</p>
-      <h2 id="festival-life-title">{l("Cinema brings us together.", "Il cinema ci unisce.", "Kino bringt uns zusammen.")[locale]}</h2>
-      <p>{l("Filmmakers and audiences at the first edition in Berlin.", "Cineasti e pubblico alla prima edizione di Berlino.", "Filmschaffende und Publikum bei der ersten Ausgabe in Berlin.")[locale]}</p>
+      <h2 id="festival-life-title">{l("Cinema brings us together", "Il cinema ci unisce", "Kino bringt uns zusammen")[locale]}</h2>
+      <p>{l("Filmmakers and audiences at the first edition in Berlin", "Cineasti e pubblico alla prima edizione di Berlino", "Filmschaffende und Publikum bei der ersten Ausgabe in Berlin")[locale]}</p>
     </div>
     <div className="v8-life-grid">
       <EditorialReveal><ReviewPhoto photo="encounter" locale={locale} />

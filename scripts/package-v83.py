@@ -12,7 +12,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://italyshortfilmdays2027.rawdrivers.org"
-V81_PACKAGE = "f47938e3e8c0fe25fe2ad22c816ac0546639030fee2bd2e7c12ea3eff095af8d"
+BASELINE_PACKAGES = {
+    "8.3.0": "f47938e3e8c0fe25fe2ad22c816ac0546639030fee2bd2e7c12ea3eff095af8d",
+    "8.4.0": "b5d28e04ee689d0059fdc4a181d095e22385f4f0bce92ecfff780fa4ab085b2f",
+}
 REMAP = {
     b"/__v8_photo_review/": b"/presentation-media/photos/",
     b"/__v8_media_review/": b"/presentation-media/cinema/",
@@ -30,14 +33,15 @@ def read_json(path):
     return json.loads(path.read_text())
 
 
-def package(baseline, output, release, extra_retired):
+def package(baseline, output, release, version, extra_retired):
     stamp = read_json(ROOT / ".prerender/build-info.json")
     commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     if not (stamp["codeSha"] == commit and stamp["sourceTreeClean"] and stamp["photoReview"]
             and stamp["mediaReview"] and stamp["origin"] == ORIGIN and stamp["indexPolicy"] == "preview"):
         raise ValueError("Build a clean release commit with both V8 media flags and preview indexing.")
-    if sha256((baseline / "candidate.tar.gz").read_bytes()) != V81_PACKAGE:
-        raise ValueError("Use the verified V8.1 deployment package as the media baseline.")
+    baseline_checksum = BASELINE_PACKAGES[version]
+    if sha256((baseline / "candidate.tar.gz").read_bytes()) != baseline_checksum:
+        raise ValueError(f"Use the verified baseline package for V{version}.")
     with tarfile.open(baseline / "candidate.tar.gz") as archive:
         before = json.load(archive.extractfile("release-manifest.json"))
         files = {
@@ -47,7 +51,7 @@ def package(baseline, output, release, extra_retired):
         }
     for path, content in files.items():
         if sha256(content) != before["files"][path]["sha256"]:
-            raise ValueError(f"V8.1 media hash differs for {path}")
+            raise ValueError(f"Baseline media hash differs for {path}")
     dist = ROOT / "dist"
     for path, digest in stamp["distHashes"].items():
         if not (HTML.fullmatch(path) or CLIENT.fullmatch(path) or path == "sitemap.xml"):
@@ -96,12 +100,12 @@ def package(baseline, output, release, extra_retired):
             raise ValueError(f"Retirement path is still in use or outside the release: {name}")
     manifest = {
         "release": release,
-        "version": "8.3.0",
+        "version": version,
         "codeSha": commit,
         "origin": ORIGIN,
         "documentRoot": before["documentRoot"],
         "baselineRelease": before["release"],
-        "baselinePackageSha256": V81_PACKAGE,
+        "baselinePackageSha256": baseline_checksum,
         "contentSnapshotSha256": stamp["contentSnapshotSha256"],
         "indexPolicy": stamp["indexPolicy"],
         "retiredFiles": retired,
@@ -133,6 +137,7 @@ if __name__ == "__main__":
     cli.add_argument("--baseline", type=Path, required=True)
     cli.add_argument("--output", type=Path, required=True)
     cli.add_argument("--release", required=True)
+    cli.add_argument("--version", choices=BASELINE_PACKAGES, default="8.3.0")
     cli.add_argument("--extra-retired", type=Path)
     args = cli.parse_args()
-    package(args.baseline, args.output, args.release, args.extra_retired)
+    package(args.baseline, args.output, args.release, args.version, args.extra_retired)

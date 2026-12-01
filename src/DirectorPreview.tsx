@@ -10,6 +10,7 @@ import { FilmCard } from "./Experience";
 import { releaseV61 } from "./release-mode";
 import { festivalTrailerId, festivalTrailerUrl } from "./festival-trailer";
 import { allowsVideoPreview, claimPlayback, releasePlayback } from "./video-playback";
+import { useTouchPreview } from "./card-preview";
 
 const copy = {
   preview: l(
@@ -39,9 +40,9 @@ const copy = {
     "Falls der Player hier nicht verfügbar ist, öffne den Trailer auf YouTube.",
   ),
   partners: l(
-    "Put short cinema in focus.",
-    "Metti a fuoco il cinema breve.",
-    "Kurzfilm im Fokus.",
+    "Put short cinema in focus",
+    "Metti a fuoco il cinema breve",
+    "Kurzfilm im Fokus",
   ),
   partnerIntro: l(
     "Connect Italian filmmakers with Berlin’s independent cinema audiences, schools and creative community.",
@@ -116,9 +117,9 @@ const copy = {
     "Ticket-Demo · keine Zahlung",
   ),
   ticketPitch: l(
-    "Find your way into the programme.",
-    "Trova il tuo posto nel programma.",
-    "Finde deinen Platz im Programm.",
+    "Find your way into the programme",
+    "Trova il tuo posto nel programma",
+    "Finde deinen Platz im Programm",
   ),
   ticketPending: l(
     "Proposed categories. Sales, prices and availability are unconfirmed.",
@@ -160,8 +161,9 @@ export function Trailer({ locale }: { locale: Locale }) {
 
   function activate(next: "preview" | "manual") {
     if (!stage.current || mode === next || mode === "manual" ||
-      !claimPlayback(stage.current, next, () => setMode(undefined))) return;
+      !claimPlayback(stage.current, next, () => setMode(undefined))) return false;
     setMode(next);
+    return true;
   }
 
   function stopPreview() {
@@ -169,6 +171,13 @@ export function Trailer({ locale }: { locale: Locale }) {
     if (stage.current) releasePlayback(stage.current);
     setMode(undefined);
   }
+
+  const touch = useTouchPreview(stage, {
+    enabled: mode !== "manual",
+    automatic: false,
+    start: () => activate("preview"),
+    stop: stopPreview,
+  });
 
   useEffect(() => {
     const node = stage.current;
@@ -191,11 +200,11 @@ export function Trailer({ locale }: { locale: Locale }) {
 
   return (
     <section className="v3-trailer" aria-labelledby="trailer-title" id="trailer-2026">
-      <div className="v3-trailer-frame v8-youtube-trailer" ref={stage} data-mode={mode}
+      <div className="v3-trailer-frame v8-youtube-trailer touch-preview-surface" ref={stage} data-mode={mode} {...touch}
         onPointerEnter={(event) => {
           if (event.pointerType === "mouse" && allowsVideoPreview()) activate("preview");
         }}
-        onPointerLeave={stopPreview}
+        onPointerLeave={(event) => { if (event.pointerType === "mouse") stopPreview(); }}
         onFocusCapture={(event) => {
           if (event.target.matches(":focus-visible") && allowsVideoPreview(false)) activate("preview");
         }}

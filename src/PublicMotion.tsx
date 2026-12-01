@@ -20,8 +20,8 @@ export function EditorialReveal({ children, className = "" }: { children: ReactN
 export function PhotoReveal({ children }: { children: ReactNode }) {
   return <EditorialReveal className="v8-photo-reveal">{children}</EditorialReveal>;
 }
-export function HeadlineReveal({ text }: { text: string }) {
-  return <h1 className="v8-headline">{text.split(/(?<=\.)\s+/).map((line, index) =>
+export function HeadlineReveal({ lines, label }: { lines: readonly string[]; label: string }) {
+  return <h1 className="v8-headline" aria-label={label}>{lines.map((line, index) =>
     <span key={line} style={{ "--motion-index": index } as CSSProperties}>{line}</span>)}</h1>;
 }
 export function SilverCard({ href, index, children }: { href: string; index: number; children: ReactNode }) {

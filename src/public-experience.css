@@ -28,6 +28,8 @@
 .v8-headline { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: clamp(4.5rem, 9.4vw, 10rem); line-height: .91; letter-spacing: -.025em; text-transform: uppercase; margin: 26px 0; max-width: 100%; text-shadow: 0 2px 28px #0005; }
 .v8-headline span { display: block; }
 .v8-date { color: #e6e7e9; font-size: .95rem; }
+.v8-date strong { display: block; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; }
+.archive-display-intro { white-space: pre-line; }
 .v8-video-bar { position: absolute; z-index: 3; bottom: 22px; left: clamp(24px, 5vw, 96px); right: 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: .8rem; color: #eff0f2; }
 .v8-video-controls { display: flex; gap: 6px; }
 .v8-video-controls button { min-height: 44px; min-width: 44px; padding: 10px 12px; display: flex; align-items: center; gap: 8px; border: 1px solid #ffffff70; border-radius: 50px; background: #15171cbf; color: white; cursor: pointer; }
@@ -600,7 +602,6 @@
   margin-block: .08em .13em;
   padding-right: .065em;
 }
-.v8-rivista-masthead h1 span { color: #ad625a; }
 .v8-rivista-masthead > p:last-child { font: italic 400 clamp(1.1rem, 2.1vw, 1.65rem)/1.35 var(--rivista-serif); max-width: 58ch; margin: 0 auto; }
 .v8-full-magazine .rivista-nav { justify-content: center; gap: .15rem clamp(.7rem, 4vw, 3rem); margin-bottom: clamp(24px, 5vw, 58px); }
 .v8-full-magazine .rivista-nav a { color: #19191b; text-decoration-color: #ab6a64; text-underline-offset: .25em; }

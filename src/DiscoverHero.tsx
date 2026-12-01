@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Pause, Play, Volume2, VolumeX, Maximize, RotateCcw } from "lucide-react";
 import { l, type Film, type Locale } from "./content";
-import { ui, pages, taxiDriversAward } from "./copy";
+import { heroHeadline, ui, pages, taxiDriversAward } from "./copy";
 import { experience } from "./experience-content";
 import { link } from "./routes";
 import { festivalTrailerUrl } from "./festival-trailer";
@@ -175,9 +175,12 @@ export function DiscoverHero({ locale, awardFilm }: { locale: Locale; awardFilm?
       </a>}
       <div className="v8-hero-shade" />
       <div className="v8-hero-text" id="v8-video-details">
-        <p className="v8-kicker">ITALY SHORT FILM DAYS BERLIN · 2027</p>
-        <HeadlineReveal text={ui.headline[locale]} />
-        <p className="v8-date">{ui.exact[locale]}</p>
+        <p className="v8-kicker">ITALY SHORT FILM DAYS BERLIN</p>
+        <HeadlineReveal lines={heroHeadline[locale]} label={ui.headline[locale]} />
+        <p className="v8-date">
+          <strong>{ui.date[locale].replace(/\s+–\s+/g, "–")}</strong>
+          <span>{ui.heroDateStatus[locale]}</span>
+        </p>
       </div>
       <div className="v8-video-bar">
         <span className="v8-video-credit">{labels.credit[locale]}{failed && <span role="status"> · {labels.unavailable[locale]}</span>}</span>

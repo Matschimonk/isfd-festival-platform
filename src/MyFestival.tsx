@@ -35,7 +35,7 @@ const copy = {
   allGenres: l("All genres", "Tutti i generi", "Alle Genres"),
   venueFilter: l("Venue filter pending", "Filtro sedi in attesa", "Spielortfilter folgt"),
   genreFilter: l("Genre filter pending", "Filtro generi in attesa", "Genrefilter folgt"),
-  title: l("Your festival. Your selection.", "Il tuo festival. La tua selezione.", "Dein Festival. Deine Auswahl."),
+  title: l("Your festival\nYour selection", "Il tuo festival\nLa tua selezione", "Dein Festival\nDeine Auswahl"),
   back: l("Return to Programme", "Torna al Programma", "Zurück zum Programm"),
   calendar: l("Calendar", "Calendario", "Kalender"),
   list: l("List", "Elenco", "Liste"),
@@ -73,6 +73,7 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
   const [genre, setGenre] = useState<FilmGenre | "">("");
   const [confirmClear, setConfirmClear] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
+  const dayTrack = useRef<HTMLDivElement>(null);
   const source = plannedEvents(data).sort(comparePlannerEvents);
   const venueFor = (event: typeof source[number]) => isConfirmedEvent(event) ? data.venues.find(venue => visible(venue) && venue.source && venue.edition === event.edition && venue.id === event.venueId) : undefined;
   const filmsFor = (event: typeof source[number]) => isConfirmedEvent(event) ? data.films.filter(film => visible(film) && film.edition === event.edition && event.filmIds?.includes(film.id)) : [];
@@ -96,6 +97,18 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
     sync(); window.addEventListener("hashchange", sync);
     return () => window.removeEventListener("hashchange", sync);
   }, []);
+  useEffect(() => {
+    const track = dayTrack.current;
+    const button = track?.querySelector('button[aria-pressed="true"]');
+    if (!track || !button || track.scrollWidth <= track.clientWidth) return;
+    const trackBounds = track.getBoundingClientRect();
+    const bounds = button.getBoundingClientRect();
+    if (bounds.left >= trackBounds.left && bounds.right <= trackBounds.right) return;
+    track.scrollBy({
+      left: bounds.left - trackBounds.left - 4,
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+    });
+  }, [day, view]);
   function changeView(next: typeof view, nextDay = day) {
     setView(next); setDay(nextDay);
     const url = new URL(location.href);
@@ -126,7 +139,7 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
       </div>
       <p>{ui.outline[locale]}</p>
     </div>
-    {view === "day" && <div className="planner-days" role="group" aria-label={copy.day[locale]}>
+    {view === "day" && <div className="planner-days" role="group" aria-label={copy.day[locale]} ref={dayTrack}>
       {festivalDays.map(({ index, date }) => <button key={index} type="button" aria-pressed={day === index} onClick={() => changeView("day", index)}>{festivalDayLabel(date, locale)}</button>)}
     </div>}
     <div className="unified-filters timetable-interactive">

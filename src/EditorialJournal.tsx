@@ -199,7 +199,7 @@ export function JournalLanding({ data, locale }: { data: Festival; locale: Local
     <section className="rivista-landing v8-full-magazine" aria-label={pages.journal[locale]}>
       <header className="v8-rivista-masthead">
         <p className="eyebrow">{context[locale]}</p>
-        <h1>RIVISTA<span aria-hidden="true">.</span></h1>
+        <h1>RIVISTA</h1>
         <p>{copy.intro[locale]}</p>
       </header>
       <nav className="rivista-nav" aria-label={pages.journal[locale]}>
@@ -222,7 +222,7 @@ export function JournalLanding({ data, locale }: { data: Festival; locale: Local
             <a className="editorial-link" href={link(locale, "media", press.id)}>{copy.read[locale]} <ArrowUpRight size={16} aria-hidden="true" /></a>
           </EditorialReveal>
         </article>}
-      <FloatingStatement text={l("Cinema, people, ideas.", "Cinema, persone, idee.", "Kino, Menschen, Ideen.")[locale]} />
+      <FloatingStatement text={l("Cinema, people, ideas", "Cinema, persone, idee", "Kino, Menschen, Ideen")[locale]} />
       <div className="v8-rivista-spread">
         {sections.map((section) => {
           const matching = stories.filter((story) => story.id !== feature?.id && section.categories.some((category) => category === story.category));
@@ -245,7 +245,7 @@ export function JournalLanding({ data, locale }: { data: Festival; locale: Local
       </div>
       {editorials.length > 0 && <section id="rivista-editorials" className="v8-rivista-index">
         <h2>{l("Editorials & related reading", "Editoriali e letture correlate", "Editorials und verwandte Beiträge")[locale]}</h2>
-        <div>
+        <div className="rivista-reading-track">
           {editorials.map((article) => <EditorialReveal key={article.id}>
             <article>
               <p className="eyebrow">{article.kind === "editorial" ? l("Editorial", "Editoriale", "Editorial")[locale] : l("From the media hub", "Dalla rassegna stampa", "Aus dem Medienarchiv")[locale]}</p>

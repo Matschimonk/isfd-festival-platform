@@ -11,7 +11,7 @@ main[data-section="my-festival"] .page-body > h1 {
 .my-festival-heading > div { min-width: 0; }
 .my-festival-heading h2 {
   font: 400 clamp(1.65rem, 3vw, 2.65rem)/1.15 Baskerville, Georgia, serif;
-  margin: 0; overflow-wrap: anywhere;
+  margin: 0; overflow-wrap: anywhere; white-space: pre-line;
 }
 .my-festival-heading p[role="status"] {
   display: inline-flex; margin: 10px 0 0; padding: 4px 10px;

@@ -35,7 +35,8 @@ import { ArchiveDirectorGallery, ArchiveFilmVisual, ArchiveVisual, hasArchiveFil
 import archiveMedia from "./archive-media.json";
 import { EditorialPicture } from "./EditorialPicture";
 import { cinematicReview, DocumentaryExcerpt } from "./CinematicMedia";
-import { allowsVideoPreview, releasePlayback, resetVideo, startVideo } from "./video-playback";
+import { useTouchPreview } from "./card-preview";
+import { allowsVideoPreview, canStartVideoPreview, releasePlayback, resetVideo, startVideo } from "./video-playback";
 import { ArchiveTrailer } from "./ArchiveTrailer";
 import { link } from "./routes";
 import { clearedTrailer } from "./FilmDiscovery";
@@ -118,6 +119,7 @@ const closePreview = l(
 
 export function FilmCard({ film, locale, catalogue = false }: { film: Film; locale: Locale; catalogue?: boolean }) {
   const id = useId();
+  const tile = useRef<HTMLElement>(null);
   const [previewMode, setPreviewMode] = useState<"preview" | "manual">();
   const previewVideo = useRef<HTMLVideoElement>(null);
   useEffect(() => {
@@ -125,7 +127,10 @@ export function FilmCard({ film, locale, catalogue = false }: { film: Film; loca
     if (!node || !previewMode) return;
     node.muted = previewMode === "preview";
     void startVideo(node, previewMode).catch(() => {});
-    return () => releasePlayback(node);
+    return () => {
+      node.pause();
+      releasePlayback(node);
+    };
   }, [previewMode]);
   const poster =
     film.discoveryPoster?.rights === "approved"
@@ -133,16 +138,26 @@ export function FilmCard({ film, locale, catalogue = false }: { film: Film; loca
       : undefined;
   const trailer = catalogue ? clearedTrailer(film) : undefined;
   const preview =
-    film.discoveryPreview?.rights === "approved"
+    film.discoveryPreview?.rights === "approved" && film.discoveryPreview.credit.trim()
       ? film.discoveryPreview
       : undefined;
+  const touch = useTouchPreview(tile, {
+    enabled: Boolean(preview),
+    automatic: Boolean(preview?.src.startsWith("/") && !preview.src.startsWith("//")),
+    start: () => {
+      if (!tile.current || previewMode === "manual" || !canStartVideoPreview(previewVideo.current ?? tile.current)) return false;
+      setPreviewMode("preview");
+      return true;
+    },
+    stop: () => setPreviewMode(mode => mode === "preview" ? undefined : mode),
+  });
   return (
-    <article className="film-tile" data-frame={film.id.length % 4}
+    <article className="film-tile" data-frame={film.id.length % 4} ref={tile} {...touch}
       onPointerEnter={(event) => {
         if (preview && !previewMode && event.pointerType === "mouse" && allowsVideoPreview()) setPreviewMode("preview");
       }}
-      onPointerLeave={() => {
-        if (previewMode === "preview") {
+      onPointerLeave={(event) => {
+        if (event.pointerType === "mouse" && previewMode === "preview") {
           if (previewVideo.current) resetVideo(previewVideo.current);
           setPreviewMode(undefined);
         }
@@ -153,7 +168,7 @@ export function FilmCard({ film, locale, catalogue = false }: { film: Film; loca
       onBlurCapture={(event) => {
         if (previewMode === "preview" && !event.currentTarget.contains(event.relatedTarget)) setPreviewMode(undefined);
       }}>
-      <a className="film-card-link" href={link(locale, "films", film.id)}>
+      <a className={preview ? "film-card-link touch-preview-surface" : "film-card-link"} href={link(locale, "films", film.id)}>
         <div className={poster || hasArchiveFilmVisual(film) ? "film-visual" : "film-visual film-visual-text"}>
           {poster ? (
             <EditorialPicture
@@ -281,7 +296,7 @@ export function SocialProgramme({ locale }: { locale: Locale }) {
     <section className="editorial-section" id="social" aria-labelledby="social-title">
       <h2 id="social-title">{x.social[locale]}</h2>
       <DocumentaryExcerpt clip="gathering" locale={locale} />
-      <div className="editorial-grid v8-social-grid">
+      <div className="editorial-grid v8-social-grid" data-discovery-rail="festival-experience">
         {socialHighlights.map(({ id, day, title, description }) => {
           const date = festivalDayDate(day);
           return (
@@ -594,7 +609,7 @@ export function ArchiveFeature({ data, locale, intro }: Props & { intro?: ReactN
       {intro ?? (
         <div className="retrospective-intro">
           <ArchiveTrailer locale={locale} />
-          <p>{x.archiveIntro[locale]}</p>
+          <p className="archive-display-intro">{x.archiveIntro[locale]}</p>
         </div>
       )}
       <EditorialSection title={x.archiveMedia[locale]} id="visual-archive">
@@ -693,7 +708,7 @@ export function HomeFestivalFootage({ locale }: { locale: Locale }) {
     {cinematicReview ? <DocumentaryExcerpt clip="discussion" locale={locale} /> : <ArchiveTrailer locale={locale} />}
     <div>
       <h2>{l("Beyond the Screen", "Oltre lo schermo", "Jenseits der Leinwand")[locale]}</h2>
-      <p>{x.archiveIntro[locale]}</p>
+      <p className="archive-display-intro">{x.archiveIntro[locale]}</p>
       <EditorialLink href={link(locale, "archive")}>{x.archiveMedia[locale]}</EditorialLink>
     </div>
   </section>;

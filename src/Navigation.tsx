@@ -101,6 +101,7 @@ export function Header({
   const [sound, setSound] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
+  const openedByPointer = useRef(false);
   const audio = useRef<AudioContext | null>(null);
   const hash = useSyncExternalStore(subscribeToHash, () => location.hash, () => "");
   const activeSection = !missing && !id && menuGroups.some(({ items }) =>
@@ -125,13 +126,33 @@ export function Header({
   }
   useEffect(() => {
     if (!open) return;
-    panel.current?.querySelector("a")?.focus();
+    const node = panel.current;
+    if (!node) return;
+    if (!openedByPointer.current) node.querySelector("a")?.focus({ preventScroll: true });
+    const viewport = window.visualViewport;
+    function fitPanel() {
+      if (!node) return;
+      const top = node.getBoundingClientRect().top - (viewport?.offsetTop ?? 0);
+      node.style.setProperty("--silver-available-height", `${Math.max(0, (viewport?.height ?? window.innerHeight) - top)}px`);
+    }
+    fitPanel();
+    const headerSize = new ResizeObserver(fitPanel);
+    if (node.parentElement) headerSize.observe(node.parentElement);
+    window.addEventListener("resize", fitPanel);
+    viewport?.addEventListener("resize", fitPanel);
+    viewport?.addEventListener("scroll", fitPanel);
     function outside(event: PointerEvent) {
       if (event.target instanceof Node &&
           !panel.current?.contains(event.target) && !toggle.current?.contains(event.target)) setOpen(false);
     }
     document.addEventListener("pointerdown", outside);
-    return () => document.removeEventListener("pointerdown", outside);
+    return () => {
+      headerSize.disconnect();
+      window.removeEventListener("resize", fitPanel);
+      viewport?.removeEventListener("resize", fitPanel);
+      viewport?.removeEventListener("scroll", fitPanel);
+      document.removeEventListener("pointerdown", outside);
+    };
   }, [open]);
   function nav(items: NavItem[]) {
     return items.map(({ page: target, label, anchor }) => (
@@ -175,7 +196,10 @@ export function Header({
             type="button"
             aria-expanded={open}
             aria-controls="festival-menu"
-            onClick={() => changeMenu(!open)}
+            onClick={(event) => {
+              openedByPointer.current = event.detail > 0 && matchMedia("(hover: none) and (pointer: coarse)").matches;
+              changeMenu(!open);
+            }}
             aria-label={ui.menu[locale]}
           >
             {open ? (
@@ -206,11 +230,11 @@ export function Header({
           <nav id="main-nav" aria-label={ui.nav[locale]}>{nav(primary)}</nav>
         </div>
         <div className="silver-menu" id="festival-menu" ref={panel} role="navigation"
-          aria-label={menuLabel[locale]} hidden={!open} onBlur={(event) => {
+          aria-label={menuLabel[locale]} data-open={open} inert={!open} onBlur={(event) => {
             if (event.relatedTarget instanceof Node && !event.currentTarget.contains(event.relatedTarget) &&
                 event.relatedTarget !== toggle.current) setOpen(false);
           }}>
-          {open && <div className="silver-menu-content">
+          <div className="silver-menu-content">
             <div className="silver-menu-columns">
               {menuGroups.map(({ heading, items }) => <section key={heading} className="silver-menu-group">
                 <h2 lang="en">{heading}</h2>
@@ -221,8 +245,13 @@ export function Header({
                       ? anchor ? !id && hash === anchor ? "location" : undefined
                         : activeSection ? undefined : "page"
                       : undefined;
-                    return <li key={href} style={{ animationDelay: `${index * 18}ms` }}>
-                      <a href={href} aria-current={current} onClick={() => changeMenu(false)}>
+                    return <li key={href} style={{ transitionDelay: open ? `${index * 18}ms` : undefined }}>
+                      <a href={href} aria-current={current} onClick={() => {
+                        if (document.activeElement?.closest("#festival-menu") && new URL(href, location.href).pathname === location.pathname) {
+                          toggle.current?.focus({ preventScroll: true });
+                        }
+                        changeMenu(false);
+                      }}>
                         <span>{label[locale]}</span>
                       </a>
                     </li>;
@@ -233,7 +262,7 @@ export function Header({
             <div className="silver-menu-preferences">
               <button type="button" aria-pressed={sound} onClick={toggleSound}>{soundLabel[locale]}</button>
             </div>
-          </div>}
+          </div>
         </div>
       </div>
     </header>

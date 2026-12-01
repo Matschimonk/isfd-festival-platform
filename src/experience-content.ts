@@ -171,14 +171,14 @@ export const experience = {
     "Die Karte für 2027 entsteht mit der Bestätigung der Spielorte. Entdecke bis dahin die bestätigten Spielorte von 2026.",
   ),
   archiveTitle: l(
-    "2026 — Where It All Began.",
-    "2026 — Dove tutto è iniziato.",
-    "2026 — Wo alles begann.",
+    "2026 — Where It All Began",
+    "2026 — Dove tutto è iniziato",
+    "2026 — Wo alles begann",
   ),
   archiveIntro: l(
-    "Four days. Thirty films. Countless encounters. Relive the first edition.",
-    "Quattro giorni. Trenta film. Innumerevoli incontri. Rivivi la prima edizione.",
-    "Vier Tage. Dreißig Filme. Unzählige Begegnungen. Erlebe die erste Ausgabe noch einmal.",
+    "Four days, thirty films, countless encounters\nRelive the first edition",
+    "Quattro giorni, trenta film, innumerevoli incontri\nRivivi la prima edizione",
+    "Vier Tage, dreißig Filme, unzählige Begegnungen\nErlebe die erste Ausgabe noch einmal",
   ),
   archiveMedia: l(
     "The visual archive",

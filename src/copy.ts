@@ -35,13 +35,20 @@ export const pages = {
   contact: l("Contact", "Contatti", "Kontakt"),
   newsletter: l("Newsletter", "Newsletter", "Newsletter"),
 };
+export const heroHeadline = {
+  en: ["FIVE DAYS", "MANY STORIES"],
+  it: ["CINQUE GIORNI", "TANTE STORIE"],
+  de: ["FÜNF TAGE", "VIELE GESCHICHTEN"],
+} as const;
+
 export const ui = {
   date: l(`${festivalDates.en} · Berlin`, `${festivalDates.it} · Berlino`, `${festivalDates.de} · Berlin`),
   headline: l(
-    "FIVE DAYS. MANY STORIES.",
-    "CINQUE GIORNI. TANTE STORIE.",
-    "FÜNF TAGE. VIELE GESCHICHTEN.",
+    heroHeadline.en.join(" "),
+    heroHeadline.it.join(" "),
+    heroHeadline.de.join(" "),
   ),
+  heroDateStatus: l("Provisional festival dates", "Date provvisorie del festival", "Vorläufige Festivaltermine"),
   intro: l(
     `${festivalDates.en} in Berlin, provisional. ${festivalLength} days of Italian short films, film education and conversations.`,
     `${festivalDates.it} a Berlino, date provvisorie. ${festivalLength} giorni di cortometraggi italiani, formazione e incontri.`,

@@ -19,8 +19,10 @@ import "./awards.css";
 import "./cinematic-polish.css";
 import "./public-experience.css";
 import "./beyond-the-screen.css";
+import "./mobile-experience.css";
 import { releaseV61, v6Development } from "./release-mode";
 import { installVideoPlayback } from "./video-playback";
+import { installDiscoveryScroll } from "./discovery-scroll";
 import { activateV6 } from "./v6-motion";
 
 function savedLocale() {
@@ -103,6 +105,7 @@ async function start() {
 }
 
 installVideoPlayback();
+installDiscoveryScroll();
 void start().catch(() => {
   // Retain the static document if hydration is unavailable.
   const root = document.getElementById("root")!;

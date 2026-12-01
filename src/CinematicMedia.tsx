@@ -1,7 +1,8 @@
 import { useEffect, useId, useRef, useState, type FocusEvent } from "react";
 import { Info, Pause, Play, RotateCcw, Volume2, VolumeX } from "lucide-react";
 import { l, type Locale, type LocalizedContent } from "./content";
-import { allowsVideoCardHover, allowsVideoPreview, releasePlayback, resetVideo, startVideo } from "./video-playback";
+import { useTouchPreview } from "./card-preview";
+import { allowsVideoCardHover, allowsVideoPreview, canStartVideoPreview, clearVideoPreview, releasePlayback, resetVideo, startVideo } from "./video-playback";
 
 export const cinematicReview = import.meta.env.VITE_ISFD_V8_MEDIA_REVIEW === "1";
 const privateMedia = "/__v8_media_review/";
@@ -38,16 +39,17 @@ type Feature = {
 export function CinematicVideoCard({ locale, title, description, poster, source, mobileSource, audio = false, hoverPreview = true, previewSource, reviewOnly = false, compact = false }: Feature & { locale: Locale }) {
   const stage = useRef<HTMLElement>(null);
   const video = useRef<HTMLVideoElement>(null);
-  const intentional = useRef(false);
+  const [intentional, setIntentional] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
   const [started, setStarted] = useState(false);
   const [failed, setFailed] = useState(false);
+  const blockedPreview = useRef(false);
 
   function play(withIntent: boolean, rewind = false, enableSound = false) {
     const node = video.current;
-    if (!node) return;
-    if (withIntent) intentional.current = true;
+    if (!node || (!withIntent && (blockedPreview.current || !canStartVideoPreview(node)))) return false;
+    if (withIntent) setIntentional(true);
     setFailed(false);
     const mainSource = mobileSource && matchMedia("(max-width: 760px)").matches ? mobileSource : source;
     const playbackSource = withIntent ? mainSource : previewSource ?? mainSource;
@@ -57,19 +59,31 @@ export function CinematicVideoCard({ locale, title, description, poster, source,
     node.muted = silent;
     setMuted(silent);
     void startVideo(node, withIntent ? "manual" : "preview").catch((error: DOMException) => {
-      if (error.name !== "AbortError") setFailed(true);
+      if (error.name === "AbortError") return;
+      if (withIntent) setFailed(true);
+      else {
+        blockedPreview.current = true;
+        clearVideoPreview(node);
+      }
     });
+    return true;
   }
+
+  const touch = useTouchPreview(stage, {
+    enabled: hoverPreview,
+    start: () => !intentional && play(false),
+    stop: () => { if (video.current) clearVideoPreview(video.current); },
+  });
 
   function activate() {
     const node = video.current;
     if (!node) return;
-    if (node.paused || !intentional.current) play(true);
+    if (node.paused || !intentional) play(true);
     else node.pause();
   }
 
   function stopPreview() {
-    if (!intentional.current && video.current) resetVideo(video.current);
+    if (video.current?.dataset.videoMode === "preview") resetVideo(video.current);
   }
 
   function handleBlur(event: FocusEvent<HTMLElement>) {
@@ -79,7 +93,7 @@ export function CinematicVideoCard({ locale, title, description, poster, source,
   function changeSound() {
     const node = video.current;
     if (!node) return;
-    if (!intentional.current) {
+    if (!intentional) {
       play(true, false, true);
       return;
     }
@@ -92,7 +106,7 @@ export function CinematicVideoCard({ locale, title, description, poster, source,
     if (!node) return;
     const preference = matchMedia(motion);
     const suspend = () => {
-      if (document.hidden || (!intentional.current && !allowsVideoPreview())) node.pause();
+      if (document.hidden || (node.dataset.videoMode === "preview" && !allowsVideoPreview(false))) node.pause();
     };
     const observer = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) node.pause();
@@ -108,36 +122,38 @@ export function CinematicVideoCard({ locale, title, description, poster, source,
     };
   }, []);
 
-  const playLabel = (playing ? copy.pause : compact ? copy.playCeremony : copy.play)[locale];
+  const canPause = playing && intentional;
+  const playLabel = (canPause ? copy.pause : compact ? copy.playCeremony : copy.play)[locale];
   const controls = <div className="v8-cinematic-controls" role="group" aria-label={title[locale]}>
     <button className="v8-media-button" type="button" onClick={activate} aria-label={playLabel}>
-      {playing ? <Pause size={18} aria-hidden="true" /> : <Play size={18} aria-hidden="true" />}
+      {canPause ? <Pause size={18} aria-hidden="true" /> : <Play size={18} aria-hidden="true" />}
     </button>
     {audio &&
       <button className="v8-media-button" type="button" aria-label={(muted ? copy.unmute : copy.mute)[locale]} onClick={changeSound}>
         {muted ? <VolumeX size={18} aria-hidden="true" /> : <Volume2 size={18} aria-hidden="true" />}
       </button>}
-    {!compact && started && intentional.current && <button className="v8-media-button" type="button" aria-label={copy.replay[locale]} onClick={() => play(true, true)}>
+    {!compact && started && intentional && <button className="v8-media-button" type="button" aria-label={copy.replay[locale]} onClick={() => play(true, true)}>
       <RotateCcw size={18} aria-hidden="true" />
     </button>}
   </div>;
 
   return <figure className="v8-cinematic-card" data-compact={compact} ref={stage} data-playing={playing} data-hover-preview={hoverPreview}
+    {...touch}
     onPointerEnter={(event) => {
-      if (hoverPreview && event.pointerType === "mouse" && !intentional.current && allowsVideoCardHover()) play(false);
+      if (hoverPreview && event.pointerType === "mouse" && !intentional && allowsVideoCardHover()) play(false);
     }}
-    onPointerLeave={stopPreview}
+    onPointerLeave={(event) => { if (event.pointerType === "mouse") stopPreview(); }}
     onFocusCapture={(event) => {
       if (hoverPreview && event.target.matches(":focus-visible") && !event.currentTarget.contains(event.relatedTarget) &&
-        !intentional.current && video.current?.paused && allowsVideoPreview(false)) play(false);
+        !intentional && video.current?.paused && allowsVideoPreview(false)) play(false);
     }}
     onBlurCapture={handleBlur}>
-    <div className="v8-cinematic-screen">
-      <video ref={video} poster={poster} playsInline preload="none" aria-label={title[locale]}
+    <div className="v8-cinematic-screen touch-preview-surface">
+      <video ref={video} poster={poster} muted={muted} playsInline preload="none" aria-label={title[locale]}
         onClick={activate}
         onPlaying={() => { setPlaying(true); setStarted(true); }}
         onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)}
-        onError={() => { setFailed(true); setPlaying(false); }} />
+        onError={() => { if (intentional) setFailed(true); setPlaying(false); }} />
       {!compact && controls}
     </div>
     <figcaption>
@@ -190,6 +206,7 @@ export function ProgrammeAtmosphere({ locale }: { locale: Locale }) {
   const stage = useRef<HTMLElement>(null);
   const video = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
+  const [manual, setManual] = useState(false);
   const [intro, setIntro] = useState(true);
   const [details, setDetails] = useState(false);
   const pending = useRef(false);
@@ -232,13 +249,20 @@ export function ProgrammeAtmosphere({ locale }: { locale: Locale }) {
 
   function play(mode: "preview" | "manual") {
     const node = video.current;
-    if (!node || pending.current || (!node.paused && mode === "preview") || (mode === "preview" && previewBlocked.current)) return;
+    if (!node || (mode === "preview" && (pending.current || !node.paused || previewBlocked.current || !canStartVideoPreview(node)))) return false;
     if (!node.hasAttribute("src")) node.src = cinematicReview ? cinematicReviewUrl(clips.audience.video) : "/v61-media/hero.mp4";
+    setManual(mode === "manual");
     pending.current = true;
     void startVideo(node, mode).catch((error: DOMException) => {
       if (mode === "preview" && error.name !== "AbortError") previewBlocked.current = true;
     }).finally(() => { pending.current = false; });
+    return true;
   }
+
+  const touch = useTouchPreview(stage, {
+    start: () => play("preview"),
+    stop: () => { if (video.current) clearVideoPreview(video.current); },
+  });
 
   function stopPreview() {
     const node = video.current;
@@ -251,15 +275,18 @@ export function ProgrammeAtmosphere({ locale }: { locale: Locale }) {
   }
 
   const poster = cinematicReview ? cinematicReviewUrl(clips.audience.poster) : "/v61-media/lichtblick-crowd.webp";
-  return <section className="v8-programme-cinema" ref={stage} aria-label={clips.audience.title[locale]}
+  return <section className="v8-programme-cinema touch-preview-surface" ref={stage} aria-label={clips.audience.title[locale]}
     data-overlay={intro || details} data-playing={playing}
+    {...touch}
     onPointerEnter={(event) => {
       if (event.pointerType === "mouse" && allowsVideoCardHover()) play("preview");
     }}
     onPointerMove={(event) => {
       if (event.pointerType === "mouse" && video.current?.paused && allowsVideoCardHover()) play("preview");
     }}
-    onPointerLeave={() => { previewBlocked.current = false; stopPreview(); }}
+    onPointerLeave={(event) => {
+      if (event.pointerType === "mouse") { previewBlocked.current = false; stopPreview(); }
+    }}
     onFocusCapture={(event) => {
       if (event.target.matches(":focus-visible") && !event.currentTarget.contains(event.relatedTarget) &&
         allowsVideoPreview(false)) play("preview");
@@ -280,9 +307,9 @@ export function ProgrammeAtmosphere({ locale }: { locale: Locale }) {
         onClick={() => { setIntro(false); setDetails(!(intro || details)); }}>
         <Info size={18} aria-hidden="true" />
       </button>
-      <button className="v8-media-button" type="button" aria-label={(playing ? copy.pause : copy.playAtmosphere)[locale]}
+      <button className="v8-media-button" type="button" aria-label={(playing && manual ? copy.pause : copy.playAtmosphere)[locale]}
         onClick={togglePlayback}>
-        {playing ? <Pause size={18} aria-hidden="true" /> : <Play size={18} aria-hidden="true" />}
+        {playing && manual ? <Pause size={18} aria-hidden="true" /> : <Play size={18} aria-hidden="true" />}
       </button>
     </div>
   </section>;

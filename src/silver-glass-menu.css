@@ -3,6 +3,7 @@
   --silver-heading: #ced4df;
   --silver-glass: linear-gradient(138deg, rgb(36 39 45 / 93%), rgb(24 26 31 / 81%) 53%, rgb(23 25 29 / 72%));
   --silver-solid: #24272c;
+  --silver-fallback: linear-gradient(138deg, #363c45, #22252b 58%, #2b3038);
   --silver-edge: rgb(203 214 229 / 28%);
   --silver-line: rgb(210 222 240 / 24%);
   --silver-divider: rgb(219 229 243 / 16%);
@@ -41,6 +42,7 @@
   --silver-heading: #273342;
   --silver-glass: linear-gradient(134deg, rgb(248 250 253 / 84%), rgb(241 244 248 / 74%) 28%, rgb(230 235 242 / 65%) 62%, rgb(239 244 250 / 64%));
   --silver-solid: #e8edf4;
+  --silver-fallback: linear-gradient(134deg, #f8faff, #e1e7ef 58%, #cbd6e3);
   --silver-edge: rgb(255 255 255 / 61%);
   --silver-line: rgb(37 56 77 / 22%);
   --silver-divider: rgb(83 103 125 / 17%);
@@ -57,8 +59,10 @@
   --silver-filter: blur(16px) saturate(.98);
 }
 
-.silver-menu[hidden] {
-  display: none;
+.silver-menu[data-open="false"] {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
 }
 
 .silver-menu::before,
@@ -256,54 +260,115 @@
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 900px), (max-width: 1000px) and (max-height: 520px) and (pointer: coarse) {
   .silver-menu {
-    inset-inline-end: 12px;
-    width: min(680px, calc(100vw - 24px));
-    --silver-gap: 18px;
+    --silver-left: max(8px, env(safe-area-inset-left));
+    --silver-right: max(8px, env(safe-area-inset-right));
+    --silver-gap: clamp(8px, 2.4vw, 22px);
+    --silver-filter: blur(12px) saturate(.88);
+    inset-inline-end: var(--silver-right);
+    width: min(680px, calc(100% - var(--silver-left) - var(--silver-right)));
+    inset-block-start: calc(100% + 5px);
+  }
+  :root[data-festival-theme="day"] .silver-menu {
+    --silver-filter: blur(12px) saturate(1.02);
   }
   .silver-menu-content {
-    max-height: calc(100dvh - 83px);
-    padding: 17px;
+    container: silver-menu / inline-size;
+    max-height: max(0px, calc(var(--silver-available-height, 100dvh - 96px) - max(8px, env(safe-area-inset-bottom)) - 2px));
+    padding: clamp(9px, 2.6vw, 18px) clamp(6px, 2vw, 18px);
+    overscroll-behavior-y: contain;
   }
+  .silver-menu-group h2 {
+    display: flex;
+    align-items: flex-end;
+    min-height: calc(2.7em + 7px);
+    padding: 0 3px 6px;
+    font-size: clamp(.625rem, 2.25vw, .75rem);
+    letter-spacing: .035em;
+  }
+  .silver-menu-group + .silver-menu-group::before {
+    content: "";
+    position: absolute;
+    inset: 9% auto 5% calc(var(--silver-gap) / -2);
+    width: 1px;
+    background: linear-gradient(transparent, var(--silver-divider) 28%, var(--silver-divider) 72%, transparent);
+    pointer-events: none;
+  }
+  .silver-menu-group ul {
+    gap: 0;
+  }
+  .festival-header .silver-menu a {
+    min-height: 44px;
+    padding: 5px 3px 5px 5px;
+    font-size: clamp(.775rem, 2.9vw, .94rem);
+    overflow-wrap: anywhere;
+  }
+}
+
+@container silver-menu (max-width: 22em) {
   .silver-menu-columns {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 12px;
   }
   .silver-menu-group:last-child {
     grid-column: 1 / -1;
+  }
+  .silver-menu-group:last-child::before {
+    display: none;
   }
   .silver-menu-group:last-child ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: var(--silver-gap);
   }
-  .festival-header .silver-menu a {
-    min-height: 44px;
+  .silver-menu-group h2 {
+    min-height: 0;
   }
 }
 
-@media (max-width: 480px) {
-  .silver-menu-content {
-    padding: 15px;
-  }
+@container silver-menu (max-width: 17.75em) {
   .silver-menu-columns,
   .silver-menu-group:last-child ul {
     grid-template-columns: minmax(0, 1fr);
   }
+  .silver-menu-group + .silver-menu-group::before {
+    display: none;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .silver-menu:not([hidden]) .silver-menu-content {
-    animation: silver-menu-enter 240ms cubic-bezier(.2, .8, .2, 1) both;
+  .silver-menu {
+    transition: opacity 180ms ease-out, visibility 0s linear;
   }
-  .silver-menu:not([hidden]) li {
-    animation: silver-menu-enter 280ms ease both;
+  .silver-menu[data-open="false"] {
+    transition-delay: 80ms, 260ms;
   }
-  .silver-menu:not([hidden])::before {
+  .silver-menu-group {
+    --column-delay: 14ms;
+    transition: transform 230ms cubic-bezier(.2, .8, .2, 1) var(--column-delay), opacity 150ms ease var(--column-delay);
+  }
+  .silver-menu-group:nth-child(2) { --column-delay: 42ms; }
+  .silver-menu-group:nth-child(3) { --column-delay: 70ms; }
+  .silver-menu[data-open="false"] .silver-menu-group {
+    --column-delay: 64ms;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition-duration: 170ms, 125ms;
+  }
+  .silver-menu[data-open="false"] .silver-menu-group:nth-child(2) { --column-delay: 32ms; }
+  .silver-menu[data-open="false"] .silver-menu-group:nth-child(3) { --column-delay: 0ms; }
+}
+
+@media (min-width: 901px) and (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .silver-menu li {
+    transition: transform 240ms ease, opacity 240ms ease;
+  }
+  .silver-menu[data-open="false"] li {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  .silver-menu[data-open="true"]::before {
     animation: silver-menu-reflection 15s ease-in-out infinite alternate;
-  }
-  @keyframes silver-menu-enter {
-    from { opacity: 0; transform: translateY(-5px); }
-    to { opacity: 1; transform: none; }
   }
   @keyframes silver-menu-reflection {
     from { opacity: .68; transform: translateX(-2%); }
@@ -315,11 +380,16 @@
   .silver-menu a:is(:hover, :focus-visible) span {
     transform: none;
   }
+  .silver-menu a span,
+  .silver-menu a::before,
+  .silver-menu a::after {
+    transition: none;
+  }
 }
 
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .silver-menu {
-    background: var(--silver-solid);
+    background: var(--silver-fallback);
   }
 }
 
@@ -329,7 +399,7 @@
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
-  .silver-menu:not([hidden])::before {
+  .silver-menu::before {
     display: none;
   }
   .silver-menu-preferences {

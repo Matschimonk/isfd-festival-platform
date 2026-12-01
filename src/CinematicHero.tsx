@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ArrowUpRight, Pause, Play } from "lucide-react";
 import { l, type Locale } from "./content";
-import { pages, ui } from "./copy";
+import { heroHeadline, pages, ui } from "./copy";
 import { PreviewMark } from "./DirectorPreview";
 import { localMedia, previewMedia, MediaDialog, reviewCopy } from "./LocalReview";
 import { link } from "./routes";
@@ -26,7 +26,7 @@ export function CinematicHero({ locale }: { locale: Locale }) {
   const [failed, setFailed] = useState(false);
   const [opener, setOpener] = useState<HTMLButtonElement | null>(null);
   const resumeAfterTrailer = useRef(false);
-  const [first, ...rest] = ui.headline[locale].split(/(?<=\.)\s+/);
+  const [first, second] = heroHeadline[locale];
   const movingHero = previewMedia || releaseV61;
   const heroMedia = (name: string) => releaseV61 ? releaseMediaPrefix + name : localMedia(name);
   const poster = movingHero ? heroMedia("hero-poster.webp") : "/images/hero.webp";
@@ -121,7 +121,7 @@ export function CinematicHero({ locale }: { locale: Locale }) {
           <PreviewMark locale={locale} />
           <p className="eyebrow">{ui.date[locale]}</p>
           <h1>
-            <span>{first}</span>{rest.length > 0 && <> <span>{rest.join(" ")}</span></>}
+            <span>{first}</span>{" "}<span>{second}</span>
           </h1>
         </div>
         <div className="v5-hero-details">

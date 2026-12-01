@@ -40,9 +40,21 @@ export function allowsVideoCardHover() {
   return matchMedia("(min-width: 761px)").matches && allowsVideoPreview();
 }
 
+export function canStartVideoPreview(owner: Element) {
+  return !active || active.owner === owner || (active.mode !== "manual" && active.mode !== "turntable");
+}
+
 export function resetVideo(video: HTMLVideoElement) {
   video.pause();
   if (video.readyState >= HTMLMediaElement.HAVE_METADATA) video.currentTime = 0;
+}
+
+export function clearVideoPreview(video: HTMLVideoElement) {
+  if (video.dataset.videoMode !== "preview") return;
+  video.pause();
+  releasePlayback(video);
+  video.removeAttribute("src");
+  video.load();
 }
 
 function claimNative(video: HTMLVideoElement, mode: PlaybackMode, explicit = false) {

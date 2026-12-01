@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight, Play, Square } from "lucide-react";
 import { allowsVideoPreview, claimPlayback, releasePlayback } from "./video-playback";
+import { useTouchPreview } from "./card-preview";
 import { ArchiveTrailer } from "./ArchiveTrailer";
 import { ArchiveFilmVisual, ArchiveVisual } from "./ArchiveVisuals";
 import { localMedia, MediaDialog, reviewCopy } from "./LocalReview";
@@ -247,7 +248,7 @@ export function V6RelatedFilms({ film, films, screenings, locale }: {
   return (
     <section className="v6-related" aria-labelledby={id}>
       <h2 id={id}>{copy.related[locale]}</h2>
-      <ul>
+      <ul data-discovery-rail="related-films">
         {related.map((other) => (
           <li key={other.id}>
             <ArchiveFilmVisual film={other} locale={locale} sizes="(max-width: 720px) 86vw, 29vw" />
@@ -279,9 +280,18 @@ export function V6Trailer({ film, image, locale }: { film: Film; image?: Editori
 
   function startPreview(pointer: boolean) {
     const node = stage.current;
-    if (!node || opener || preview || !allowsVideoPreview(pointer)) return;
-    if (claimPlayback(node, "preview", () => setPreview(false))) setPreview(true);
+    if (!node || opener || preview || !allowsVideoPreview(pointer) ||
+        !claimPlayback(node, "preview", () => setPreview(false))) return false;
+    setPreview(true);
+    return true;
   }
+
+  const touch = useTouchPreview(stage, {
+    enabled: !opener,
+    automatic: false,
+    start: () => startPreview(false),
+    stop: stopPreview,
+  });
 
   function open(trigger: HTMLButtonElement) {
     const node = stage.current;
@@ -319,9 +329,9 @@ export function V6Trailer({ film, image, locale }: { film: Film; image?: Editori
 
   return (
     <>
-      <div className="v8-film-trailer-card" ref={stage} onPointerEnter={(event) => {
+      <div className="v8-film-trailer-card touch-preview-surface" ref={stage} {...touch} onPointerEnter={(event) => {
         if (event.pointerType === "mouse") startPreview(true);
-      }} onPointerLeave={stopPreview} onFocusCapture={(event) => {
+      }} onPointerLeave={(event) => { if (event.pointerType === "mouse") stopPreview(); }} onFocusCapture={(event) => {
         if (event.target.matches(":focus-visible")) startPreview(false);
       }} onBlurCapture={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) stopPreview();

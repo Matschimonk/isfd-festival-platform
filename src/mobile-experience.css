@@ -1,0 +1,108 @@
+@media (hover: none) and (pointer: coarse) {
+  .touch-preview-surface {
+    -webkit-touch-callout: none;
+  }
+
+  .cinematic-card-image:has(.v6-card-title) {
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .cinematic-card-image:has(.v6-card-title) > .cinematic-card-art {
+    position: absolute;
+    inset: 0;
+  }
+
+  .cinematic-card-image:has(.v6-card-title) > .cinematic-card-copy {
+    position: static;
+    width: 100%;
+  }
+
+  .cinematic-card-image .v6-card-title::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    -webkit-touch-callout: none;
+  }
+
+  .cinematic-card[data-touch-preview] .cinematic-card-image::after {
+    inset: 8% 0 0;
+    background: linear-gradient(transparent 4%, rgb(8 8 12 / 46%) 48%, rgb(8 8 12 / 93%));
+  }
+
+  .cinematic-card[data-touch-preview] .cinematic-card-extra {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .cinematic-card .cinematic-card-copy .cinematic-card-actions a {
+    position: relative;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 760px), (max-width: 1000px) and (max-height: 520px) and (pointer: coarse) {
+  .cinema-rail-track:not([data-dragging]),
+  .planner-days,
+  .v8-life-grid,
+  .v8-social-grid,
+  .v8-magazine-index,
+  .v8-rivista-index > .rivista-reading-track,
+  .v6-related > ul {
+    scroll-snap-type: x proximity;
+    overscroll-behavior-inline: contain;
+  }
+
+  .unified-programme .planner-days {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(clamp(80px, 24%, 130px), max-content);
+    justify-content: start;
+    overflow: auto hidden;
+    padding: 4px;
+    scroll-padding-inline: 4px;
+    scrollbar-width: thin;
+  }
+
+  .planner-days button {
+    min-height: 44px;
+    padding-inline: .5em;
+    scroll-snap-align: start;
+  }
+
+  :is(.v8-life-grid, .v8-magazine-index, .v6-related > ul):has(> :nth-child(2)),
+  #social .v8-social-grid:has(> :nth-child(2)),
+  .v8-rivista-index > .rivista-reading-track:has(> :nth-child(2)) {
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(81%, 30rem);
+    gap: clamp(12px, 3.2vw, 22px);
+    overflow: auto hidden;
+    padding: 4px 4px 12px;
+    scroll-padding-inline: 4px;
+    scrollbar-width: thin;
+  }
+
+  :is(.v8-life-grid, .v8-social-grid, .v8-magazine-index, .rivista-reading-track, .v6-related > ul) > * {
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+
+  .v8-life-grid {
+    align-items: start;
+  }
+
+  .v8-life-grid .v8-review-photo img {
+    aspect-ratio: 4 / 3;
+  }
+
+  #social .v8-social-grid:has(> :nth-child(2)) {
+    grid-auto-columns: min(85%, 30rem);
+  }
+
+  :is(#jury, #line-up, #social, #italian-week, #film-discovery, #day-1, #day-2, #day-3, #day-4, #day-5) {
+    scroll-margin-block-start: 100px;
+  }
+}

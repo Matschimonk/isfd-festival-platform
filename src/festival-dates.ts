@@ -32,6 +32,8 @@ export const festivalDates: LocalizedContent = Object.fromEntries(
     locale,
     new Intl.DateTimeFormat(formatLocale(locale), {
       year: "numeric", month: "long", day: "numeric", timeZone: "UTC",
-    }).formatRange(utcDate(festivalStart), utcDate(festivalEnd)),
+    }).formatRange(utcDate(festivalStart), utcDate(festivalEnd))
+      // ICU versions differ on dash spacing. Keep prerendering and hydration identical.
+      .replace(/\s+–\s+/g, "\u2009–\u2009"),
   ]),
 ) as LocalizedContent;
