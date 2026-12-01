@@ -5,7 +5,6 @@ import { useEffect, useState, type ReactNode } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import {
   categories,
-  days,
   isConfirmedEvent,
   l,
   localizedEditorialText,
@@ -40,7 +39,7 @@ import { TrophyPresentation } from "./CinematicHero";
 import { localMedia, previewMedia } from "./LocalReview";
 import { MyFestival } from "./MyFestival";
 import { ProgrammeTimetable, SaveEvent } from "./ProgrammeTimetable";
-import { isSoftLanding, SoftLandingDetail } from "./SoftLanding";
+import { festivalDayDate, festivalDayLabel, festivalYear } from "./festival-dates";
 import { BeyondTheScreenDetail, isBeyondTheScreenEvent } from "./BeyondTheScreen";
 import {
   ArchiveFeature,
@@ -180,14 +179,11 @@ function EventDetails({
   t: T;
 }) {
   const venue = data.venues.find((v) => v.id === event.venueId && visible(v));
-  if (isSoftLanding(event)) {
-    return <SoftLandingDetail event={event} locale={locale} venue={isConfirmedEvent(event) ? venue : undefined}>
-      <SaveEvent event={event} locale={locale} showText />
-    </SoftLandingDetail>;
-  }
+  const plannedDate = event.edition === festivalYear ? festivalDayDate(event.day) : undefined;
+  const displayDate = event.date ?? plannedDate;
   if (isBeyondTheScreenEvent(event)) {
     return <BeyondTheScreenDetail event={event} locale={locale}
-      date={event.date ? dateLabel(event.date, locale) : undefined}
+      date={displayDate ? dateLabel(displayDate, locale) : undefined}
       venue={isConfirmedEvent(event) ? venue : undefined}>
       <SaveEvent event={event} locale={locale} showText />
     </BeyondTheScreenDetail>;
@@ -199,13 +195,13 @@ function EventDetails({
   return (
     <>
       <div className="eyebrow">
-        {event.edition} · {t(days[event.day])} · {t(categories[event.category])}
+        {event.edition} · {displayDate && festivalDayLabel(displayDate, locale) + " · "}{t(categories[event.category])}
       </div>
       {event.period && (
         <p>{t(ui[event.period === "day" ? "daytime" : "night"])}</p>
       )}
       <p>
-        {[event.date && dateLabel(event.date, locale), event.time]
+        {[displayDate && dateLabel(displayDate, locale), event.time]
           .filter(Boolean)
           .join(" · ") || t(ui.outline)}
       </p>
@@ -459,7 +455,7 @@ export function App({
           ? t(experience.archiveTitle)
           : t(pages[page])));
   const v6 = cinematicExperience();
-  const eventHero = event && (isSoftLanding(event) || isBeyondTheScreenEvent(event));
+  const eventHero = event && isBeyondTheScreenEvent(event);
   let body: ReactNode;
   if (missing)
     body = (
@@ -522,6 +518,7 @@ export function App({
         body = (
           <>
             <FilmSelectionHero locale={locale} />
+            <p>{t(ui.programmeScope)}</p>
             <FilmDiscovery data={data} locale={locale} filmsPage />
             <p>
               <a className="editorial-link" href={link(locale, "programme")}>

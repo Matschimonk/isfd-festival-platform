@@ -6,14 +6,12 @@ import { repository } from "./repository";
 import { defaultLocale, locales, type Locale } from "./content";
 import {
   link,
-  legacySoftLandingPath,
   origin,
   publishedRoutes,
   resolvePage,
   type Route,
 } from "./routes";
 import { alternates, escapeMarkup, renderHead } from "./seo";
-import { softLandingId } from "./soft-landing";
 
 const output = process.env.VITE_ISFD_DIRECTOR_BUILD === "1"
   ? "docs/review/experience-v5/director-build"
@@ -57,9 +55,6 @@ for (const route of routes) {
       locale,
       join(output, pathname.slice(1), "index.html"),
     );
-    if (route.page === "programme" && route.id === softLandingId) {
-      await writePage(route, locale, join(output, legacySoftLandingPath(locale).slice(1), "index.html"));
-    }
     if (inSitemap)
       entries.push(
         `  <url><loc>${escapeMarkup(origin + pathname)}</loc>${links}</url>`,

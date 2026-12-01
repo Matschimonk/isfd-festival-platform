@@ -1,88 +1,47 @@
-import { l } from "./content";
-import { softLandingTitle } from "./soft-landing";
+import { l, type LocalizedContent } from "./content";
 
-export const festivalWeek = [
-  {
-    title: l(
-      "Opening & Press Day",
-      "Apertura e stampa",
-      "Eröffnung und Pressetag",
-    ),
+export const festivalWeek: Record<number, { title: LocalizedContent; line: LocalizedContent }> = {
+  1: {
+    title: l("Opening Day", "Giorno di apertura", "Auftakttag"),
     line: l(
-      "The stories begin before the screen lights up.",
-      "Le storie iniziano prima che si accenda lo schermo.",
-      "Die Geschichten beginnen, bevor die Leinwand aufleuchtet.",
+      "The School Programme begins the day, followed by screenings, press and filmmaker encounters, and an Opening Evening.",
+      "Il Programma scuole apre la giornata, seguito da proiezioni, incontri con stampa e autori e una serata di apertura.",
+      "Das Schulprogramm macht den Auftakt. Danach sind Vorführungen, Presseangebote, Begegnungen mit Filmschaffenden und ein Eröffnungsabend vorgesehen.",
     ),
   },
-  {
-    title: l(
-      "Young Eyes — Schools & Kids",
-      "Young Eyes — Scuole e bambini",
-      "Young Eyes — Schulen und Kinder",
-    ),
+  2: {
+    title: l("Filmmakers & Industry", "Autori e industria", "Filmschaffende und Branche"),
     line: l(
-      "Big stories for curious little minds.",
-      "Grandi storie per piccole menti curiose.",
-      "Große Geschichten für kleine Neugierige.",
+      "Masterclasses, filmmaker conversations and opportunities to meet across the industry.",
+      "Masterclass, incontri con gli autori e occasioni di confronto tra professionisti del settore.",
+      "Masterclasses, Gespräche mit Filmschaffenden und Möglichkeiten für den Austausch in der Branche.",
     ),
   },
-  {
-    title: l(
-      "Beyond the Screen — Talks & Podcast Studio",
-      "Oltre lo schermo — Incontri e studio podcast",
-      "Hinter der Leinwand — Gespräche und Podcaststudio",
-    ),
+  3: {
+    title: l("Short Films & Conversations", "Cortometraggi e incontri", "Kurzfilme und Gespräche"),
     line: l(
-      "Meet the minds behind the movies.",
-      "Incontra chi dà vita ai film.",
-      "Lerne die Menschen hinter den Filmen kennen.",
+      "Short-film programmes and conversations with filmmakers.",
+      "Programmi di cortometraggi e incontri con gli autori.",
+      "Kurzfilmprogramme und Gespräche mit Filmschaffenden.",
     ),
   },
-  {
-    title: l(
-      "Day / Night — Official Screenings",
-      "Giorno / Notte — Proiezioni ufficiali",
-      "Tag / Nacht — Offizielle Vorführungen",
-    ),
+  4: {
+    title: l("Short-Film Selection", "Selezione dei cortometraggi", "Kurzfilmauswahl"),
     line: l(
-      "From daylight discoveries to after-dark cinema.",
-      "Dalle scoperte alla luce del giorno al cinema dopo il tramonto.",
-      "Von Entdeckungen bei Tageslicht bis zum Kino nach Einbruch der Dunkelheit.",
+      "Screenings across genres, with space to meet the people behind the films.",
+      "Proiezioni di generi diversi e occasioni per incontrare chi ha realizzato i film.",
+      "Vorführungen verschiedener Genres und Begegnungen mit den Menschen hinter den Filmen.",
     ),
   },
-  {
-    title: l(
-      "New Visions — Official Screenings",
-      "Nuove visioni — Proiezioni ufficiali",
-      "Neue Perspektiven — Offizielle Vorführungen",
-    ),
+  5: {
+    title: l("Screenings, Awards & Afterparty", "Proiezioni, premi e Afterparty", "Vorführungen, Preise und Afterparty"),
     line: l(
-      "Different genres. Unexpected perspectives.",
-      "Generi diversi. Prospettive inattese.",
-      "Verschiedene Genres. Unerwartete Perspektiven.",
+      "The proposed closing day brings together screenings, awards and the Saturday Afterparty.",
+      "La giornata conclusiva proposta riunisce proiezioni, premi e l’Afterparty del sabato.",
+      "Für den Abschlusstag sind Vorführungen, die Preisverleihung und die Afterparty am Samstag vorgesehen.",
     ),
   },
-  {
-    title: l(
-      "Cinema, Art & Afterparty",
-      "Cinema, arte e Afterparty",
-      "Kino, Kunst und Afterparty",
-    ),
-    line: l(
-      "The screen goes dark. The night comes alive.",
-      "Lo schermo si spegne. La notte si accende.",
-      "Die Leinwand wird dunkel. Die Nacht erwacht.",
-    ),
-  },
-  {
-    title: softLandingTitle,
-    line: l(
-      "Good films end. Great conversations continue.",
-      "I bei film finiscono. Le belle conversazioni continuano.",
-      "Gute Filme gehen zu Ende. Gute Gespräche gehen weiter.",
-    ),
-  },
-];
+};
 
 export const genres = {
   experimental: l("Experimental", "Sperimentale", "Experimentell"),
@@ -279,7 +238,7 @@ export const experience = {
 export const socialHighlights = [
   {
     id: "taxidrivers-exhibition",
-    day: 5,
+    day: -1,
     title: l(
       "TaxiDrivers Exhibition",
       "Mostra TaxiDrivers",

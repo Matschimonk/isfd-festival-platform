@@ -25,7 +25,8 @@ export function comparePlannerEvents(a: FestivalEvent, b: FestivalEvent) {
   const start = (event: FestivalEvent) => event.confirmation === "confirmed" && event.source
     ? localTimestamp(event.date, event.time?.split(/\s*[-–—]\s*/)[0])
     : undefined;
-  return (start(a) ?? Infinity) - (start(b) ?? Infinity) || a.title.en.localeCompare(b.title.en);
+  // Equal and unscheduled entries stay in the editorial programme order.
+  return (start(a) ?? Infinity) - (start(b) ?? Infinity) || 0;
 }
 
 export function plannerConflicts(events: FestivalEvent[]) {

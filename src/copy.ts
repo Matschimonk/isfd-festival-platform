@@ -1,8 +1,14 @@
 import { l } from "./content";
+import { festivalDates, festivalLength } from "./festival-dates";
 
 const awardBrand = l("Award", "Award", "Award");
 
 export const taxiDriversAward = "TaxiDrivers Award";
+export const afterpartyAccess = l(
+  "Adults only (18+). Festival Pass and Saturday Day Pass holders are eligible to RSVP. Reservation details will follow.",
+  "Solo maggiorenni (18+). Chi ha un Pass festival o un pass giornaliero del sabato può richiedere la prenotazione. Seguiranno le modalità di prenotazione.",
+  "Ab 18 Jahren. Inhaber*innen eines Festivalpasses oder eines Samstag-Tagespasses können sich anmelden. Informationen zur Anmeldung folgen.",
+);
 
 export const pages = {
   "my-festival": l("My Festival", "Il mio festival", "Mein Festival"),
@@ -30,22 +36,22 @@ export const pages = {
   newsletter: l("Newsletter", "Newsletter", "Newsletter"),
 };
 export const ui = {
-  date: l("JUNE 2027 — BERLIN", "GIUGNO 2027 — BERLINO", "JUNI 2027 — BERLIN"),
+  date: l(`${festivalDates.en} · Berlin`, `${festivalDates.it} · Berlino`, `${festivalDates.de} · Berlin`),
   headline: l(
-    "ONE WEEK. MANY STORIES.",
-    "UNA SETTIMANA. TANTE STORIE.",
-    "EINE WOCHE. VIELE GESCHICHTEN.",
+    "FIVE DAYS. MANY STORIES.",
+    "CINQUE GIORNI. TANTE STORIE.",
+    "FÜNF TAGE. VIELE GESCHICHTEN.",
   ),
   intro: l(
-    "Seven days of Italian short cinema, new voices, education, conversations and community.",
-    "Sette giorni di cortometraggi italiani, nuove voci, formazione, conversazioni e comunità.",
-    "Sieben Tage italienischer Kurzfilm, neue Stimmen, Filmbildung, Gespräche und Begegnungen.",
+    `${festivalDates.en} in Berlin, provisional. ${festivalLength} days of Italian short films, film education and conversations.`,
+    `${festivalDates.it} a Berlino, date provvisorie. ${festivalLength} giorni di cortometraggi italiani, formazione e incontri.`,
+    `${festivalDates.de} in Berlin, vorläufig. ${festivalLength} Tage italienischer Kurzfilm, Filmbildung und Gespräche.`,
   ),
   edition: l("2027 EDITION", "EDIZIONE 2027", "AUSGABE 2027"),
   exact: l(
-    "Exact dates to be announced.",
-    "Le date esatte saranno annunciate.",
-    "Die genauen Termine werden noch bekannt gegeben.",
+    "Provisional dates, subject to confirmation with the participating cinemas.",
+    "Date provvisorie, in attesa di conferma con i cinema partecipanti.",
+    "Vorläufige Termine, vorbehaltlich der Bestätigung durch die teilnehmenden Kinos.",
   ),
   coming: l("Coming soon", "Prossimamente", "Demnächst"),
   selection: l(
@@ -53,11 +59,16 @@ export const ui = {
     "Selezione ufficiale 2027",
     "Offizielle Auswahl 2027",
   ),
-  week: l("Seven days of cinema", "Sette giorni di cinema", "Sieben Tage Kino"),
+  week: l(`${festivalLength} days of cinema`, `${festivalLength} giorni di cinema`, `${festivalLength} Tage Kino`),
   outline: l(
-    "Preview programme. Dates, times and venues are to be announced.",
-    "Anteprima del programma. Date, orari e sedi saranno annunciati.",
-    "Programmvorschau. Termine, Uhrzeiten und Spielorte werden noch bekannt gegeben.",
+    `Provisional programme for ${festivalDates.en}. Dates depend on cinema confirmation. Times and venues will follow.`,
+    `Programma provvisorio per il ${festivalDates.it}. Le date dipendono dalla conferma dei cinema. Orari e sedi saranno comunicati.`,
+    `Vorläufiges Programm für den ${festivalDates.de}. Die Termine hängen von der Bestätigung der Kinos ab. Uhrzeiten und Spielorte folgen.`,
+  ),
+  programmeScope: l(
+    "The festival is planning to screen 80–90 short films across several Berlin cinemas. Film titles, screening times and cinemas will be announced as they are confirmed.",
+    "Il festival prevede di proiettare 80–90 cortometraggi in più cinema di Berlino. Titoli, orari e sale saranno annunciati dopo la conferma.",
+    "Das Festival plant 80–90 Kurzfilme in mehreren Berliner Kinos. Filmtitel, Uhrzeiten und Kinos werden nach ihrer Bestätigung bekannt gegeben.",
   ),
   day: l("Day", "Giorno", "Tag"),
   category: l("Category", "Categoria", "Kategorie"),

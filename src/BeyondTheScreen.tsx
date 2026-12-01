@@ -1,7 +1,7 @@
 import { type ReactNode } from "react";
 import { ArrowDown, ArrowLeft } from "lucide-react";
-import { days, isConfirmedEvent, l, type FestivalEvent, type Locale } from "./content";
-import { pages } from "./copy";
+import { isConfirmedEvent, l, type FestivalEvent, type Locale } from "./content";
+import { afterpartyAccess, pages } from "./copy";
 import { EditorialReveal, PhotoReveal } from "./PublicMotion";
 import { photoReviewEnabled } from "./ReviewPhoto";
 import { link } from "./routes";
@@ -133,7 +133,7 @@ export function BeyondTheScreenDetail({ event, locale, date, venue, children }: 
     <div className="v8-beyond-intro" id="beyond-event-details" tabIndex={-1}>
       <p>{(exhibition ? copy.exhibition : copy.partyIntro)[locale]}</p>
       <div className="v8-beyond-facts">
-        <p>{[!exhibition && !date ? days[event.day][locale] : "", date ?? copy.datePending[locale], event.time].filter(Boolean).join(" · ")}</p>
+        <p>{[date ?? copy.datePending[locale], event.time].filter(Boolean).join(" · ")}</p>
         <p>{venue ? <a href={link(locale, "venues", venue.id)}>{venue.name}</a> : copy.venuePending[locale]}</p>
         {children}
       </div>
@@ -178,6 +178,7 @@ export function BeyondTheScreenDetail({ event, locale, date, venue, children }: 
       <section className="v8-beyond-social-bar">
         <h2>{copy.partyHeading[locale]}</h2>
         <p>{copy.partyBody[locale]}</p>
+        <p>{afterpartyAccess[locale]}</p>
       </section>
     </EditorialReveal>}
     <a className="text-link v8-beyond-return" href={link(locale, "programme") + "#social"}>

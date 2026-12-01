@@ -707,11 +707,7 @@
     radial-gradient(ellipse at 27% 90%, #74493d94, transparent 55%),
     #20171d;
 }
-.social-key-visual--brunch {
-  background:
-    linear-gradient(135deg, #fff0 35%, #5c636a24 63%, #fff0 84%),
-    radial-gradient(ellipse at 15% 0%, #fff, #e2e4e7 86%);
-}
+
 .social-visual-credit {
   color: var(--muted);
   font-size: .75rem;

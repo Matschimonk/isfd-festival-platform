@@ -340,8 +340,6 @@
   margin-block-start: clamp(24px, var(--gutter), 52px);
 }
 #social .v8-social-card {
-  --brunch-ink: var(--v3-ink);
-  --brunch-accent: var(--v3-ink);
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -359,21 +357,12 @@
   border-color: var(--social-highlight);
   box-shadow: var(--social-glow);
 }
-#social .v8-social-card :is(.social-key-visual, .v8-brunch-art) {
+#social .v8-social-card .social-key-visual {
   width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 0;
   border-block-end: 1px solid var(--social-edge);
-}
-#social .v8-social-card .v8-brunch-art img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 38%;
-}
-@media (max-width: 580px) {
-  #social .v8-social-card .v8-brunch-art img { object-position: center 6%; }
 }
 #social .v8-social-card .social-key-visual {
   display: grid;
@@ -388,7 +377,7 @@
   letter-spacing: -.045em;
 }
 #social .social-key-visual img { padding: clamp(11px, 1.6vw, 21px); }
-#social :is(.social-key-visual--taxidrivers-exhibition, .social-key-visual--brunch) {
+#social .social-key-visual--taxidrivers-exhibition {
   color: var(--v3-ink);
   background: var(--social-art-paper);
 }
@@ -397,7 +386,7 @@
   background: repeating-linear-gradient(136deg, transparent 0 26px, #d8e0ed27 27px 28px, transparent 30px 49px),
     radial-gradient(ellipse at 75% 10%, #424953, transparent 70%), #1d2026;
 }
-#social .v8-social-card :is(.story-copy, .v8-brunch-card-copy) {
+#social .v8-social-card .story-copy {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -540,76 +529,6 @@
   .v8-award-title { background: none; color: CanvasText; }
 }
 
-.v8-nav-panel {
-  position: absolute;
-  z-index: 30;
-  top: calc(100% + 8px);
-  right: 0;
-  width: min(610px, 100%);
-  max-height: calc(100dvh - 105px);
-  overflow: auto;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: clamp(16px, 2vw, 28px);
-  padding: clamp(14px, 2.1vw, 27px);
-  border: 1px solid var(--v3-border);
-  border-radius: 15px;
-  --nav-panel-surface: #fbfbfc;
-  --nav-panel-ink: #24262b;
-  --nav-panel-heading: #51545d;
-  background: var(--nav-panel-surface);
-  color: var(--nav-panel-ink);
-  box-shadow: 0 18px 48px #0004;
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-.v8-nav-panel[data-open="true"] { opacity: 1; visibility: visible; pointer-events: auto; }
-:root[data-festival-theme="night"] .v8-nav-panel {
-  --nav-panel-surface: #1b1d21;
-  --nav-panel-ink: #f2f3f5;
-  --nav-panel-heading: #c4c8ce;
-}
-.festival-header .v8-nav-panel nav { display: grid; align-content: start; justify-content: stretch; gap: 0; }
-.v8-nav-panel nav p {
-  margin: 0 0 .3rem;
-  padding: .35rem .55rem .6rem;
-  border-bottom: 1px solid var(--v3-border);
-  font-size: .76rem;
-  font-weight: 730;
-  color: var(--nav-panel-heading);
-  letter-spacing: .055em;
-  text-transform: uppercase;
-}
-.festival-header .v8-nav-panel nav a {
-  display: flex;
-  align-items: center;
-  padding: .35rem .55rem;
-  min-height: 39px;
-  border-radius: 6px;
-  font-size: clamp(1rem, 1.85vw, 1.18rem);
-  font-weight: 700;
-  color: var(--nav-panel-ink);
-  text-decoration: none;
-  overflow-wrap: anywhere;
-}
-.festival-header .v8-nav-panel nav a:is(:hover,:focus-visible,[aria-current="page"]) {
-  color: var(--nav-panel-ink);
-  background: color-mix(in srgb, var(--isfd-night-action) 16%, var(--nav-panel-surface));
-}
-.festival-header .v8-nav-panel nav a:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: -2px;
-}
-.festival-header .v8-nav-panel nav a[aria-current="page"] { box-shadow: inset 3px 0 var(--isfd-night-action); }
-@media (prefers-reduced-motion: no-preference) {
-  .v8-nav-panel { transform: translateY(-5px); transition: opacity 180ms ease, transform 180ms ease, visibility 0s 180ms; }
-  .v8-nav-panel[data-open="true"] { transform: translateY(0); transition-delay: 0s; }
-}
-@media (max-width: 520px) {
-  .v8-nav-panel { grid-template-columns: 1fr; gap: 12px; }
-  .festival-header .v8-nav-panel nav a { min-height: 44px; }
-}
 .v8-people-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 2vw, 24px); }
 .editorial-profile { min-width: 0; overflow: hidden; border-color: var(--v3-border); }
 .editorial-profile > figure { margin: 0; display: block; aspect-ratio: auto; background: none; }
@@ -1030,7 +949,7 @@
 :is(.v8-exhibition-perspectives button, .v8-beyond-card):active { filter: brightness(1.06); }
 
 /* Preserve the three-event composition beneath the documentary feature. */
-#social .v8-social-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#social .v8-social-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #social .v8-social-card { height: 100%; }
 #social .v8-social-card .social-key-visual--taxidrivers-exhibition img {
   width: 100%; height: 100%; padding: 0; object-fit: cover;

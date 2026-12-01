@@ -30,7 +30,8 @@ main[data-section="my-festival"] .page-body > h1 {
 .my-festival-toolbar p { max-width: 57ch; font-size: .8rem; color: var(--muted); margin: 0; }
 .my-festival-scroll { overflow-x: auto; min-width: 0; padding-bottom: 12px; }
 .my-festival-days { gap: 10px; align-items: start; }
-.my-festival-calendar { display: grid; grid-template-columns: repeat(7, minmax(152px, 1fr)); }
+.my-festival-calendar { display: grid; grid-template-columns: repeat(var(--festival-days), minmax(152px, 1fr)); }
+.my-festival-calendar > [data-unscheduled] { grid-column: 1 / -1; }
 .my-festival .my-festival-day {
   min-width: 0; padding: 0; margin: 0; border: 0;
   border-top: 1px solid var(--v3-border); background: transparent;
@@ -84,7 +85,7 @@ main[data-section="my-festival"] .page-body > h1 {
 .my-festival :focus-visible { outline: 2px solid var(--v3-action); outline-offset: 3px; }
 .planner-shortlist { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; padding: 10px 14px; border: 1px solid var(--v3-border); border-radius: 24px; color: inherit; }
 @media (max-width: 1100px) and (min-width: 601px) {
-  .my-festival-calendar { grid-template-columns: repeat(7, minmax(180px, 1fr)); }
+  .my-festival-calendar { grid-template-columns: repeat(var(--festival-days), minmax(180px, 1fr)); }
 }
 @media (max-width: 600px) {
   .my-festival-calendar { grid-template-columns: minmax(0, 1fr); }

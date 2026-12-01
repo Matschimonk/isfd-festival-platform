@@ -11,7 +11,6 @@ import {
   Users,
 } from "lucide-react";
 import {
-  days,
   l,
   visible,
   plannedEvents,
@@ -41,7 +40,7 @@ import { ArchiveTrailer } from "./ArchiveTrailer";
 import { link } from "./routes";
 import { clearedTrailer } from "./FilmDiscovery";
 import { releaseV61 } from "./release-mode";
-import { isSoftLanding, SoftLandingCard } from "./SoftLanding";
+import { festivalDayDate, festivalDayLabel, festivalDays } from "./festival-dates";
 import { AfterPartyArtwork, afterPartyReferenceLabel, exhibitionArtwork, exhibitionArtworkCredit } from "./BeyondTheScreen";
 import { photoReviewEnabled } from "./ReviewPhoto";
 
@@ -78,10 +77,12 @@ export function WeekOverview({ data, locale }: Props) {
     <EditorialSection title={ui.week[locale]} id="week">
       <p>{ui.outline[locale]}</p>
       <div className="editorial-week">
-        {festivalWeek.map(({ title, line }, i) => (
+        {festivalDays.map(({ index: i, date }) => {
+          const { title, line } = festivalWeek[i];
+          return (
           <details key={i} name="festival-week">
             <summary>
-              <span className="eyebrow">{days[i][locale]}</span>
+              <span className="eyebrow">{festivalDayLabel(date, locale, "full")}</span>
               <strong>{title[locale]}</strong>
               <span className="week-indicator" aria-hidden="true" />
             </summary>
@@ -97,7 +98,8 @@ export function WeekOverview({ data, locale }: Props) {
               </EditorialLink>
             </div>
           </details>
-        ))}
+          );
+        })}
       </div>
     </EditorialSection>
   );
@@ -264,7 +266,7 @@ export function GenreExplorer({ data, locale }: Props) {
             <button type="button" disabled={!selected.length} onClick={() => setSelected([])}>{x.clear[locale]}</button>
           </div>
         </div>
-        <p role="status">{catalogueCopy.count[locale]} · {results.length}</p>
+        <p id="line-up" role="status">{catalogueCopy.count[locale]} · {results.length}</p>
         {results.length ? <ul className="card-grid film-grid v8-catalogue-grid" id="lineup">
           {results.map((film) => <li key={film.id}><FilmCard catalogue film={film} locale={locale} /></li>)}
         </ul> : <p>{x.genreEmpty[locale]}</p>}
@@ -273,15 +275,16 @@ export function GenreExplorer({ data, locale }: Props) {
   );
 }
 
-export function SocialProgramme({ data, locale }: Props) {
+export function SocialProgramme({ locale }: { locale: Locale }) {
   const headingPrefix = useId();
-  const brunch = plannedEvents(data).find(isSoftLanding);
   return (
     <section className="editorial-section" id="social" aria-labelledby="social-title">
       <h2 id="social-title">{x.social[locale]}</h2>
       <DocumentaryExcerpt clip="gathering" locale={locale} />
       <div className="editorial-grid v8-social-grid">
-        {socialHighlights.map(({ id, day, title, description }) => (
+        {socialHighlights.map(({ id, day, title, description }) => {
+          const date = festivalDayDate(day);
+          return (
           <a className="story-card v8-social-card" key={id} href={link(locale, "programme", id)}
             aria-labelledby={`${headingPrefix}-${id}`}>
             <div className={`social-key-visual social-key-visual--${id}`} aria-hidden="true">
@@ -291,7 +294,9 @@ export function SocialProgramme({ data, locale }: Props) {
               )}
             </div>
             <div className="story-copy">
-              <p className="eyebrow v8-social-day">{days[day][locale]}</p>
+              {date && <p className="eyebrow v8-social-day">
+                {festivalDayLabel(date, locale, "full")}
+              </p>}
               <h3 id={`${headingPrefix}-${id}`}>{title[locale]}</h3>
               <p>{description[locale]}</p>
               <small className="v8-social-status">{x.proposed[locale]}</small>
@@ -303,8 +308,8 @@ export function SocialProgramme({ data, locale }: Props) {
               </span>
             </div>
           </a>
-        ))}
-        {brunch && <SoftLandingCard event={brunch} locale={locale} preview />}
+          );
+        })}
       </div>
     </section>
   );

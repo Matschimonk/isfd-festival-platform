@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import { readJson, validateContent } from "./validate-content.mjs";
 
 export const root = fileURLToPath(new URL("../", import.meta.url));
-export const fixturePath = join(root, "editorial/v62.snapshot.json");
+export const fixturePath = join(root, "editorial/v83.snapshot.json");
 export const mediaPath = join(root, "release/v62.media.v1.json");
 export const media = readJson(mediaPath);
 export const routes = readJson(join(root, "release/v62.routes.v1.json"));

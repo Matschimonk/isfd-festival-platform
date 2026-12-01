@@ -1,9 +1,11 @@
+import { FestivalPartners } from "./FestivalPartners";
+import { festivalDayLabel, festivalDays } from "./festival-dates";
 import { ReviewPhoto, photoReviewEnabled } from "./ReviewPhoto";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ArrowUpRight, Aperture, Play, QrCode } from "lucide-react";
 import { l, visible, type Festival, type Locale } from "./content";
 import { link } from "./routes";
-import { ui } from "./copy";
+import { afterpartyAccess, ui } from "./copy";
 import { FilmCard } from "./Experience";
 import { releaseV61 } from "./release-mode";
 import { festivalTrailerId, festivalTrailerUrl } from "./festival-trailer";
@@ -59,16 +61,6 @@ const copy = {
       "Redaktion und Gastfreundschaft",
     ),
   ],
-  historic: l(
-    "2026 festival partners",
-    "Partner del festival 2026",
-    "Festivalpartner 2026",
-  ),
-  sponsor: l(
-    "2026 main sponsor",
-    "Sponsor principale 2026",
-    "Hauptsponsor 2026",
-  ),
   deck: l(
     "Partnership presentation",
     "Presentazione per i partner",
@@ -248,16 +240,7 @@ export function PartnersPreview({ locale }: { locale: Locale }) {
           </article>
         ))}
       </div>
-      <section>
-        <h2>{copy.historic[locale]}</h2>
-        <p>TaxiDrivers · INSURGENCE ({copy.sponsor[locale]})</p>
-        <a
-          className="editorial-link"
-          href="https://www.italyshortfilmdays.com/en/about"
-        >
-          {ui.source[locale]} <ArrowUpRight size={16} />
-        </a>
-      </section>
+      <FestivalPartners locale={locale} />
       <section className="v3-chapter-card">
         <h2>{copy.deck[locale]}</h2>
         {partnerDeck ? (
@@ -357,7 +340,15 @@ export function NewsletterPreview({ locale }: { locale: Locale }) {
 
 const ticketCategories = [
   { label: l("Single screening", "Singola proiezione", "Einzelvorführung") },
-  { label: l("Festival pass", "Pass festival", "Festivalpass") },
+  { label: l("Five-day Festival Pass", "Pass festival di cinque giorni", "Festivalpass für fünf Tage") },
+  ...festivalDays.map(({ date }) => ({
+    date,
+    label: l(
+      `${festivalDayLabel(date, "en")} Day Pass`,
+      `Pass giornaliero · ${festivalDayLabel(date, "it")}`,
+      `Tagespass · ${festivalDayLabel(date, "de")}`,
+    ),
+  })),
   {
     label: l(
       "Workshop registration",
@@ -367,6 +358,7 @@ const ticketCategories = [
   },
 ] as {
   label: ReturnType<typeof l>;
+  date?: string;
   paymentLink?: `https://buy.stripe.com/${string}`;
 }[];
 
@@ -395,8 +387,9 @@ export function TicketsPreview({ locale }: { locale: Locale }) {
     <div className="v3-chapter v8-tickets">
       <div className="v8-ticket-intro" data-photo={photoReviewEnabled || undefined}>
         <div className="v8-ticket-copy">
-          <p className="eyebrow">{ui.dates[locale]}</p>
+          <p className="eyebrow">{ui.date[locale]}</p>
           <p className="v3-lede">{copy.ticketPitch[locale]}</p>
+          <p>{ui.exact[locale]}</p>
           <p>{copy.ticketPending[locale]}</p>
         </div>
         {photoReviewEnabled && <div className="v8-ticket-image">
@@ -413,11 +406,15 @@ export function TicketsPreview({ locale }: { locale: Locale }) {
                 {ui.ticket[locale]}
               </a>
             ) : (
-              <p>{ui.dates[locale]}</p>
+              <p>{category.date ? festivalDayLabel(category.date, locale, "full") : ui.dates[locale]}</p>
             )}
           </article>
         ))}
       </div>
+      <section className="v3-chapter-card">
+        <h2>{l("Saturday Afterparty", "Afterparty del sabato", "Afterparty am Samstag")[locale]}</h2>
+        <p>{afterpartyAccess[locale]}</p>
+      </section>
       {!releaseV61 && <section className="v3-chapter-card" id="ticket-demo">
         <h2>{copy.ticketDemo[locale]}</h2>
         <p>{copy.demoNote[locale]}</p>

@@ -2,6 +2,10 @@ import { readFileSync } from "node:fs";
 
 export const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
 export const contentSchema = readJson(new URL("../editorial/export.v1.schema.json", import.meta.url));
+const festival2027 = readJson(new URL("../src/festival-2027.json", import.meta.url));
+const plannedDates = new Map(festival2027.dates.map((date) =>
+  [(new Date(date + "T00:00:00Z").getUTCDay() + 6) % 7, date],
+));
 
 const matchesType = {
   array: Array.isArray,
@@ -120,6 +124,15 @@ export function validateContent(snapshot, assets) {
         checkAsset(path, record);
       }
     }
+  }
+  for (const event of [...festival.events, ...festival.workshops]) {
+    if (event.edition !== festival2027.year) continue;
+    const date = plannedDates.get(event.day);
+    check(
+      date ? !event.date || event.date === date : event.day === -1 && event.category === "exhibitions" && !event.date,
+      event,
+      "event is outside the configured festival programme",
+    );
   }
   uniqueIds(snapshot.legacyJournalAliases, "journal aliases");
   for (const alias of snapshot.legacyJournalAliases) {

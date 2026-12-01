@@ -18,7 +18,6 @@ import "./v6-motion.css";
 import "./awards.css";
 import "./cinematic-polish.css";
 import "./public-experience.css";
-import "./soft-landing.css";
 import "./beyond-the-screen.css";
 import { releaseV61, v6Development } from "./release-mode";
 import { installVideoPlayback } from "./video-playback";

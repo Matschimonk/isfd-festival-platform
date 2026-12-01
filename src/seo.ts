@@ -1,6 +1,6 @@
+import { festivalDayDate, festivalDayLabel, festivalYear } from "./festival-dates";
 import {
   categories,
-  days,
   l,
   localizedEditorialText,
   locales,
@@ -52,7 +52,7 @@ const descriptions = {
     "Pressemitteilungen, Interviews und redaktionelle Beiträge zum Festival.",
   ),
   venues: ui.venuePending,
-  tickets: ui.sale,
+  tickets: ui.outline,
   festival: ui.mission,
   archive: l(
     "Explore the films, screenings, venues and awards from the festival’s first edition in 2026.",
@@ -102,7 +102,8 @@ export function pageMetadata(
         .filter(Boolean)
         .join(" · ");
   } else if (event) {
-    title = `${t(event.title)} · ${t(days[event.day])}`;
+    const date = event.date ?? (event.edition === festivalYear ? festivalDayDate(event.day) : undefined);
+    title = [t(event.title), date && festivalDayLabel(date, locale, "full")].filter(Boolean).join(" · ");
     description = [
       title,
       t(categories[event.category]),

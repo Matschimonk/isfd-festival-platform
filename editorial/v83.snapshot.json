@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "v6-2-12b6ceba",
+  "snapshotId": "v8-3-five-day-2027",
   "locales": [
     "it",
     "de",
@@ -12,9 +12,9 @@
         "id": "2027",
         "year": 2027,
         "label": {
-          "en": "June 2027 · Berlin",
-          "it": "Giugno 2027 · Berlino",
-          "de": "Juni 2027 · Berlin"
+          "en": "2027 · Berlin",
+          "it": "2027 · Berlino",
+          "de": "2027 · Berlin"
         },
         "status": "published"
       },
@@ -591,104 +591,49 @@
     ],
     "events": [
       {
-        "id": "press-conference",
-        "day": 0,
-        "category": "press",
-        "title": {
-          "en": "Press conference",
-          "it": "Conferenza stampa",
-          "de": "Pressekonferenz"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "press-interviews",
-        "day": 0,
-        "category": "press",
-        "title": {
-          "en": "Press interviews",
-          "it": "Interviste per la stampa",
-          "de": "Presseinterviews"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "social",
-        "day": 0,
-        "category": "press",
-        "title": {
-          "en": "Social media production",
-          "it": "Produzione di contenuti per i social",
-          "de": "Produktion von Social-Media-Inhalten"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "premiere",
-        "day": 0,
-        "category": "screenings",
-        "title": {
-          "en": "Podcast premiere / first screening",
-          "it": "Debutto del podcast / prima proiezione",
-          "de": "Podcast-Premiere / erste Filmvorführung"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "opening",
-        "day": 0,
-        "category": "community",
-        "title": {
-          "en": "Festival programme introduction",
-          "it": "Presentazione del programma",
-          "de": "Vorstellung des Festivalprogramms"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
         "id": "school-films",
         "day": 1,
         "category": "schools",
         "title": {
-          "en": "School screenings",
-          "it": "Proiezioni per le scuole",
-          "de": "Schulvorführungen"
+          "en": "School Programme",
+          "it": "Programma scuole",
+          "de": "Schulprogramm"
+        },
+        "description": {
+          "en": "The festival is planned to begin with short films and film education for school groups.",
+          "it": "Il festival dovrebbe iniziare con cortometraggi e attività di educazione al cinema per le classi.",
+          "de": "Zum Auftakt sind Kurzfilme und Filmbildung für Schulklassen vorgesehen."
         },
         "confirmation": "concept",
         "edition": 2027,
         "status": "published"
       },
       {
-        "id": "film-education",
+        "id": "tue-screenings",
         "day": 1,
-        "category": "schools",
+        "category": "screenings",
         "title": {
-          "en": "Film education",
-          "it": "Educazione al cinema",
-          "de": "Filmvermittlung"
+          "en": "Short-film screenings",
+          "it": "Proiezioni di cortometraggi",
+          "de": "Kurzfilmvorführungen"
         },
         "confirmation": "concept",
         "edition": 2027,
         "status": "published"
       },
       {
-        "id": "student-discussions",
+        "id": "press-opportunity",
         "day": 1,
-        "category": "schools",
+        "category": "press",
         "title": {
-          "en": "Student discussions",
-          "it": "Discussioni con le classi",
-          "de": "Gespräche mit Schulklassen"
+          "en": "Press Opportunity",
+          "it": "Incontri con la stampa",
+          "de": "Pressegespräche"
+        },
+        "description": {
+          "en": "Press and media opportunities are planned as part of the opening day. Access details will follow.",
+          "it": "Il giorno di apertura prevede uno spazio per stampa e media. Le modalità di accesso saranno comunicate in seguito.",
+          "de": "Für den Auftakttag sind Angebote für Presse und Medien vorgesehen. Informationen zum Zugang folgen."
         },
         "confirmation": "concept",
         "edition": 2027,
@@ -697,10 +642,10 @@
       {
         "id": "school-guests",
         "day": 1,
-        "category": "schools",
+        "category": "talks",
         "title": {
-          "en": "Filmmaker encounters",
-          "it": "Incontri con chi fa cinema",
+          "en": "Encounters with filmmakers",
+          "it": "Incontri con gli autori",
           "de": "Begegnungen mit Filmschaffenden"
         },
         "confirmation": "concept",
@@ -708,78 +653,13 @@
         "status": "published"
       },
       {
-        "id": "young-workshops",
+        "id": "opening",
         "day": 1,
-        "category": "schools",
+        "category": "community",
         "title": {
-          "en": "Kids’ workshops",
-          "it": "Laboratori per bambini",
-          "de": "Workshops für Kinder"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "actor-talks",
-        "day": 2,
-        "category": "talks",
-        "title": {
-          "en": "Actor Talks",
-          "it": "Incontri con attori e attrici",
-          "de": "Gespräche mit Schauspielenden"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "director-talks",
-        "day": 2,
-        "category": "talks",
-        "title": {
-          "en": "Director Talks",
-          "it": "Incontri con registi e registe",
-          "de": "Regiegespräche"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "podcast-studio",
-        "day": 2,
-        "category": "talks",
-        "title": {
-          "en": "Podcast Studio",
-          "it": "Studio podcast",
-          "de": "Podcaststudio"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "industry-interviews",
-        "day": 2,
-        "category": "talks",
-        "title": {
-          "en": "Industry interviews",
-          "it": "Interviste con professionisti del settore",
-          "de": "Interviews mit Fachleuten aus der Filmbranche"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "workshops",
-        "day": 2,
-        "category": "workshops",
-        "title": {
-          "en": "Workshops",
-          "it": "Laboratori",
-          "de": "Workshops"
+          "en": "Opening Evening",
+          "it": "Serata di apertura",
+          "de": "Eröffnungsabend"
         },
         "confirmation": "concept",
         "edition": 2027,
@@ -799,13 +679,52 @@
         "status": "published"
       },
       {
+        "id": "director-talks",
+        "day": 2,
+        "category": "talks",
+        "title": {
+          "en": "Filmmaker conversations",
+          "it": "Incontri con gli autori",
+          "de": "Gespräche mit Filmschaffenden"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
         "id": "industry-networking",
         "day": 2,
         "category": "industry",
         "title": {
-          "en": "Professional meetings and networking",
-          "it": "Incontri professionali e networking",
+          "en": "Industry encounters and networking",
+          "it": "Incontri di settore e networking",
           "de": "Branchentreffen und Vernetzung"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "podcast-studio",
+        "day": 2,
+        "category": "talks",
+        "title": {
+          "en": "Podcast Studio",
+          "it": "Studio podcast",
+          "de": "Podcaststudio"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "workshops",
+        "day": 2,
+        "category": "workshops",
+        "title": {
+          "en": "Workshops",
+          "it": "Laboratori",
+          "de": "Workshops"
         },
         "confirmation": "concept",
         "edition": 2027,
@@ -853,6 +772,19 @@
         "status": "published"
       },
       {
+        "id": "actor-talks",
+        "day": 3,
+        "category": "talks",
+        "title": {
+          "en": "Actor Talks",
+          "it": "Incontri con attori e attrici",
+          "de": "Gespräche mit Schauspielenden"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
         "id": "fri-day",
         "day": 4,
         "category": "screenings",
@@ -885,9 +817,9 @@
         "day": 4,
         "category": "screenings",
         "title": {
-          "en": "Official Selection",
-          "it": "Selezione ufficiale",
-          "de": "Offizielle Auswahl"
+          "en": "Short-film selection",
+          "it": "Selezione dei cortometraggi",
+          "de": "Kurzfilmauswahl"
         },
         "confirmation": "concept",
         "edition": 2027,
@@ -901,6 +833,19 @@
           "en": "Filmmaker encounters",
           "it": "Incontri con chi fa cinema",
           "de": "Begegnungen mit Filmschaffenden"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
+        "id": "industry-interviews",
+        "day": 4,
+        "category": "talks",
+        "title": {
+          "en": "Industry interviews",
+          "it": "Interviste con professionisti del settore",
+          "de": "Interviews mit Fachleuten aus der Filmbranche"
         },
         "confirmation": "concept",
         "edition": 2027,
@@ -935,6 +880,19 @@
         "status": "published"
       },
       {
+        "id": "sat-awards",
+        "day": 5,
+        "category": "community",
+        "title": {
+          "en": "Festival awards",
+          "it": "Premi del festival",
+          "de": "Festivalpreise"
+        },
+        "confirmation": "concept",
+        "edition": 2027,
+        "status": "published"
+      },
+      {
         "id": "afterparty",
         "day": 5,
         "category": "social",
@@ -943,6 +901,7 @@
           "it": "AfterParty — Raw Drivers Social Bar",
           "de": "AfterParty — Raw Drivers Social Bar"
         },
+        "period": "night",
         "confirmation": "concept",
         "edition": 2027,
         "status": "published",
@@ -953,65 +912,8 @@
         }
       },
       {
-        "id": "brunch",
-        "day": 6,
-        "category": "social",
-        "title": {
-          "en": "SoftLanding — Sunday Brunch",
-          "it": "SoftLanding — Brunch della domenica",
-          "de": "SoftLanding — Sonntagsbrunch"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published",
-        "description": {
-          "en": "One last table for the people and stories of the week.",
-          "it": "Un’ultima tavola per le persone e le storie della settimana.",
-          "de": "Ein letzter gemeinsamer Tisch für die Menschen und Geschichten der Woche."
-        }
-      },
-      {
-        "id": "contributors",
-        "day": 6,
-        "category": "community",
-        "title": {
-          "en": "Filmmakers, participants and contributors",
-          "it": "Registi, partecipanti e persone che hanno contribuito",
-          "de": "Filmschaffende, Teilnehmende und Mitwirkende"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "partners",
-        "day": 6,
-        "category": "community",
-        "title": {
-          "en": "Partners and collaborators",
-          "it": "Partner e collaboratori",
-          "de": "Partner und Kooperationsbeteiligte"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
-        "id": "wrap",
-        "day": 6,
-        "category": "community",
-        "title": {
-          "en": "Informal networking and festival wrap-up",
-          "it": "Networking informale e chiusura del festival",
-          "de": "Informeller Austausch und Festivalausklang"
-        },
-        "confirmation": "concept",
-        "edition": 2027,
-        "status": "published"
-      },
-      {
         "id": "taxidrivers-exhibition",
-        "day": 5,
+        "day": -1,
         "title": {
           "en": "TaxiDrivers Exhibition",
           "it": "Mostra TaxiDrivers",
@@ -1024,7 +926,8 @@
         },
         "edition": 2027,
         "status": "published",
-        "category": "exhibitions"
+        "category": "exhibitions",
+        "confirmation": "concept"
       }
     ],
     "venues": [

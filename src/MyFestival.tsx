@@ -1,11 +1,13 @@
+import { festivalDayDate, festivalDayLabel, festivalDays, festivalLength } from "./festival-dates";
 import { useEffect, useRef, useState } from "react";
 import { Bookmark, CalendarDays, Check, List, Minus, Moon, Sun } from "lucide-react";
-import { categories, days, isConfirmedEvent, l, plannedEvents, visible, type Category, type FilmGenre, type Festival, type Locale } from "./content";
+import { categories, isConfirmedEvent, l, plannedEvents, visible, type Category, type FilmGenre, type Festival, type Locale } from "./content";
 import { SaveEvent, updateSavedEvents, useSavedEvents } from "./planner-saved";
 import { selectionId, toggleWeekday, weekdaySelection } from "./planner-selection";
 import { comparePlannerEvents, plannerConflicts, plannerDay } from "./planner-schedule";
 import { genres } from "./experience-content";
 import { link } from "./routes";
+import { ui } from "./copy";
 
 const copy = {
   all: l("All Programme", "Tutto il Programma", "Gesamtes Programm"),
@@ -50,7 +52,7 @@ const copy = {
   confirmed: l("Confirmed", "Confermato", "Bestätigt"),
   details: l("Event details", "Dettagli dell’evento", "Veranstaltungsdetails"),
   conflict: l("Overlaps with", "Si sovrappone a", "Überschneidet sich mit"),
-  provisional: l("Proposed weekdays. Confirmed dates and times will appear when available.", "Giorni proposti. Date e orari confermati saranno mostrati quando disponibili.", "Vorgeschlagene Wochentage. Bestätigte Daten und Zeiten werden ergänzt, sobald sie vorliegen."),
+
 };
 
 export function MyFestival(props: { data: Festival; locale: Locale }) {
@@ -64,7 +66,7 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
   const [savedOnly, setSavedOnly] = useState(initialSavedOnly);
   const [renderSavedOnly, setRenderSavedOnly] = useState(initialSavedOnly);
   const [view, setView] = useState<"week" | "day" | "list">("week");
-  const [day, setDay] = useState(0);
+  const [day, setDay] = useState(festivalDays[0].index);
   const [category, setCategory] = useState<Category | "">("");
   const [period, setPeriod] = useState("both");
   const [venueId, setVenueId] = useState("");
@@ -89,7 +91,7 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
   useEffect(() => {
     const sync = () => {
       const match = /^#day-([0-6])$/.exec(location.hash);
-      if (match) { setDay(Number(match[1])); setView("day"); }
+      if (match && festivalDayDate(Number(match[1]))) { setDay(Number(match[1])); setView("day"); }
     };
     sync(); window.addEventListener("hashchange", sync);
     return () => window.removeEventListener("hashchange", sync);
@@ -104,7 +106,7 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
   const matches = source.filter(event => (!renderSavedOnly || saved.has(selectionId(event))) &&
     (!category || event.category === category) && (period === "both" || event.period === period) &&
     (!venueId || venueFor(event)?.id === venueId) && (!genre || filmsFor(event).some(film => film.verifiedGenres?.includes(genre))));
-  const indexes = view === "day" ? [day] : [...days.map((_, index) => index), ...(matches.some(event => plannerDay(event) === -1) ? [-1] : [])];
+  const indexes = view === "day" ? [day] : [...festivalDays.map(({ index }) => index), ...(matches.some(event => plannerDay(event) === -1) ? [-1] : [])];
   const visibleCount = matches.filter(event => view !== "day" || plannerDay(event) === day).length;
   function explore(index: number) { setSavedOnly(false); changeView("day", index); }
   return <section id="planner" className="my-festival unified-programme planner" aria-labelledby="my-festival-heading">
@@ -122,10 +124,10 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
         <button type="button" aria-pressed={view === "day"} onClick={() => changeView("day")}>{copy.day[locale]}</button>
         <button type="button" aria-pressed={view === "list"} onClick={() => changeView("list")}><List size={17} aria-hidden="true" /> {copy.list[locale]}</button>
       </div>
-      <p>{copy.provisional[locale]}</p>
+      <p>{ui.outline[locale]}</p>
     </div>
     {view === "day" && <div className="planner-days" role="group" aria-label={copy.day[locale]}>
-      {days.map((label, index) => <button key={index} type="button" aria-pressed={day === index} onClick={() => changeView("day", index)}>{label[locale]}</button>)}
+      {festivalDays.map(({ index, date }) => <button key={index} type="button" aria-pressed={day === index} onClick={() => changeView("day", index)}>{festivalDayLabel(date, locale)}</button>)}
     </div>}
     <div className="unified-filters timetable-interactive">
       <label>{copy.category[locale]}<select value={category} onChange={e => setCategory(e.target.value as Category | "")}>
@@ -155,15 +157,19 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
     <p className="unified-hint">{copy.bulkHint[locale]}</p>
     <p className="unified-count" role="status">{copy.shown[locale]} · {visibleCount}</p>
     <div className="my-festival-scroll" tabIndex={view === "week" ? 0 : undefined} role="region" aria-label={copy.view[locale]}>
-      <div className={"my-festival-days my-festival-" + (view === "week" ? "calendar" : "list")}>
+      <div className={"my-festival-days my-festival-" + (view === "week" ? "calendar" : "list")}
+        style={{ "--festival-days": festivalLength } as React.CSSProperties}>
         {indexes.map(index => {
+          const date = festivalDayDate(index);
+          const dayLabel = date ? festivalDayLabel(date, locale, "full") : copy.unscheduled[locale];
           const allDay = source.filter(event => plannerDay(event) === index);
           const state = weekdaySelection(allDay, saved);
           const entries = matches.filter(event => plannerDay(event) === index);
-          return <section key={index} className="my-festival-day" data-empty={!entries.length} aria-label={index < 0 ? copy.unscheduled[locale] : days[index][locale]}>
-            <div className="unified-day-heading"><h3>{index < 0 ? copy.unscheduled[locale] : days[index][locale]}</h3>
+          return <section key={index} className="my-festival-day" data-empty={!entries.length}
+            data-unscheduled={index < 0 || undefined} aria-label={dayLabel}>
+            <div className="unified-day-heading"><h3>{dayLabel}</h3>
               <div><span>{state.count}/{allDay.length}</span><button type="button" role="checkbox" aria-checked={state.checked} disabled={!allDay.length}
-                aria-label={(index < 0 ? copy.unscheduled[locale] : days[index][locale]) + " · " + copy.bulk[locale]}
+                aria-label={(dayLabel) + " · " + copy.bulk[locale]}
                 onClick={() => updateSavedEvents(current => toggleWeekday(allDay, current))}>
                 {state.checked === "mixed" ? <Minus size={15} aria-hidden="true" /> : state.checked ? <Check size={15} aria-hidden="true" /> : <Bookmark size={15} aria-hidden="true" />}
               </button></div>

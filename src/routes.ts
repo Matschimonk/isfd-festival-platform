@@ -1,13 +1,13 @@
 import {
   defaultLocale,
   isLocale,
+  publicFestivalEvent,
   visible,
   type EditorialStatus,
   type Festival,
   type Locale,
 } from "./content";
 import { pages } from "./copy";
-import { softLandingId, softLandingSlug } from "./soft-landing";
 
 function siteOrigin(value: string) {
   const url = new URL(value);
@@ -35,14 +35,8 @@ const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const isPage = (value: string): value is Page => Object.hasOwn(pages, value);
 
 export function link(locale: Locale, page: Page = "home", id?: string) {
-  const slug = page === "programme" && id === softLandingId ? softLandingSlug : id;
-  return `/${locale}/${page === "home" ? "" : page + "/"}${slug ? slug + "/" : ""}`;
+  return `/${locale}/${page === "home" ? "" : page + "/"}${id ? id + "/" : ""}`;
 }
-
-const eventId = (page: Page, id?: string) =>
-  page === "programme" && id === softLandingSlug ? softLandingId : id;
-
-export const legacySoftLandingPath = (locale: Locale) => `/${locale}/programme/${softLandingId}/`;
 
 export function pathRoute(pathname: string) {
   const path = pathname.replace(/\/index\.html$/, "/").replace(/\/?$/, "/");
@@ -52,10 +46,10 @@ export function pathRoute(pathname: string) {
     !isPage(section) ||
     rest.length ||
     (id !== undefined && !slug.test(id)) ||
-    (link(lang, section, id) !== path && path !== legacySoftLandingPath(lang))
+    link(lang, section, id) !== path
   )
     return;
-  return { locale: lang, route: { page: section, id: eventId(section, id) } };
+  return { locale: lang, route: { page: section, id: id } };
 }
 
 export function legacyRoute(params: URLSearchParams, preferred: Locale) {
@@ -65,7 +59,7 @@ export function legacyRoute(params: URLSearchParams, preferred: Locale) {
   const id = params.get("id");
   const route =
     isPage(section) && (id === null || slug.test(id))
-      ? { page: section, id: eventId(section, id ?? undefined) }
+      ? { page: section, id: id ?? undefined }
       : null;
   return { locale, route };
 }
@@ -77,7 +71,7 @@ export function publishedRoutes(data: Festival): Route[] {
       .filter(visible)
       .map(({ id }) => ({ page: "films" as const, id })),
     ...data.events
-      .filter(visible)
+      .filter(publicFestivalEvent)
       .map(({ id }) => ({ page: "programme" as const, id })),
     ...data.venues
       .filter(visible)
@@ -106,7 +100,7 @@ export function resolvePage(data: Festival, route: Route | null) {
     records: T[],
   ) => records.find((record) => record.id === id && visible(record));
   const film = id && page === "films" ? published(data.films) : undefined;
-  const event = id && page === "programme" ? published(data.events) : undefined;
+  const event = id && page === "programme" ? data.events.find((event) => event.id === id && publicFestivalEvent(event)) : undefined;
   const venue = id && page === "venues" ? published(data.venues) : undefined;
   const article = id && page === "media" ? published(data.articles) : undefined;
   const story =

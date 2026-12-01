@@ -1,13 +1,14 @@
 import {
   l,
-  events,
   type Festival,
   type FestivalRepository,
   type Film,
   type Screening,
 } from "./content";
 
-import { socialHighlights } from "./experience-content";
+import snapshot from "../editorial/v83.snapshot.json";
+import { ui } from "./copy";
+import { festivalStart, festivalEnd } from "./festival-dates";
 import { journal } from "./journal-content";
 
 const experience = "https://www.italyshortfilmdays.com/en/experience";
@@ -167,11 +168,9 @@ const festival: Festival = {
     {
       id: "2027",
       year: 2027,
-      label: l(
-        "June 2027 · Berlin",
-        "Giugno 2027 · Berlino",
-        "Juni 2027 · Berlin",
-      ),
+      label: ui.date,
+      starts: festivalStart,
+      ends: festivalEnd,
       status: published,
     },
     {
@@ -190,26 +189,7 @@ const festival: Festival = {
   ],
   films: blocks.flat(),
   screenings,
-  events: [
-    ...events.map((event) => {
-      const highlight = socialHighlights.find((item) => item.id === event.id);
-      return highlight
-        ? {
-            ...event,
-            title: highlight.title,
-            description: highlight.description,
-          }
-        : event;
-    }),
-    ...socialHighlights
-      .filter((item) => item.id === "taxidrivers-exhibition")
-      .map((item) => ({
-        ...item,
-        edition: 2027,
-        status: "published" as const,
-        category: "exhibitions" as const,
-      })),
-  ],
+  events: snapshot.festival.events as Festival["events"],
   venues: [
     {
       id: "lichtblick",

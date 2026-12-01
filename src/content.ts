@@ -1,3 +1,5 @@
+import { festivalDayDate, festivalYear } from "./festival-dates.ts";
+
 export const locales = ["it", "de", "en"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
@@ -240,15 +242,6 @@ export const localizedEditorialText = (
   copy: Partial<LocalizedContent> | undefined,
   locale: Locale,
 ) => copy?.[locale]?.trim() || undefined;
-export const days = [
-  l("Monday", "Lunedì", "Montag"),
-  l("Tuesday", "Martedì", "Dienstag"),
-  l("Wednesday", "Mercoledì", "Mittwoch"),
-  l("Thursday", "Giovedì", "Donnerstag"),
-  l("Friday", "Venerdì", "Freitag"),
-  l("Saturday", "Sabato", "Samstag"),
-  l("Sunday", "Domenica", "Sonntag"),
-];
 export const categories: Record<Category, LocalizedContent> = {
   press: l("Press", "Stampa", "Presse"),
   education: l("Education", "Formazione", "Filmbildung"),
@@ -261,277 +254,17 @@ export const categories: Record<Category, LocalizedContent> = {
   exhibitions: l("Exhibitions", "Mostre", "Ausstellungen"),
   social: l("Social events", "Eventi sociali", "Gemeinsame Veranstaltungen"),
 };
-const event = (
-  id: string,
-  day: number,
-  category: Category,
-  en: string,
-  it: string,
-  de: string,
-  period?: FestivalEvent["period"],
-): FestivalEvent => ({
-  id,
-  day,
-  category,
-  title: l(en, it, de),
-  period,
-  confirmation: "concept",
-  edition: 2027,
-  status: "published",
-});
-export const events = [
-  event(
-    "press-conference",
-    0,
-    "press",
-    "Press conference",
-    "Conferenza stampa",
-    "Pressekonferenz",
-  ),
-  event(
-    "press-interviews",
-    0,
-    "press",
-    "Press interviews",
-    "Interviste per la stampa",
-    "Presseinterviews",
-  ),
-  event(
-    "social",
-    0,
-    "press",
-    "Social media production",
-    "Produzione di contenuti per i social",
-    "Produktion von Social-Media-Inhalten",
-  ),
-  event(
-    "premiere",
-    0,
-    "screenings",
-    "Podcast premiere / first screening",
-    "Debutto del podcast / prima proiezione",
-    "Podcast-Premiere / erste Filmvorführung",
-  ),
-  event(
-    "opening",
-    0,
-    "community",
-    "Festival programme introduction",
-    "Presentazione del programma",
-    "Vorstellung des Festivalprogramms",
-  ),
-  event(
-    "school-films",
-    1,
-    "schools",
-    "School screenings",
-    "Proiezioni per le scuole",
-    "Schulvorführungen",
-  ),
-  event(
-    "film-education",
-    1,
-    "schools",
-    "Film education",
-    "Educazione al cinema",
-    "Filmvermittlung",
-  ),
-  event(
-    "student-discussions",
-    1,
-    "schools",
-    "Student discussions",
-    "Discussioni con le classi",
-    "Gespräche mit Schulklassen",
-  ),
-  event(
-    "school-guests",
-    1,
-    "schools",
-    "Filmmaker encounters",
-    "Incontri con chi fa cinema",
-    "Begegnungen mit Filmschaffenden",
-  ),
-  event(
-    "young-workshops",
-    1,
-    "schools",
-    "Kids’ workshops",
-    "Laboratori per bambini",
-    "Workshops für Kinder",
-  ),
-  event(
-    "actor-talks",
-    2,
-    "talks",
-    "Actor Talks",
-    "Incontri con attori e attrici",
-    "Gespräche mit Schauspielenden",
-  ),
-  event(
-    "director-talks",
-    2,
-    "talks",
-    "Director Talks",
-    "Incontri con registi e registe",
-    "Regiegespräche",
-  ),
-  event(
-    "podcast-studio",
-    2,
-    "talks",
-    "Podcast Studio",
-    "Studio podcast",
-    "Podcaststudio",
-  ),
-  event(
-    "industry-interviews",
-    2,
-    "talks",
-    "Industry interviews",
-    "Interviste con professionisti del settore",
-    "Interviews mit Fachleuten aus der Filmbranche",
-  ),
-  event("workshops", 2, "workshops", "Workshops", "Laboratori", "Workshops"),
-  event(
-    "masterclasses",
-    2,
-    "workshops",
-    "Masterclasses",
-    "Masterclass",
-    "Masterclasses",
-  ),
-  event(
-    "industry-networking",
-    2,
-    "industry",
-    "Professional meetings and networking",
-    "Incontri professionali e networking",
-    "Branchentreffen und Vernetzung",
-  ),
-  event(
-    "thu-day",
-    3,
-    "screenings",
-    "Daytime short-film programmes",
-    "Programmi di cortometraggi diurni",
-    "Kurzfilmprogramme tagsüber",
-    "day",
-  ),
-  event(
-    "thu-night",
-    3,
-    "screenings",
-    "Evening and night screenings",
-    "Proiezioni serali e notturne",
-    "Vorführungen am Abend und in der Nacht",
-    "night",
-  ),
-  event(
-    "thu-qa",
-    3,
-    "talks",
-    "Filmmaker Q&A",
-    "Domande e risposte con registi e registe",
-    "Publikumsgespräch mit Filmschaffenden",
-  ),
-  event(
-    "fri-day",
-    4,
-    "screenings",
-    "Daytime programmes",
-    "Programmi diurni",
-    "Tagesprogramm",
-    "day",
-  ),
-  event(
-    "fri-night",
-    4,
-    "screenings",
-    "Night programmes",
-    "Programmi notturni",
-    "Nachtprogramm",
-    "night",
-  ),
-  event(
-    "selection",
-    4,
-    "screenings",
-    "Official Selection",
-    "Selezione ufficiale",
-    "Offizielle Auswahl",
-  ),
-  event(
-    "fri-guests",
-    4,
-    "talks",
-    "Filmmaker encounters",
-    "Incontri con chi fa cinema",
-    "Begegnungen mit Filmschaffenden",
-  ),
-  event(
-    "sat-day",
-    5,
-    "screenings",
-    "Daytime screenings",
-    "Proiezioni diurne",
-    "Vorführungen tagsüber",
-    "day",
-  ),
-  event(
-    "sat-night",
-    5,
-    "screenings",
-    "Night screenings",
-    "Proiezioni notturne",
-    "Nachtvorführungen",
-    "night",
-  ),
-  event(
-    "afterparty",
-    5,
-    "social",
-    "Festival Afterparty",
-    "Festa del festival",
-    "Festival-Abschlussparty",
-  ),
-  event(
-    "brunch",
-    6,
-    "social",
-    "Community meetup",
-    "Incontro con la comunità",
-    "Treffen der Festivalgemeinschaft",
-  ),
-  event(
-    "contributors",
-    6,
-    "community",
-    "Filmmakers, participants and contributors",
-    "Registi, partecipanti e persone che hanno contribuito",
-    "Filmschaffende, Teilnehmende und Mitwirkende",
-  ),
-  event(
-    "partners",
-    6,
-    "community",
-    "Partners and collaborators",
-    "Partner e collaboratori",
-    "Partner und Kooperationsbeteiligte",
-  ),
-  event(
-    "wrap",
-    6,
-    "community",
-    "Informal networking and festival wrap-up",
-    "Networking informale e chiusura del festival",
-    "Informeller Austausch und Festivalausklang",
-  ),
-];
+export function publicFestivalEvent(event: FestivalEvent) {
+  if (!visible(event)) return false;
+  if (event.edition !== festivalYear) return true;
+  if (event.day === -1) return event.category === "exhibitions" && !event.date;
+  const date = festivalDayDate(event.day);
+  return Boolean(date && (!event.date || event.date === date));
+}
 
 /** The currently planned edition, shared by Discover and the visitor planner. */
 export function plannedEvents(data: Festival) {
-  return data.events.filter((event) => visible(event) && event.edition === 2027);
+  return data.events.filter((event) => publicFestivalEvent(event) && event.edition === festivalYear);
 }
 
 export function filterArchiveFilms(
