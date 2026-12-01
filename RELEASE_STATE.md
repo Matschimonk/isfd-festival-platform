@@ -4,12 +4,16 @@
 |---|---|
 | Repository | [Matschimonk/isfd-festival-platform](https://github.com/Matschimonk/isfd-festival-platform) |
 | Live target | [Festival development website](https://italyshortfilmdays2027.rawdrivers.org/) |
-| Production version | V8.1 Visual Refinement |
-| Source commit | `b6c3e2a2b52e5892bace822f9dba2def1269e542` |
-| Release identifier | `ISFD-V81-20261124-68e4ff61048e` |
-| Recovery ref | `codex/isfd-v8.1-verified` |
-| Deployment package SHA-256 | `f47938e3e8c0fe25fe2ad22c816ac0546639030fee2bd2e7c12ea3eff095af8d` |
-| Source directory | Canonical repository checkout. The verified V8.1 snapshot is on `codex/isfd-v8.1-verified`. |
+| Production version | V8.3.0 |
+| Deployed | 1 December 2026 |
+| Source commit | `5838ca56fa567fe9caa1a1b4e680fa53574b3076` |
+| Release identifier | `ISFD-V83-20261201-5838ca56fa56` |
+| Release ref | `codex/isfd-v8.3-release`, with the exact source commit also on `main` |
+| Deployment package SHA-256 | `b5d28e04ee689d0059fdc4a181d095e22385f4f0bce92ecfff780fa4ab085b2f` |
+| Source directory | Canonical GitHub checkout. The local deployment checkout is `work/releases/isfd-v8-recovery/checkout` under the ISFD workspace. |
+| Manifest and package | Local sibling directory `ISFD-V83-20261201-5838ca56fa56/`. Hostinger private staging directory `.isfd-v83-20261201-5838ca56fa56/`. |
+
+Hostinger verified all 448 installed files. The live homepage, Programme, My Festival, Partners, exhibition, Afterparty, hero video and entry bundles matched the manifest over HTTPS. The retired English brunch aliases and standalone press page no longer serve the old content. The five festival dates remain provisional pending cinema confirmation.
 
 ## Build and deployment
 
@@ -20,4 +24,6 @@
 
 ## Recovery
 
-The frozen V8.1 source and package are retained in the Phase 3 Codex workspace under `work/v81-release/` and in the private Hostinger checkpoint `.isfd-v81-20261124-68e4ff61048e`. For an authorized rollback, validate the chosen package checksum, verify the current homepage hash and use the same scoped installer. Keep the installer’s private previous-release archive, checksum and `new-files.json` for recovering the exact prior file set. Quarantine only known release-added paths after comparing them with the current release manifest. Preserve the festival access configuration and other sites.
+The verified V8.1 source is on `codex/isfd-v8.1-verified` at `b6c3e2a2b52e5892bace822f9dba2def1269e542`. The frozen package stays in the Phase 3 Codex workspace under `work/v81-release/` and in the private Hostinger checkpoint `.isfd-v81-20261124-68e4ff61048e`. Its SHA-256 is `f47938e3e8c0fe25fe2ad22c816ac0546639030fee2bd2e7c12ea3eff095af8d`.
+
+The verified backup taken immediately before V8.3 is `.isfd-before-ISFD-V83-20261201-5838ca56fa56-2spyvfl8` on Hostinger. For an authorized rollback, validate the chosen package checksum, verify the current homepage hash and use the same scoped installer. Keep the installer’s private previous-release archive, checksum and `new-files.json` for recovering the exact prior file set. Quarantine only known release-added paths after comparing them with the current release manifest. Preserve the festival access configuration and other sites.
