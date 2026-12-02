@@ -15,3 +15,9 @@ dist/
 /node_modules
 /.v8-review-media
 /.v8-cinematic-media
+
+# Partnership Studio: never publish private sources or generated commercial material
+/partnerships/2027/private/
+/partnerships/2027/generated/
+/partnerships/2027/outputs/
+/partnerships/2027/**/__pycache__/

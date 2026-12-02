@@ -1,0 +1,8 @@
+'use strict';
+const D=JSON.parse(document.getElementById('registry').textContent);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const paragraphs=x=>String(x??'').split('\n').map(s=>`<p>${esc(s)}</p>`).join('');
+const image=s=>s.image?D.imageLookup[s.image]:null;
+document.documentElement.style.setProperty('--accent',D.accent);
+document.getElementById('app').innerHTML=`<header class="deck-toolbar"><a href="#slide-1">ISFD / ${esc(D.name)} / V${esc(D.version)}</a><span>Proposed · review only</span><button onclick="window.print()">Print / PDF</button></header><main class="deck-document">${D.slides.map((s,i)=>`<article id="slide-${i+1}" class="slide layout-${esc(s.layout)} ${image(s)?'has-image':''}" style="${image(s)?'--slide-image:url('+esc(image(s))+')':''}"><div class="slide-content"><div class="eyebrow">ITALY SHORT FILM DAYS BERLIN / 2027</div><h1>${esc(s.title).replace(/\n/g,'<br>')}</h1><div class="slide-body">${paragraphs(s.body)}</div></div><footer><span>${esc(D.name)} · ${s.status==='historical'?'2026 archive':'2027 proposal'}${s.imageCaption?' · '+esc(s.imageCaption):''}</span><span>${i+1} / ${D.slides.length}</span></footer></article>`).join('')}</main>`;
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const slides=[...document.querySelectorAll('.slide')];let i=slides.findIndex(s=>s.getBoundingClientRect().bottom>innerHeight*.5);i=Math.max(0,Math.min(slides.length-1,i+(e.key==='ArrowRight'?1:-1)));slides[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}});
