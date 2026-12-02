@@ -70,13 +70,15 @@ def run(root, private):
       'street':('8Y2A7776a.jpg','Independent cinema in Berlin · 2026 archive','festival'),
       'hospitality':('8Y2A0274.jpg','2026 social gathering · not a verified cannoli photograph','hospitality'),
       'sponsor-backdrop':('8Y2A1502.jpg','2026 sponsor backdrop · no INSURGENCE identification verified','festival'),
-      'insurgence-logo':('Insurgence Logo temporaneo.png','Recovered temporary INSURGENCE logo · obtain current approved artwork','insurgence')
+      'insurgence-logo':('Insurgence Logo temporaneo.png','Recovered temporary INSURGENCE logo · obtain current approved artwork','insurgence'),
+      'peugeot3008':('image10.png','Peugeot 3008 reference extracted unchanged from V5 EN; upstream original and usage rights unverified','peugeot')
     }
     selected={}
     for alias,(name,caption,relevance) in selection.items():
         candidates=[r for r in records.values() if r['originalFilename']==name and r['mediaKind']!='presentation-extract']
         if not candidates:raise ValueError('Selected original missing: '+name)
         r=candidates[0];r['selected']=True;r['partnerRelevance'].append(relevance);r['caption']=caption
+        if alias=='peugeot3008':r['mediaKind']='external-partner-reference'
         dest=media_dir/(r['id']+'-1600.webp')
         if not dest.exists():
             with Image.open(r['originalSourcePath']) as im:
