@@ -17,7 +17,7 @@
 }
 .film-card-comparison a[aria-current] {
   border-color: var(--v3-action);
-  color: var(--v3-action);
+  color: var(--rec-text);
 }
 .cinema-rail-track[data-film-card-variant] {
   --card-bleed: min(36px, calc(var(--gutter) - 2px));
@@ -235,7 +235,7 @@
 .cinematic-card-float .cinematic-card-synopsis small::after { content: " · "; }
 .cinematic-card-float .cinematic-card-actions { grid-row: 4; }
 .cinematic-card-modal .cinematic-card-art { border-radius: var(--isfd-radius-editorial); }
-.cinematic-card-modal .cinematic-card-actions a { color: var(--v3-action); }
+.cinematic-card-modal .cinematic-card-actions a { color: var(--rec-text); }
 .cinematic-card-credit { font-size: .78rem; color: var(--muted); }
 @media (hover: hover) and (pointer: fine) {
   .cinema-rail-track[data-film-card-variant="overlay"]:not([data-dragging]) .cinematic-card:not([data-dismissed]):hover .cinematic-card-image::after {

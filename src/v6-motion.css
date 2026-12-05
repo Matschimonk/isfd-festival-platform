@@ -261,7 +261,7 @@
   color: var(--muted);
   font-size: .86rem;
 }
-.v6-related a svg { grid-column: 2; grid-row: 1; color: var(--v3-action); }
+.v6-related a svg { grid-column: 2; grid-row: 1; color: var(--rec-text); }
 .v6-related a:hover { border-color: var(--v3-action); }
 :is(.v6-card-title, .v6-excerpt-button, .v6-related a):focus-visible {
   outline: 2px solid var(--v6-focus);

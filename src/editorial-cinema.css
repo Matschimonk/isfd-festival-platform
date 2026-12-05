@@ -207,7 +207,7 @@
 }
 .cinema-film-title svg {
   flex: none;
-  color: var(--v3-action);
+  color: var(--rec-text);
 }
 .cinema-film-byline {
   padding-block: 5px 11px;
@@ -227,7 +227,7 @@
   align-items: center;
   min-height: 44px;
   margin-inline: 11px;
-  color: var(--v3-action);
+  color: var(--rec-text);
   text-decoration: underline;
 }
 

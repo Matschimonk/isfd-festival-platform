@@ -75,10 +75,10 @@
 }
 :root[data-festival-theme="night"] { --v3-ink: var(--isfd-night-ink); }
 .festival-header .ticket-cta { background: var(--isfd-night-action); color: var(--isfd-night-action-ink); border-color: transparent; }
-.festival-header :is(.brand-mark, .brand b) { color: var(--isfd-night-action); }
+.festival-header :is(.brand-mark, .brand b) { color: var(--rec-text); }
 .festival-header .brand-mark i { background: var(--isfd-night-action); }
 .festival-header a[aria-current="page"], .festival-header .languages a[aria-current="true"] { text-decoration: underline 2px var(--isfd-night-action); text-underline-offset: 7px; }
-:root[data-festival-theme="night"] .festival-header a[aria-current="page"] { color: var(--isfd-night-action); }
+:root[data-festival-theme="night"] .festival-header a[aria-current="page"] { color: var(--rec-text); }
 :root[data-festival-theme="day"] .festival-header a[aria-current="page"] { color: var(--v3-ink); }
 :is(a,button):focus-visible { outline-color: var(--isfd-night-action); }
 .festival-header .header-inner { grid-template: "brand links tools" auto / auto minmax(0,1fr) auto; position: relative; min-height: 86px; gap: 22px; }

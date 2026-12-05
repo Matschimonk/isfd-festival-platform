@@ -225,7 +225,7 @@
 }
 .planner-moment > span {
   padding-top: 11px;
-  color: var(--v3-action);
+  color: var(--rec-text);
   font-variant-numeric: tabular-nums;
   font-weight: 700;
 }

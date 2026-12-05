@@ -106,7 +106,7 @@
 }
 .v5-hero .eyebrow {
   margin: 0 0 0.85rem;
-  color: var(--v3-action);
+  color: var(--rec-text);
 }
 .v5-hero h1 {
   margin: 0;
@@ -246,7 +246,7 @@
   min-height: 44px;
   margin: 4px 8px 8px;
   padding-inline: 4px;
-  color: var(--v3-action);
+  color: var(--rec-text);
   background: transparent;
   border: 0;
   font-size: 0.82rem;
@@ -391,7 +391,7 @@
 }
 .journal-pagination .journal-back {
   font: 700 0.86rem/1.4 "Inter Variable", sans-serif;
-  color: var(--v3-action);
+  color: var(--rec-text);
   justify-content: start;
 }
 
@@ -625,7 +625,7 @@
   letter-spacing: -.035em;
 }
 .rivista-nav { display: flex; flex-wrap: wrap; gap: .85rem 2rem; padding-block: 1.25rem; border-block: 1px solid var(--v3-border); }
-.rivista-nav a { color: var(--v3-action); font-weight: 650; padding-block: .35rem; }
+.rivista-nav a { color: var(--rec-text); font-weight: 650; padding-block: .35rem; }
 .rivista-section { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: clamp(1.75rem, 6vw, 7rem); padding-block: clamp(2.5rem, 8vw, 8rem); border-bottom: 1px solid var(--v3-border); scroll-margin-top: 105px; }
 .rivista-section:nth-of-type(even) .rivista-visuals { grid-column: 1; grid-row: 1; }
 .rivista-section:nth-of-type(even) .rivista-copy { grid-column: 2; grid-row: 1; }
@@ -754,7 +754,7 @@
   min-height: 44px;
   border: 0;
   background: transparent;
-  color: var(--v3-action);
+  color: var(--rec-text);
   text-decoration: underline;
   text-underline-offset: .2em;
   cursor: pointer;

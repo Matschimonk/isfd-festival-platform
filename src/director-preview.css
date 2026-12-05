@@ -262,7 +262,7 @@
   background: var(--v3-surface);
 }
 .v3-chapter-card > svg {
-  color: var(--v3-action);
+  color: var(--rec-text);
   margin-bottom: 14px;
 }
 .v3-cta {
