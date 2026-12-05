@@ -6,12 +6,19 @@
 | Live target | [Festival development website](https://italyshortfilmdays2027.rawdrivers.org/) |
 | Production version | V8.5.0 |
 | Deployed | 5 December 2026 |
-| Source commit | `7d0869c5e170b7a53f124b237d86ce9d5aa0af9a` on `main` |
-| Release identifier | `ISFD-V85-R8-20261205-7d0869c` |
-| Deployment package SHA-256 | `23bcfcef9c3078be5d59ffddab510cd3099b5ed3b5bcdf679394c26c5760a726` |
-| Live homepage SHA-256 | `fee9c497cc139116cc7560687474436a15e45a927d62d10fdb6ae4e7445193d5` |
-| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85-identity-r8`. |
-| Manifest and package | `work/releases/ISFD-V85-R8-20261205-7d0869c/`; Hostinger `.isfd-v85-r8-20261205-7d0869c/`. |
+| Source commit | `8a1e043e3cfcb6bf141e78ef48c5f25676234e18` on `main` |
+| Release identifier | `ISFD-V85-POLISH-20261205-8a1e043` |
+| Deployment package SHA-256 | `838de84395f6624ed2416028f293a4469770f3f968bd553735f5d305d03e777e` |
+| Live homepage SHA-256 | `8f0c55e01a38a0758b89b2830f588ea635b167276c319e6bdf21acd32e5af3d4` |
+| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85-polish`. |
+| Manifest and package | `work/releases/ISFD-V85-POLISH-20261205-8a1e043/`; Hostinger `.isfd-v85-polish-20261205-8a1e043/`. |
+
+
+## Public V8.5 — Final Editorial Polish published, freeze pending Owner acceptance
+
+Published `ISFD-V85-POLISH-20261205-8a1e043` on 5 December 2026 from source `8a1e043e3cfcb6bf141e78ef48c5f25676234e18`; all 463 installed files verified. Owner-approved desktop navigation, REC Red Programme states, Cinema section relocation, RIVISTA hover/original VOICES photography and flat-dot Award heading implemented. EN/IT desktop/mobile, contrast, persistence, photography, typography, trophy and live checks passed. Completed R8 identity/network, pointer, hero, mobile navigation, Seats & Bookings and frozen Studio preserved. Stop for final Owner acceptance and V8.5 freeze; no further creative development or invitations.
+
+Package `838de84395f6624ed2416028f293a4469770f3f968bd553735f5d305d03e777e`; homepage `8f0c55e01a38a0758b89b2830f588ea635b167276c319e6bdf21acd32e5af3d4`. Private archive `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-v85-polish-20261205-8a1e043/candidate.tar.gz`. Verified pre-polish R8 rollback `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-before-ISFD-V85-POLISH-20261205-8a1e043-kb2ebcsp`; archive SHA-256 `ec9bf98ead9c63d1a6fa6131ce43f8f00ac1ad3a9aa8bf0f5bcb327eac416343`. R8 package remains unchanged. Available economics measurements recorded in the existing local HQ ledger and release evidence. Full record: [Final editorial polish release report](docs/releases/V8.5_FINAL_EDITORIAL_POLISH_RELEASE_REPORT.md).
 
 
 ## Public V8.5 — Final Identity Refinement R8 published
