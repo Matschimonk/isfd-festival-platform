@@ -6,12 +6,21 @@
 | Live target | [Festival development website](https://italyshortfilmdays2027.rawdrivers.org/) |
 | Production version | V8.5.0 |
 | Deployed | 5 December 2026 |
-| Source commit | `51bdfd83f61fbd2cc462b91894f1ecb496ee049f` on `main` |
-| Release identifier | `ISFD-V85-20261205-51bdfd8` |
-| Deployment package SHA-256 | `4a51f5e96994d679d441676e1d246724801c0b9c80e463b80408428225f4b4b0` |
-| Live homepage SHA-256 | `99f3116e87b42d62beda78a174d3a4885d92f24b0e20aa5ad72a733d44d0dede` |
-| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85`. |
-| Manifest and package | `work/releases/ISFD-V85-20261205-51bdfd8/`; Hostinger `.isfd-v85-20261205-51bdfd8/`. |
+| Source commit | `178ff161e6a2164661d35b658f514bedb6094e61` on `main` |
+| Release identifier | `ISFD-V85-R3-20261205-178ff16` |
+| Deployment package SHA-256 | `c073409734fb1144f6641dd026ce23f03ff9ff5374d3f35ea86a5f24d0bd335d` |
+| Live homepage SHA-256 | `018af4d82ca680c4a0aa4ded3a9902b6afc15d1a849b11579eac90a092facb4a` |
+| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85-identity-r3`. |
+| Manifest and package | `work/releases/ISFD-V85-R3-20261205-178ff16/`; Hostinger `.isfd-v85-r3-20261205-178ff16/`. |
+
+
+## Public V8.5 — Identity Selector R3 published
+
+Published `ISFD-V85-R3-20261205-178ff16` on 5 December 2026 from source `178ff161e6a2164661d35b658f514bedb6094e61`; all 461 installed files verified. Seven R3 compositions in the requested order; original V.01b artwork, both interactive REC options, option-7-only aligned subtitle, legacy selection migration and independent DAY/NIGHT are live. Targeted desktop/mobile checks passed with header/navigation dimensions matching the preserved V8.5 baseline. Hero, Archivo, REC Red, Seats & Bookings and frozen Studio preserved. No invitations. Stop for final Owner acceptance.
+
+Package `c073409734fb1144f6641dd026ce23f03ff9ff5374d3f35ea86a5f24d0bd335d`; homepage `018af4d82ca680c4a0aa4ded3a9902b6afc15d1a849b11579eac90a092facb4a`. Private archive `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-v85-r3-20261205-178ff16/candidate.tar.gz`. Verified pre-R3 rollback `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-before-ISFD-V85-R3-20261205-178ff16-n0a8u6ny`; backup archive SHA-256 `967d2a2b67a134d7b3206677e6ff9deb84d85a76d4241df716f5b310bc50c74d`. Original `ISFD-V85-20261205-51bdfd8` package remains unchanged and verified. Full record, validation, limitations and recovery: [Identity R3 release report](docs/releases/V8.5_IDENTITY_R3_RELEASE_REPORT.md).
+
+Earlier entries below record prior publication checkpoints and review status.
 
 
 ## Public V8.5 Phase 01 — published, awaiting Owner visual inspection
