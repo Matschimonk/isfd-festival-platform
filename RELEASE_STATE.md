@@ -4,14 +4,23 @@
 |---|---|
 | Repository | [Matschimonk/isfd-festival-platform](https://github.com/Matschimonk/isfd-festival-platform) |
 | Live target | [Festival development website](https://italyshortfilmdays2027.rawdrivers.org/) |
-| Production version | V8.4.0 |
-| Deployed | 1 December 2026 |
-| Source commit | `b0ee3207b6ffdd0c0229e1392d20024662fff5d5` on `main` |
-| Release identifier | `ISFD-V84-20261201-b0ee3207b6ff` |
-| Deployment package SHA-256 | `04cdf4d04d6d7c2c19c984641b24b76b251278baa5f6ad41fc3f0cb4b91b4a44` |
-| Live homepage SHA-256 | `e1a6ac2847353ce90134d67e710d5d27b47440069abc502fa0e6503d35f79457` |
-| Source directory | Canonical GitHub checkout. The local deployment checkout is `work/releases/isfd-v8-recovery/checkout` under the ISFD workspace. |
-| Manifest and package | Local sibling directory `ISFD-V84-20261201-b0ee3207b6ff/`. Hostinger private staging directory `.isfd-v84-20261201-b0ee3207b6ff/`. |
+| Production version | V8.5.0 |
+| Deployed | 5 December 2026 |
+| Source commit | `51bdfd83f61fbd2cc462b91894f1ecb496ee049f` on `main` |
+| Release identifier | `ISFD-V85-20261205-51bdfd8` |
+| Deployment package SHA-256 | `4a51f5e96994d679d441676e1d246724801c0b9c80e463b80408428225f4b4b0` |
+| Live homepage SHA-256 | `99f3116e87b42d62beda78a174d3a4885d92f24b0e20aa5ad72a733d44d0dede` |
+| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85`. |
+| Manifest and package | `work/releases/ISFD-V85-20261205-51bdfd8/`; Hostinger `.isfd-v85-20261205-51bdfd8/`. |
+
+
+## Public V8.5 Phase 01 — published, awaiting Owner visual inspection
+
+Release `ISFD-V85-20261205-51bdfd8` installed and all 459 files verified. Public HTTPS hashes matched 17 representative resources including the hero video, all identity assets, locally served Archivo, booking standalone and localized pages. Desktop/mobile identity, independent theme, Living REC, persistence, hero playback and representative routes passed. Full report, changed files, limitations and rollback: [V8.5 Phase 01 release report](docs/releases/V8.5_PHASE01_RELEASE_REPORT.md).
+
+Package `4a51f5e96994d679d441676e1d246724801c0b9c80e463b80408428225f4b4b0`; private archive `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-v85-20261205-51bdfd8/candidate.tar.gz`. Immediate verified backup `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-before-ISFD-V85-20261205-51bdfd8-98rdjn4q`, archive SHA-256 `04f12e501daed0ed0471195284d17749ad8e63c6518992a13414908cc9c4628b`. V8.4 package and first-install rollback are preserved. Creative Studio remains accepted and frozen at R10-ARTIFACTS-R1; no auth, permission, editorial-system or other-domain changes. Seats remains simulation only. No invitations. Stop for Owner visual inspection; no further V8.5 phase.
+
+The V8.4 and Studio entries below describe historical checkpoints, not the current public version.
 
 Hostinger verified all 448 installed files. The live English and German homepages, RIVISTA, Italian Programme, My Festival, TaxiDrivers Exhibition, Afterparty, hero video and client assets matched the manifest over HTTPS.
 
@@ -31,3 +40,97 @@ V8.4 includes the compact mobile Silver Glass menu, touch previews, native swipe
 - **V8.1.0** remains on `codex/isfd-v8.1-verified` at `b6c3e2a2b52e5892bace822f9dba2def1269e542`. The frozen package stays in the Phase 3 Codex workspace under `work/v81-release/` and in Hostinger's private `.isfd-v81-20261124-68e4ff61048e`. Its SHA-256 is `f47938e3e8c0fe25fe2ad22c816ac0546639030fee2bd2e7c12ea3eff095af8d`. The verified pre-V8.3 Hostinger backup is `.isfd-before-ISFD-V83-20261201-5838ca56fa56-2spyvfl8`.
 
 For an authorized rollback, validate the chosen package checksum, verify the current homepage hash and use the same scoped installer. Keep the previous-release archive, checksum and `new-files.json` for recovering the exact prior file set. Quarantine only known release-added paths after comparing them with the current release manifest. Preserve the festival access configuration and other sites.
+
+## Protected Partnership Studio — V0.6.6
+
+Published `ISFD-STUDIO-20261204-V066-R1` on 4 December 2026 at https://workspace.rawdrivers.org/isfd/2027/partnerships/. This is a separate protected application; public V8.4.0 above remains unchanged.
+
+- Framework provenance: `d094e9b1094fa64ba24558ba0f8a018b634480f5`; verified public GitHub main `bb6934e47a993c6b14748306265ec0cae83aeee1`. Private increment source is tracked by the immutable package/file manifests, not a new public commit.
+- Package SHA-256: `b810d694fcafa7527e0afd69b2cf81d876aa5b0628fc0a3e75485caca6c0ca8d`.
+- Published HTML SHA-256: `b81020b8ba298bb7a24c2d39b15109ef0d5104f24214bd6378d7a41bdae8cc25`.
+- Private archive: `/home/u477399898/domains/workspace.rawdrivers.org/.stage-ISFD-STUDIO-20261204-V066-R1/v066.tar.gz`.
+- Verified immediate backup: `/home/u477399898/domains/workspace.rawdrivers.org/isfd-partnership-studio/backups/ISFD-STUDIO-20261204-V066-R1`; V062 restoration package/checksum and preserved-state instructions are recorded in the existing handover.
+- Result: 607 installed files verified; live Owner entry/preview/logout, cache/anonymous protection and public V84 preservation passed. Account/editor stores preserved. Live collaborator password login remains unverified because the retained delivery credential is stale; no password was changed.
+- Source and verification: `work/partnership-studio/creative-v066/`; architecture handover: `work/partnership-studio/creative-v065/handover/ISFD_CODEX_HANDOVER.md`.
+
+## Protected Creative Studio — V0.6.7 R3 local checkpoint
+
+Completed on 5 December 2026 as `ISFD-STUDIO-20261205-V067-R3`, revision 3 of the existing Art Direction integration. **Local creative-review checkpoint only; not published.** Production remains protected V0.6.6-R1 and public V8.4.0 above.
+
+- Recovered R2 candidate SHA-256: `9077a6359a8144073f33a0466f1ab243bcd3c468b44002c23c5cff8aa8d1c257`; preserved unchanged.
+- R3 package SHA-256: `95fb448b3a950cc6d7b36a9848efbefebbaa4f864fcfc56eedbc364c7b6485d6`.
+- R3 manifest SHA-256: `9cc1b90592a69fe589dd647671adf4a473135c8a9e99d630ba08fbca3b62193b`; 672 manifest paths, 67 incremental paths verified in the local package. These counts are not installed-file claims.
+- Local archive: `/Users/marcello/Documents/isfd-festival-platform/work/partnership-studio/art-direction-v10/r3/ISFD-STUDIO-20261205-V067-R3.tar.gz`. Candidate HTML SHA-256: `6bef9c7ac987d0a15b996461d8ed7a01011b1c1d402155ac6b3c36ec3bdd17aa`.
+- Canonical main and reused clean component checkout verified at `bb6934e47a993c6b14748306265ec0cae83aeee1`. Private source remains tracked by immutable package/manifests; no private data was pushed to GitHub. Framework production provenance remains `d094e9b1094fa64ba24558ba0f8a018b634480f5`.
+- Live Landing Identity Laboratory V0.4 uses actual website Header, FestivalTheme, DiscoverHero, PublicMotion and video-playback components. Connected Stories V0.2 preserves supplied choreography with original transparent PDF contours and negative spaces. Original sources and R2 Capsule, presentations/PDF and offline studies remain intact.
+- Focused validation passed: video playback/continuity, identity/negative-space alpha checks, DAY/NIGHT, fonts/headlines, REC activation/deactivation, motion final state, mobile headers, clean/fullscreen previews, independent HTML/media delivery and Studio navigation. Existing local warning was a static-server HTML response to a JSON API route; local preview is now explicitly read-only, with no simulated authenticated session. Production auth/session logic is unchanged.
+- Public homepage reverified over HTTPS at its recorded V8.4 SHA-256. No account/editor-state, Hostinger or public website writes occurred. The archive contains the authorized companion video once; HTML does not duplicate it.
+- Review: http://127.0.0.1:4198/ ; labs: `#art-direction/live` and `#art-direction/motion`. Exact sources, artifacts, validation and limitations: `work/partnership-studio/art-direction-v10/r3/HANDOVER.md`.
+- Publication remains pending Owner approval, current production/backup checks and authenticated live gateway/media smoke verification. Existing production rollback references above remain valid; no rollback or deployment was performed.
+
+## Protected Creative Studio — V0.6.7 final candidate staged
+
+5 December 2026: Owner approves publication of the final incremental Creative Direction update, conditional on successful release validation. Candidate `ISFD-STUDIO-20261205-V067` is locally validated and **privately staged, not installed**. The production Studio remains `ISFD-STUDIO-20261204-V066-R1`; the public festival remains V8.4.0 unchanged.
+
+- Candidate package SHA-256: `75578cf44fac481e1649e22efff525619c15c4377d8dde92570fd2dee39175ae`; manifest SHA-256: `3518ae8f6ca86d4dd56aa4a631d9fd1e2438a8a6977a278364364e1117ad6a0d`; HTML SHA-256: `adbf51ba705c6fe45c4daa5dd641497102fa9209ede8b106d3f9c88fe26a3bf0`.
+- Local archive: `/Users/marcello/Documents/isfd-festival-platform/work/partnership-studio/art-direction-v10/final/ISFD-STUDIO-20261205-V067.tar.gz`. Private staging: `/home/u477399898/domains/workspace.rawdrivers.org/.stage-ISFD-STUDIO-20261205-V067/integration.tar.gz`. 716 manifest paths and 111 incremental paths verified in the candidate; these are not installed-file counts.
+- Staging preflight verified all 607 current production files, the current pointer/state/gateway guards, the original production archive, candidate PHP syntax and preservation of the public homepage checksum. No production switch, account change or editor-state write occurred.
+- Final changes: shared REC material for Tickets, Owner-reviewed Connected Stories V0.5, genuine locally supplied Archivo weights, audited RAW local-font choices, four coordinated Creative Direction cards and a robust protected page preview of the unchanged Strategy PDF. Existing Capsule, presentations, saved content and prior checkpoints are preserved.
+- Local evidence: `work/partnership-studio/art-direction-v10/final/validation.json`, `pdf-validation.json`, `delivery-validation.json`, `font-audit.json` and `staging-result.json`. Source/knowledge review: `final/RELEASE_REVIEW.md` and `final/knowledge/REUSABLE_DESIGN_KNOWLEDGE.md` under the same integration directory.
+- Pending release gate: real Owner/collaborator sign-in for authenticated gateway/media and permission verification. The browser is signed out and the historical collaborator credential is stale. Authentication is neither bypassed nor simulated. Publication approval is already recorded; no new publication approval is requested.
+- Existing current-release archive remains verified and restorable. The scoped installer will create and verify a fresh immediate backup before any gateway/pointer switch. Live release ID, effective source provenance, checksum, actual backup and live verification must be recorded after deployment; none is claimed yet.
+
+## Protected Creative Studio — V0.6.7 final publication
+
+5 December 2026: `ISFD-STUDIO-20261205-V067-R6` is published and verified at https://workspace.rawdrivers.org/isfd/2027/partnerships/. This supersedes the earlier staged-candidate status. Public V8.4.0 above remains unchanged.
+
+- Framework production provenance: `d094e9b1094fa64ba24558ba0f8a018b634480f5`. Canonical public main remains `bb6934e47a993c6b14748306265ec0cae83aeee1`. Private integration source is tracked by immutable package/manifests; no private proposal data was pushed to GitHub.
+- Package SHA-256: `62dc6c0bb51e7416bd59588b65c6dacf20e7d0866b725a305428af3e9421d4cc`; manifest SHA-256: `d8027b5a9be4944c44b73f82320df943f994d10b99cbe2d9aea80289328c02fc`; published HTML SHA-256: `fe7b9ffdda6735ab7af2c7fdd9966d431c82fdcb3e26f396474fc99e33c1b227`.
+- Local archive: `/Users/marcello/Documents/isfd-festival-platform/work/partnership-studio/art-direction-v10/final-v05/ISFD-STUDIO-20261205-V067-R6.tar.gz`. Private archive: `/home/u477399898/domains/workspace.rawdrivers.org/.stage-ISFD-STUDIO-20261205-V067-R6/integration.tar.gz`.
+- Verified immediate backup: `/home/u477399898/domains/workspace.rawdrivers.org/isfd-partnership-studio/backups/ISFD-STUDIO-20261205-V067-R6`. Pre-milestone R1 preservation checkpoint: `/home/u477399898/domains/workspace.rawdrivers.org/isfd-partnership-studio/backups/ISFD-STUDIO-20261205-V067-R4`; original R1 archive remains restorable. R4/R5/final prior candidates stay immutable; R5 was staged only and not installed.
+- Live Landing Lab V0.5 reuses the actual festival components and Comparison V0.6 controls, original transparent artworks, LEVELER spacing, thirteen native-video headlines and browser-local save/select/remove/import/export. Motion V0.5 preserves the supplied timeline and Newcomer choreography. Existing Capsule/Strategy/PDF and Studio features remain preserved.
+- The inherited collaborator file guard omitted new Creative Direction resources. Final versioned helper adds only the exact 25 read-only artifact paths; login, session, role and editing checks are unchanged, and the original helper is preserved.
+- Result: 733 installed files verified; rollback manifest verified; all 8 account/editor files preserved, including MASTER/personalized variants. Real Owner and collaborator sessions on the final release passed; authorized hero media played, Motion V0.5 and ten PDF preview pages loaded. Anonymous page/media/data protection passed. Workspace root and public festival homepage are unchanged; public SHA-256 remains `e1a6ac2847353ce90134d67e710d5d27b47440069abc502fa0e6503d35f79457`.
+- Full release/source/validation/rollback/economics report: `work/partnership-studio/art-direction-v10/final-v05/FINAL_RELEASE_REPORT.md`. Independent HTML/media deliveries: same directory's `delivery/`. Reusable knowledge: `knowledge/`. No VISIONAUTIC HQ development started.
+
+## Art Direction Review V1.1 — R7 published
+
+Release `ISFD-STUDIO-20261205-V067-R7` published at 2026-12-05T01:15:54.169759+00:00 (02:15:54 Europe/Berlin, 5 December 2026). Supplied HTML/PDF unchanged; review titles, links and previews replaced without Studio rebuild. Authenticated collaborator verified new HTML (11 sections), new PDF links and 11-page preview. Completed local interactive/download checks reused. Both V0.5 labs unchanged. Previous evaluation omitted from active manifest; R6 rollback retained.
+
+Package `b04f4ca3fa75d644ed1c8725fd2174cbb72f61a9cfaa6e9e4999b9f78d5c7115`; manifest `800c63cb3e01f0167899c593c8155deaf2bcaf350bd69b5b442dbecb364a86df`; published HTML `8adc71d7909d8b46fb6fd2d1fa29275f12facaaccd1e608328b5e2ac30d267da`. Framework commit `d094e9b1094fa64ba24558ba0f8a018b634480f5`; canonical main unchanged. Archive `/home/u477399898/domains/workspace.rawdrivers.org/.stage-ISFD-STUDIO-20261205-V067-R7/integration.tar.gz`; verified backup `/home/u477399898/domains/workspace.rawdrivers.org/isfd-partnership-studio/backups/ISFD-STUDIO-20261205-V067-R7`. All 733 installed files verified; accounts/editor state and public festival homepage preserved. Full evidence: `work/partnership-studio/review-v11/deployment-result.json` and `status.json`.
+
+## Protected Creative Studio — R9 consolidated publication
+
+Published `ISFD-STUDIO-20261205-V067-R9` at `2026-12-05T15:44:12.554126+00:00` (5 December 2026, 16:44:12 Europe/Berlin), directly from verified R7. V8.5 remains deferred; no collaborator invitations sent.
+
+- Includes Art Direction Review V1.5 HTML/PDF, Capsule V1.1 standalone, Motion V0.5 standalone, extracted Tickets & Seats standalone and INSURGENCE V0.2 seven-slide Italian HTML/PDF on its existing card. Four Creative Direction entries have fresh full-cover previews; Review PDF has twelve fresh preview pages. Original supplied artifact bytes preserved.
+- Checklist parent bridge restores JSON export and browser-local persistence within the unchanged opaque sandbox; no authentication weakening or MASTER/editor API writes. Native MASTERs, earlier translations, partner configurations and all other presentations preserved. INSURGENCE handover qualifications retained.
+- Package SHA-256 `c7f850b7e2ab5bffef14586c28ba5f0b605ab80b0d46ddc495bdbcfb7e4f7ea0`; manifest `243c0ec0fe58872f14f6cb15df00a6e4554a488bb4a6d9bee12cdb1c7fa8e7da`; published HTML `c0367ae700992469e27bb513f33b9795a4d6fb2edc556e02df70a93d2e504d10`. All 746 installed files verified. Framework source commit `d094e9b1094fa64ba24558ba0f8a018b634480f5`; canonical main remains `bb6934e47a993c6b14748306265ec0cae83aeee1`; private increments tracked by immutable archive/manifests.
+- Private archive `/home/u477399898/domains/workspace.rawdrivers.org/.stage-ISFD-STUDIO-20261205-V067-R9/integration.tar.gz`. Verified rollback checkpoint to R7: `/home/u477399898/domains/workspace.rawdrivers.org/isfd-partnership-studio/backups/ISFD-STUDIO-20261205-V067-R9`. Previous R7 package also checksum-verified; no older release overwritten.
+- Actual live Owner session verified R9 Overview, HTML review, twelve PDF pages, Capsule, Motion's three directions, seating's sixty buttons, INSURGENCE's seven slides and checklist JSON download (ten items, selected value present). Seven standalone artifact downloads were byte-verified locally; deployment hashes verify the same supplied bytes installed. Collaborator sign-in was manually confirmed by user; exact new artifact paths passed server-side permission checks. The in-app automation session was signed out, so independent in-app live collaborator observation is not claimed.
+- Accounts/editor state and public festival homepage preserved; public SHA-256 remains `e1a6ac2847353ce90134d67e710d5d27b47440069abc502fa0e6503d35f79457`. No public-site, SYNERGY-AI or VISIONAUTIC infrastructure changes.
+- Sources, local validation, live evidence and deployment record: `work/partnership-studio/review-r9/`. Credit consumption telemetry unavailable, not estimated.
+
+## Protected Creative Studio — R10 installed, acceptance incomplete
+
+5 December 2026, 18:37:30 Europe/Berlin: `ISFD-STUDIO-20261205-V067-R10` installed from verified R9; all 813 manifest files verified. Package `645e5d61fd8696f58cbf555c80812911ae84fd1595893fc8991e690fdab998bb`; manifest `fdd6c9b7a859a8e78dd2da411a7322a674d80066d0eca109b66c6cf49a97d475`; HTML `706b6c63d3f4ec07301d0463d979725f7ea4506f4c666895aabac2e16b08a2d3`. Private archive `.stage-ISFD-STUDIO-20261205-V067-R10/integration.tar.gz` under the same Hostinger domain root. Verified R9 rollback: `/home/u477399898/domains/workspace.rawdrivers.org/isfd-partnership-studio/backups/ISFD-STUDIO-20261205-V067-R10`.
+
+Eight native creative drafts, 22 matching native HTML/PDF pairs, new covers, six-option Header preview and three MOBILE editions installed. Native history/variants/accounts/public V8.4 preserved; new native published/draft IDs end `fb7c05204d0f3931`. Real Owner and collaborator sessions loaded R10. A live Overview duplicate-copy rendering issue was found and corrected locally; frozen `ISFD-STUDIO-20261205-V067-R10-R1` is NOT installed because three SSH attempts and a protected HTML request timed out. Final live artifact verification remains incomplete. Do not treat R10 as accepted or start V8.5. Full state, correction package, hashes and recovery instructions: `work/partnership-studio/review-r10/FINAL_RELEASE_REPORT.md`. No invitations sent.
+
+## Protected Creative Studio — R10 layout restoration completed
+
+5 December 2026, 19:38:30 Europe/Berlin: published and live verified `ISFD-STUDIO-20261205-V067-R10-LAYOUT-R2`. This resolves the prior R10 Overview issue and supersedes the unpublished R10-R1 candidate.838 installed files verified. Original numbered/colour-coded catalogue, complete localized R10 covers, compact menus and expanded HTML/PDF viewers restored; definitive four-section order installed. Latest supplied THE NIGHT IS ON standalone and enlarged 80-seat cover active. Native/editor/account data, commercial terms, original MASTERs, personalized variants and public V8.4 unchanged. V8.5 deferred for Owner visual inspection; no invitations.
+
+Final package `4f3c9a3e5c526969374c1d852e621870b08a17e0dbf2dbcfee9a0b33687120cf`; manifest `1f0efdd98b9806df044f36047c14f74a6b4c405c0a26cee4e4a6250126b1cb5e`; HTML `45d4eef98572263b5a96007418264e840074b90164158d6f921eaea0e473618f`. Private archive `.stage-ISFD-STUDIO-20261205-V067-R10-LAYOUT-R2/integration.tar.gz` under the same Hostinger domain root. Verified pre-layout R10 checkpoint: `/home/u477399898/domains/workspace.rawdrivers.org/isfd-partnership-studio/backups/ISFD-STUDIO-20261205-V067-R10-PRE-LAYOUT`; immediate final backup: `.../backups/ISFD-STUDIO-20261205-V067-R10-LAYOUT-R2`. Framework commit remains `d094e9b1094fa64ba24558ba0f8a018b634480f5`; private increments tracked by immutable manifests, no public repository source changes. Full validation, role-evidence limits and recovery: `work/partnership-studio/review-r10/layout-restoration/RELEASE_REPORT.md`.
+
+
+## Protected Creative Studio — Seats & Bookings V0.2
+
+Published `ISFD-STUDIO-20261205-V067-R10-ARTIFACTS-R1` at `2026-12-05T18:45:06.873346+00:00` (19:45:06 Europe/Berlin, 5 December 2026). Supplied standalone HTML/cover and targeted Studio registry/viewer replacement only; eight colour-coded rows, four-section order and prior content preserved. All 840 manifest files verified; live Owner demo checkout produced two demo QR tickets without payment/reservation. No authentication, permissions, native/commercial data or public website changes. Package `fbd7ce44d63d83ee67079c9e9988a5255ade57ebd5acb007a1b7e064c189c6ba`; manifest `3b9d5b47749b6dc471c38329381fdded9ef48459f5cfb79072c8ca82d8c61918`; HTML `0617d0ab54c39528b0fd3df3ccf6a48b1649e844509057b97df852d422f24afa`. Private archive `/home/u477399898/domains/workspace.rawdrivers.org/.stage-ISFD-STUDIO-20261205-V067-R10-ARTIFACTS-R1/integration.tar.gz`. Verified rollback `/home/u477399898/domains/workspace.rawdrivers.org/isfd-partnership-studio/backups/ISFD-STUDIO-20261205-V067-R10-ARTIFACTS-R1`; pre-change checkpoint `/home/u477399898/domains/workspace.rawdrivers.org/isfd-partnership-studio/backups/ISFD-STUDIO-20261205-V067-PRE-SEATS-V02`. Report: `work/partnership-studio/seats-v02/RELEASE_REPORT.md`. Await final Owner acceptance; V8.5 deferred, no invitations.
+
+
+## Creative Studio V0.6.7 — Owner accepted and frozen
+
+Owner explicitly accepted `ISFD-STUDIO-20261205-V067-R10-ARTIFACTS-R1` as the stable baseline on 5 December 2026. All 840 installed files retained; no redeployment. Content-addressed Git checkpoint/tag: `isfd-studio-v0.6.7-accepted-20261205`. Final handover: `STUDIO_V067_FINAL_HANDOVER.md`; acceptance and complete file manifest: `work/partnership-studio/v067-accepted/`. Existing recovery lineage remains intact. Public V8.4 unchanged, V8.5 requires separate approval. Seats & Bookings remains simulation only. No invitations.
+
+Freeze Git commit: `2ec25c173d173359cde6f99c951ddc7409ccb3b2`; annotated local tag `isfd-studio-v0.6.7-accepted-20261205`; isolated branch `codex/studio-v067-accepted-freeze`. Three safe documentation/manifest files only; no push, checkout, staging of unrelated changes or production writes. Exact Git evidence: `work/partnership-studio/v067-accepted/GIT_CHECKPOINT.json`.
