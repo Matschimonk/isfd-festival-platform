@@ -1,4 +1,4 @@
-/* Exact seven-composition R3 approved Header Viewer adaptation. SVG lettering is immutable. */
+/* Targeted R8 twelve-composition approved Header Viewer adaptation. SVG lettering is immutable. */
 .website-identity { grid-area: brand; display:flex; align-items:center; gap:0; width:246px; height:76px; min-width:0; }
 .identity-home { display:flex; align-items:center; gap:12px; color:inherit; text-decoration:none; min-width:0; }
 .identity-art { display:block; position:relative; width:54px; height:54px; flex-shrink:0; }
@@ -51,3 +51,50 @@
   .identity-word { font-size:9.5px; }
   .identity-rec { min-width:32px; margin-right:6px; padding:4px; }
 }
+
+/* R7 artwork only: keep the deployed header container, tools and spacing unchanged. */
+.website-identity { --identity-art-height:76px; }
+.identity-r7-lockup { position:relative; width:100%; min-width:0; }
+.identity-r7-lockup .identity-home { width:100%; display:block; }
+.identity-r7-vector { display:block; width:100%; }
+.identity-r7-vector > svg { display:block; width:100%; height:auto; }
+.identity-r7-lockup--v01d { max-width:calc(var(--identity-art-height) * 3.156105); }
+.identity-r7-lockup--v01e { max-width:calc(var(--identity-art-height) * 3.441974); }
+:is(.identity-r7-lockup--v01d,.identity-r7-lockup--v01e) { color:#c2c2bf; }
+:root:not([data-festival-theme="night"]) :is(.identity-r7-lockup--v01d,.identity-r7-lockup--v01e) { color:#2b2b2b; }
+.identity-r7-vector .isolated-rec { filter:drop-shadow(0 0 7px #ff212a) drop-shadow(0 0 18px #e6000080); }
+.identity-r7-lockup--v01d[data-lit="false"] .isolated-rec { fill:url(#identity-r8-off-live); filter:none; }
+.identity-r7-lockup--v01e[data-lit="false"] .isolated-rec { fill:url(#identity-r8-off-live-stacked); filter:none; }
+.identity-isolated-toggle { position:absolute; z-index:1; width:44px; height:44px; min-width:44px; min-height:44px; left:27.724004113855095%; top:12.5%; transform:translate(-50%,-50%); margin:0; padding:0; border:0; border-radius:50%; background:transparent; color:inherit; cursor:pointer; }
+.identity-r7-lockup--v01e .identity-isolated-toggle { left:25.42142%; }
+.identity-isolated-toggle:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+@media(max-width:760px) { .website-identity { --identity-art-height:70px; } }
+
+/* Living Network V02: exact supplied opacity rhythm; original geometry is static. */
+.identity-r7-lockup--v01network { color:#c2c2bf; max-width:calc(var(--identity-art-height) * 3.319215); }
+:root:not([data-festival-theme="night"]) .identity-r7-lockup--v01network { color:#2b2b2b; }
+.identity-r7-lockup--v01network .identity-isolated-toggle { left:26.355%; }
+.identity-r7-lockup--v01network .led-face { animation:identity-network-breathe 3.6s ease-in-out infinite; opacity:.82; }
+.identity-r7-lockup--v01network .led-halo { animation:identity-network-halo 3.6s ease-in-out infinite; opacity:.27; }
+@keyframes identity-network-breathe { 0%,100% { opacity:.68; } 50% { opacity:.93; } }
+@keyframes identity-network-halo { 0%,100% { opacity:.20; } 50% { opacity:.34; } }
+:root:not([data-festival-theme="night"]) .identity-r7-lockup--v01network .led-halo { animation-name:identity-network-day-halo; }
+@keyframes identity-network-day-halo { 0%,100% { opacity:.12; } 50% { opacity:.22; } }
+.identity-r7-lockup--v01network[data-lit="false"] :is(.led-layer,.network-layer) { display:none; }
+.identity-r7-lockup--v01network:is([data-lit="false"],[data-visible="false"]) * { animation-play-state:paused!important; }
+@media(prefers-reduced-motion:reduce) {
+  .identity-r7-lockup--v01network :is(.led-face,.led-halo) { animation:none!important; }
+  .identity-r7-lockup--v01network .network-layer { display:none!important; }
+}
+/* Living Network V02: six seeded, topology-aware full-grid responses; no hard flashes. */
+@keyframes full-network-0{0%{opacity:0}0.55556%{opacity:0}1.38889%{opacity:0.649}3.10058%{opacity:0}17.22222%{opacity:0}18.05556%{opacity:0.632}20.24679%{opacity:0}33.88889%{opacity:0}34.72222%{opacity:0.585}36.78197%{opacity:0}50.55556%{opacity:0}51.38889%{opacity:0.675}53.21535%{opacity:0}67.22222%{opacity:0}68.05556%{opacity:0.600}70.27508%{opacity:0}83.88889%{opacity:0}84.72222%{opacity:0.571}86.44441%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-0{animation:full-network-0 21.6s ease-in-out infinite;opacity:0}
+@keyframes full-network-1{0%{opacity:0}1.18479%{opacity:0}2.01812%{opacity:0.619}3.90226%{opacity:0}18.16100%{opacity:0}18.99434%{opacity:0.575}21.17111%{opacity:0}34.80364%{opacity:0}35.63698%{opacity:0.550}37.32328%{opacity:0}51.32460%{opacity:0}52.15794%{opacity:0.526}54.00940%{opacity:0}68.09011%{opacity:0}68.92345%{opacity:0.684}70.84184%{opacity:0}84.73718%{opacity:0}85.57052%{opacity:0.677}87.49281%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-1{animation:full-network-1 21.6s ease-in-out infinite;opacity:0}
+@keyframes full-network-2{0%{opacity:0}3.29131%{opacity:0}4.12464%{opacity:0.549}6.38529%{opacity:0}18.87930%{opacity:0}19.71263%{opacity:0.524}21.75481%{opacity:0}35.45196%{opacity:0}36.28530%{opacity:0.644}38.32570%{opacity:0}55.29422%{opacity:0}56.12756%{opacity:0.578}58.04737%{opacity:0}68.69830%{opacity:0}69.53163%{opacity:0.626}71.66820%{opacity:0}90.74732%{opacity:0}91.58065%{opacity:0.522}93.54899%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-2{animation:full-network-2 21.6s ease-in-out infinite;opacity:0}
+@keyframes full-network-3{0%{opacity:0}1.88695%{opacity:0}2.72028%{opacity:0.571}5.11775%{opacity:0}22.76342%{opacity:0}23.59676%{opacity:0.690}25.55665%{opacity:0}36.86367%{opacity:0}37.69700%{opacity:0.661}39.78837%{opacity:0}52.11236%{opacity:0}52.94569%{opacity:0.577}55.33832%{opacity:0}71.03239%{opacity:0}71.86572%{opacity:0.514}74.25249%{opacity:0}85.48020%{opacity:0}86.31354%{opacity:0.695}88.58404%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-3{animation:full-network-3 21.6s ease-in-out infinite;opacity:0}
+@keyframes full-network-4{0%{opacity:0}5.54156%{opacity:0}6.37490%{opacity:0.541}8.07368%{opacity:0}19.82262%{opacity:0}20.65595%{opacity:0.643}22.72337%{opacity:0}36.22200%{opacity:0}37.05533%{opacity:0.642}39.08438%{opacity:0}52.97947%{opacity:0}53.81280%{opacity:0.557}55.66716%{opacity:0}69.56778%{opacity:0}70.40111%{opacity:0.498}72.56685%{opacity:0}88.22504%{opacity:0}89.05837%{opacity:0.542}90.98390%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-4{animation:full-network-4 21.6s ease-in-out infinite;opacity:0}
+@keyframes full-network-5{0%{opacity:0}6.88787%{opacity:0}7.72120%{opacity:0.501}9.63460%{opacity:0}20.57565%{opacity:0}21.40899%{opacity:0.565}23.29651%{opacity:0}37.56969%{opacity:0}38.40302%{opacity:0.692}40.16680%{opacity:0}54.50187%{opacity:0}55.33520%{opacity:0.589}57.53230%{opacity:0}70.21922%{opacity:0}71.05255%{opacity:0.557}73.05966%{opacity:0}89.83839%{opacity:0}90.67172%{opacity:0.689}92.84518%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-5{animation:full-network-5 21.6s ease-in-out infinite;opacity:0}
+@keyframes full-network-6{0%{opacity:0}2.49516%{opacity:0}3.32849%{opacity:0.518}5.19074%{opacity:0}23.62778%{opacity:0}24.46112%{opacity:0.661}26.47120%{opacity:0}39.37331%{opacity:0}40.20664%{opacity:0.634}42.58893%{opacity:0}56.71253%{opacity:0}57.54587%{opacity:0.629}59.72179%{opacity:0}71.73477%{opacity:0}72.56810%{opacity:0.598}74.46300%{opacity:0}86.13889%{opacity:0}86.97222%{opacity:0.561}89.03220%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-6{animation:full-network-6 21.6s ease-in-out infinite;opacity:0}
+@keyframes full-network-7{0%{opacity:0}3.98182%{opacity:0}4.81515%{opacity:0.506}6.65842%{opacity:0}22.13446%{opacity:0}22.96779%{opacity:0.564}24.70496%{opacity:0}40.26036%{opacity:0}41.09369%{opacity:0.625}42.97625%{opacity:0}53.59244%{opacity:0}54.42577%{opacity:0.502}56.30007%{opacity:0}74.27598%{opacity:0}75.10931%{opacity:0.548}76.90028%{opacity:0}86.87236%{opacity:0}87.70569%{opacity:0.636}89.41422%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-7{animation:full-network-7 21.6s ease-in-out infinite;opacity:0}
+@keyframes full-network-8{0%{opacity:0}4.78240%{opacity:0}5.61573%{opacity:0.606}7.88078%{opacity:0}21.26820%{opacity:0}22.10153%{opacity:0.625}23.87860%{opacity:0}38.49750%{opacity:0}39.33083%{opacity:0.587}41.73082%{opacity:0}56.04816%{opacity:0}56.88150%{opacity:0.574}59.24100%{opacity:0}72.64750%{opacity:0}73.48083%{opacity:0.589}75.47314%{opacity:0}87.58385%{opacity:0}88.41718%{opacity:0.620}90.35144%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-8{animation:full-network-8 21.6s ease-in-out infinite;opacity:0}
+@keyframes full-network-9{0%{opacity:0}6.20288%{opacity:0}7.03622%{opacity:0.565}8.93026%{opacity:0}24.47209%{opacity:0}25.30543%{opacity:0.687}27.47230%{opacity:0}40.91744%{opacity:0}41.75078%{opacity:0.533}43.88286%{opacity:0}57.51271%{opacity:0}58.34604%{opacity:0.661}60.13662%{opacity:0}73.41150%{opacity:0}74.24484%{opacity:0.510}76.29621%{opacity:0}88.99706%{opacity:0}89.83039%{opacity:0.496}92.03858%{opacity:0}100%{opacity:0}} .identity-r7-lockup--v01network .full-network-9{animation:full-network-9 21.6s ease-in-out infinite;opacity:0}
+

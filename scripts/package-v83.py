@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://italyshortfilmdays2027.rawdrivers.org"
 BASELINE_PACKAGES = {
     "8.3.0": "f47938e3e8c0fe25fe2ad22c816ac0546639030fee2bd2e7c12ea3eff095af8d",
-    "8.5.0": "4a51f5e96994d679d441676e1d246724801c0b9c80e463b80408428225f4b4b0",
+    "8.5.0": "c073409734fb1144f6641dd026ce23f03ff9ff5374d3f35ea86a5f24d0bd335d",
     "8.4.0": "b5d28e04ee689d0059fdc4a181d095e22385f4f0bce92ecfff780fa4ab085b2f",
 }
 REMAP = {
