@@ -1,4 +1,4 @@
-/* Exact six-composition approved Header Viewer adaptation. SVG lettering is immutable. */
+/* Exact seven-composition R3 approved Header Viewer adaptation. SVG lettering is immutable. */
 .website-identity { grid-area: brand; display:flex; align-items:center; gap:0; width:246px; height:76px; min-width:0; }
 .identity-home { display:flex; align-items:center; gap:12px; color:inherit; text-decoration:none; min-width:0; }
 .identity-art { display:block; position:relative; width:54px; height:54px; flex-shrink:0; }
@@ -8,7 +8,11 @@
 :root[data-festival-theme="night"] .identity-art .identity-night { display:block; }
 .identity-art--vertical { width:110px; height:70px; }
 .identity-word { font:800 17px/1.04 Archivo,Arial,sans-serif; letter-spacing:-.035em; white-space:nowrap; }
-.identity-sub { display:block; font-size:8px; font-weight:500; letter-spacing:.045em; margin-top:8px; }
+/* R3 subtitle spans exactly the longest title line, without changing its type scale. */
+.identity-word--culture { position:relative; display:inline-block; width:max-content; max-width:100%; padding-bottom:1.12em; }
+.identity-sub { position:absolute; display:block; left:0; bottom:0; width:100%; height:auto; margin:0; overflow:visible; font-family:Archivo,Arial,sans-serif; letter-spacing:normal; }
+.website-identity[data-identity="v01b"] .identity-home,
+.website-identity[data-identity="v01b"] .identity-art { width:100%; height:100%; }
 .identity-selector { font:500 11px/1.2 Archivo,Arial,sans-serif; width:116px; min-height:36px; border:1px solid var(--v3-border); border-radius:6px; background:var(--v3-surface); color:var(--v3-ink); padding:6px; cursor:pointer; }
 .identity-selector:focus-visible { outline:2px solid var(--rec-red); outline-offset:3px; }
 /* Reused approved Living REC standby/LED surfaces; illumination has no media APIs. */
@@ -23,7 +27,6 @@
   .identity-art { width:38px; height:44px; }
   .identity-art--vertical { width:96px; height:64px; }
   .identity-word { font-size:12px; }
-  .identity-sub { font-size:5.7px; margin-top:6px; }
   .identity-rec { min-width:38px; padding:7px; margin-right:8px; }
   .identity-selector { width:94px; min-height:32px; font-size:10px; }
 }
@@ -34,7 +37,6 @@
   .festival-header .header-tools .languages { order:5; }
   .website-identity { width:166px; }
   .identity-word { font-size:11px; }
-  .identity-sub { font-size:5.2px; }
 }
 @media(prefers-reduced-motion:reduce) { .identity-rec span { transition:none; } }
 /* Exact red accents stay visible while NIGHT link text retains readable ink. */
@@ -47,6 +49,5 @@
   .identity-art { width:32px; }
   .identity-art--vertical { width:90px; }
   .identity-word { font-size:9.5px; }
-  .identity-sub { font-size:4.5px; }
   .identity-rec { min-width:32px; margin-right:6px; padding:4px; }
 }

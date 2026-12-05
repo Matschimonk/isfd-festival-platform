@@ -57,6 +57,24 @@
     "assets/seats-v02/ISFD_SEATS_AND_BOOKINGS_V02.html": {
       "bytes": 238649,
       "sha256": "5d8cab6134d2af846ab1a7a2e32683e261235d13d77747f04fa3dd63cb47f898"
+    },
+    "images/identity-v85/signature-night.svg": {
+      "bytes": 29278,
+      "sha256": "831b6da8cbeeb51128f9d63963ac6ec7269dcf38feb16a3f432d6ae479ca7186"
+    },
+    "images/identity-v85/signature-day.svg": {
+      "bytes": 29276,
+      "sha256": "a8182f1c96bf647bbd8c90156dbc74b6bb4b62de9824eb4efe1a96100aa4767b"
     }
+  },
+  "r3": {
+    "source": "ISFD_V85_Header_Identity_Preview_R3.html",
+    "sha256": "ec99540b230269b653a9aef04cae7e4bd19c000aabde179f45cad9d701270a45",
+    "originalArtworkGeometry": "Existing four DAY/NIGHT SVG path/transform/fill attributes equal R3; signature artwork extracted directly",
+    "signatureSha256": {
+      "signature-night.svg": "831b6da8cbeeb51128f9d63963ac6ec7269dcf38feb16a3f432d6ae479ca7186",
+      "signature-day.svg": "a8182f1c96bf647bbd8c90156dbc74b6bb4b62de9824eb4efe1a96100aa4767b"
+    },
+    "migration": "v01culture -> v01; legacy rec -> recculture; R3 rec remains plain; illumination retained"
   }
 }

@@ -4,11 +4,12 @@ import { link } from "./routes";
 
 const options = [
   ["v01", "V.01 — Connected Stories"],
-  ["v01culture", "V.01 — Cinema Culture"],
+  ["v01b", "V.01b — Original logo · BERLIN 2027"],
   ["v03", "V.03 — Original Handycam"],
-  ["rec", "Living REC"],
   ["v02", "V.02 — Horizontal"],
   ["v02original", "V.02 — Original vertical"],
+  ["rec", "Living REC — Single dot"],
+  ["recculture", "Living REC — Cinema Culture (experimental)"],
 ] as const;
 const key = "isfd-website-identity";
 let selected = "v01", illuminated = true;
@@ -18,7 +19,11 @@ function subscribe(notify: () => void) {
   function restore() {
     try {
       const saved = localStorage.getItem(key);
-      selected = options.some(([id]) => id === saved) ? saved! : "v01";
+      const legacy = localStorage.getItem(key + "-registry") !== "r3";
+      const migrated = saved === "v01culture" ? "v01" : legacy && saved === "rec" ? "recculture" : saved;
+      selected = options.some(([id]) => id === migrated) ? migrated! : "v01";
+      if (saved && saved !== selected) localStorage.setItem(key, selected);
+      localStorage.setItem(key + "-registry", "r3");
       illuminated = localStorage.getItem(key + "-rec") !== "off";
     } catch { /* Retain the current page preference when storage is unavailable. */ }
     listeners.forEach(fn => fn());
@@ -51,16 +56,19 @@ export function IdentitySelector({ locale }: { locale: Locale }) {
 export function WebsiteIdentity({ locale }: { locale: Locale }) {
   const identity = useIdentity();
   const glow = useSyncExternalStore(subscribe, () => illuminated, () => true);
-  const original = identity === "v03" || identity === "v02original";
-  const word = <span className="identity-word">ITALY SHORT<br />FILM DAYS BERLIN
-    {(identity === "v01culture" || identity === "rec") && <span className="identity-sub">INDEPENDENT CINEMA CULTURE</span>}
+  const original = identity === "v03" || identity === "v02original" || identity === "v01b";
+  const rec = identity === "rec" || identity === "recculture";
+  const word = <span className={"identity-word" + (identity === "recculture" ? " identity-word--culture" : "")}>ITALY SHORT<br />FILM DAYS BERLIN
+    {identity === "recculture" && <svg className="identity-sub" viewBox="0 0 240 23" role="img" aria-label="INDEPENDENT CINEMA CULTURE">
+      <text fill="currentColor" fontSize="19.5" fontWeight="650" lengthAdjust="spacingAndGlyphs" textLength="240" x="0" y="19">INDEPENDENT CINEMA CULTURE</text>
+    </svg>}
   </span>;
   return <div className="website-identity" data-identity={identity}>
-    {identity === "rec" && <button className="identity-rec" type="button" aria-pressed={glow}
+    {rec && <button className="identity-rec" type="button" aria-pressed={glow}
       aria-label={l("Switch REC illumination on or off", "Accendi o spegni la luce REC", "REC-Beleuchtung ein- oder ausschalten")[locale]}
       onClick={() => { illuminated = !glow; try { localStorage.setItem(key + "-rec", illuminated ? "on" : "off"); } catch {} listeners.forEach(fn => fn()); }}><span /></button>}
     <a className="identity-home" href={link(locale)} aria-label="Italy Short Film Days Berlin">
-      {identity !== "rec" && <Artwork name={identity === "v03" ? "hand" : identity === "v02original" ? "landmarkfull" : identity === "v02" ? "landmark" : "grid"} vertical={original} />}
+      {!rec && <Artwork name={identity === "v01b" ? "signature" : identity === "v03" ? "hand" : identity === "v02original" ? "landmarkfull" : identity === "v02" ? "landmark" : "grid"} vertical={original} />}
       {!original && word}
     </a>
   </div>;
