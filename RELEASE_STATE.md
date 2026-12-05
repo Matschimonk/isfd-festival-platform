@@ -5,13 +5,20 @@
 | Repository | [Matschimonk/isfd-festival-platform](https://github.com/Matschimonk/isfd-festival-platform) |
 | Live target | [Festival development website](https://italyshortfilmdays2027.rawdrivers.org/) |
 | Production version | V8.5.0 |
-| Deployed | 5 December 2026 |
-| Source commit | `8a1e043e3cfcb6bf141e78ef48c5f25676234e18` on `main` |
-| Release identifier | `ISFD-V85-POLISH-20261205-8a1e043` |
-| Deployment package SHA-256 | `838de84395f6624ed2416028f293a4469770f3f968bd553735f5d305d03e777e` |
-| Live homepage SHA-256 | `8f0c55e01a38a0758b89b2830f588ea635b167276c319e6bdf21acd32e5af3d4` |
-| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85-polish`. |
-| Manifest and package | `work/releases/ISFD-V85-POLISH-20261205-8a1e043/`; Hostinger `.isfd-v85-polish-20261205-8a1e043/`. |
+| Deployed | 6 December 2026 |
+| Source commit | `c6a5d4f152dd342bdef91b69754a5d4e57aee290` on `main` |
+| Release identifier | `ISFD-V85-REC-20261206-c6a5d4f` |
+| Deployment package SHA-256 | `2242cbe9d36a04ed2fe3c5172f3aea7821878d2a63b31d291d523dc2951e0e63` |
+| Live homepage SHA-256 | `21b617aee7e7fdc08d2c468dcbd9d60278748070df33ddf4db76c45c44de66e6` |
+| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85-rec-switch`. |
+| Manifest and package | `work/releases/ISFD-V85-REC-20261206-c6a5d4f/`; Hostinger `.isfd-v85-rec-20261206-c6a5d4f/`. |
+
+
+## Public V8.5 — Final REC Editorial Switch published, freeze pending Owner acceptance
+
+Published `ISFD-V85-REC-20261206-c6a5d4f` on 6 December 2026 (Europe/Berlin) from source `c6a5d4f152dd342bdef91b69754a5d4e57aee290`; all 463 installed files verified. Independent persistent editorial REC switch defaults ON; shared static headline marks disappear with their spacing when OFF. Transparent, larger REC Red programme dates/controls and Cinema Silver/graphite day titles installed. EN/IT both use The Award; TaxiDrivers Award has the shared mark. EN/IT desktop/mobile, independence, keyboard/touch, spacing, contrast and live checks passed. All twelve identities/Connected Network, navigation, RIVISTA, photography, People & Stories, Seats & Bookings and frozen Studio preserved. Beyond Cinema unchanged; further experiments deferred. Stop for final Owner acceptance before V8.5 freeze; no invitations.
+
+Package `2242cbe9d36a04ed2fe3c5172f3aea7821878d2a63b31d291d523dc2951e0e63`; homepage `21b617aee7e7fdc08d2c468dcbd9d60278748070df33ddf4db76c45c44de66e6`. Private archive `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-v85-rec-20261206-c6a5d4f/candidate.tar.gz`. Verified pre-switch polish rollback `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-before-ISFD-V85-REC-20261206-c6a5d4f-0ve7xizt`; archive SHA-256 `ea1477de6618070b5a61aa4e960ce06e32cb6c530e53515ff06712d2fbccd9ce`. Existing polish package remains unchanged. Available economics recorded in the existing local HQ ledger and release evidence. Full record: [Final REC switch release report](docs/releases/V8.5_FINAL_REC_SWITCH_RELEASE_REPORT.md).
 
 
 ## Public V8.5 — Final Editorial Polish published, freeze pending Owner acceptance
