@@ -1,0 +1,23 @@
+/* Owner-approved V8.5 editorial polish; existing identity and mobile navigation unchanged. */
+@media(min-width:1181px) {
+  .festival-header #main-nav { font-size:14.17px; }
+}
+/* Exact REC Red dates and controls; light NIGHT labels preserve small-text contrast. */
+.editorial-week summary .eyebrow { color:var(--rec-red); background:light-dark(transparent,#f5f3f1); border-radius:4px; padding:4px 6px; }
+.editorial-week .week-indicator::before { color:var(--rec-red); background:light-dark(transparent,#f5f3f1); display:grid; place-items:center; min-width:24px; min-height:32px; border-radius:4px; }
+.unified-programme { --v3-action:var(--rec-red); --v3-action-ink:#fff; }
+.unified-programme button:is([aria-pressed="true"],[aria-checked="true"],[aria-checked="mixed"]),
+.unified-programme .planner-save[aria-pressed="true"] { color:#fff; border-color:var(--rec-red); background:var(--rec-red); box-shadow:none; }
+.unified-programme .planner-save[aria-pressed="true"] svg { fill:currentColor; }
+.unified-programme .planner-save:is(:hover,:focus-visible) { color:#fff; border-color:var(--rec-red); background:var(--rec-red); }
+.unified-programme .my-festival-card[data-selected="true"] { border-color:var(--rec-red); box-shadow:inset 3px 0 var(--rec-red),0 0 0 1px color-mix(in srgb,var(--v3-ink) 35%,transparent); }
+/* Colour only: serif shape, tracking, subtitle and editorial layout stay unchanged. */
+.v8-rivista-masthead h1,.v8-magazine-header > a { transition:color 240ms ease; }
+.v8-rivista-masthead h1:hover,.v8-magazine-header > a:is(:hover,:focus-visible) { color:var(--rec-red); }
+.v85-rivista-voices { margin:clamp(28px,5vw,64px) 0 24px; }
+.v85-rivista-voices img { display:block; width:100%; height:auto; }
+.v85-rivista-voices figcaption { margin-top:10px; font-size:.75rem; line-height:1.5; color:#5b5e65; }
+/* Dedicated editorial mark, outside the lettering; no motion or glossy material. */
+.awards-hero #award-object { display:grid; grid-template-columns:clamp(18px,2vw,28px) minmax(0,1fr); align-items:start; gap:clamp(12px,1.8vw,22px); margin:0 0 1.25rem; text-transform:none; letter-spacing:-.04em; }
+.award-rec-dot { display:block; margin-top:.31em; width:100%; aspect-ratio:1; border-radius:50%; background:var(--rec-red); }
+@media(prefers-reduced-motion:reduce) { .v8-rivista-masthead h1,.v8-magazine-header > a { transition:none; } }

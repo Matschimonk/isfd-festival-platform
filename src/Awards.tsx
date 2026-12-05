@@ -67,7 +67,7 @@ export function Awards({ data, locale }: { data: Festival; locale: Locale }) {
       <section className="awards-hero v8-awards-cinema" aria-labelledby="award-object">
         <div>
           <p className="eyebrow">Italy Short Film Days Berlin 2026</p>
-          <h2 id="award-object">{copy.trophy[locale]}</h2>
+          <h1 id="award-object"><span className="award-rec-dot" aria-hidden="true" /><span>{copy.trophy[locale]}</span></h1>
           <p>{taxiDriversAward}</p>
           <p className="awards-credit">{copy.makers[locale]} Kevin Anthony Lavandero &amp; Glenn Beekhof.</p>
           <a className="editorial-link awards-winners-jump" href="#winners-2026">{copy.winners[locale]} <ArrowUpRight size={16} aria-hidden="true" /></a>

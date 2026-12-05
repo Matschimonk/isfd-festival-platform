@@ -1,5 +1,5 @@
 import { ProgrammeAtmosphere } from "./CinematicMedia";
-import { FestivalLife, MagazinePreview } from "./FestivalEditorial";
+import { MagazinePreview } from "./FestivalEditorial";
 import { DiscoverHero } from "./DiscoverHero";
 import { useEffect, useState, type ReactNode } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
@@ -410,7 +410,6 @@ function Home({ data, locale, t }: { data: Festival; locale: Locale; t: T }) {
         <FilmDiscovery data={data} locale={locale} />
         <HomeActivities locale={locale} />
         <HomeFestivalFootage locale={locale} />
-        <FestivalLife locale={locale} />
         <AwardsPreview data={data} locale={locale} />
         <MagazinePreview data={data} locale={locale} />
 
@@ -777,7 +776,7 @@ export function App({
               </a>
             )}
             <PreviewMark locale={locale} />
-            {!story && !eventHero && !(page === "journal" && !id && !missing) && (
+            {!story && !eventHero && !(page === "journal" && !id && !missing) && !(page === "awards" && !id && !missing) && (
               <h1 className={page === "journal" ? "journal-title" : undefined}>
                 {title}
               </h1>

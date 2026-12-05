@@ -640,7 +640,7 @@
 [data-section="awards"] { background: #f7f7f8; }
 :root[data-festival-theme="night"] [data-section="awards"] { background: var(--v3-canvas); }
 .v8-awards-cinema .eyebrow, .v8-awards-cinema > div > p.awards-credit { color: #50535e; }
-.v8-awards-cinema h2 { font: 400 clamp(3rem, 7vw, 7rem)/.94 Baskerville, Georgia, serif; }
+.v8-awards-cinema #award-object { font: 400 clamp(3rem, 7vw, 7rem)/.94 Baskerville, Georgia, serif; }
 .v8-awards-cinema .awards-winners-jump { margin-top: .6rem; color: inherit; }
 :root[data-festival-theme="night"] .v8-awards-cinema {
   background: radial-gradient(ellipse at 78% 30%, #292c33, #111318 66%);

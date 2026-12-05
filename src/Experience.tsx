@@ -1,3 +1,4 @@
+import { FestivalLife } from "./FestivalEditorial";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import {
   ArrowUpRight,
@@ -518,6 +519,7 @@ export function PeopleStories({ data, locale }: Props) {
             </div>
           </div>
         )}
+        <FestivalLife locale={locale} />
         <EditorialLink href={link(locale, "journal")}>{pages.journal[locale]}</EditorialLink>
       </section>
       <EditorialLink href={link(locale, "media")}>

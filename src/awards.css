@@ -13,7 +13,7 @@
   border: 1px solid #35343e;
 }
 .awards-hero .eyebrow { color: #f0c989; }
-.awards-hero h2 { font-size: clamp(2.5rem, 6vw, 5rem); line-height: .96; text-wrap: balance; }
+.awards-hero #award-object { font-size: clamp(2.5rem, 6vw, 5rem); line-height: .96; text-wrap: balance; }
 .awards-hero figure, .awards-grid figure { margin: 0; }
 .awards-hero img { display: block; width: 100%; height: auto; border-radius: 18px; }
 .awards-hero > div > p:not(.eyebrow) { color: inherit; }
@@ -75,5 +75,5 @@
   to { filter: brightness(1); }
 }
 @media (max-width: 700px) {
-  .awards-hero h2 { margin-block-end: .7rem; }
+  .awards-hero #award-object { margin-block-end: .7rem; }
 }

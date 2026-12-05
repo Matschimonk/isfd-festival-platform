@@ -260,6 +260,13 @@ export function JournalLanding({ data, locale }: { data: Festival; locale: Local
         <TaxiDriversReading subject="festival-journal" locale={locale} />
         {stories.filter((story) => story.id !== feature?.id && rivistaSections[2].categories.some((category) => category === story.category))
           .map((story) => <StoryCard key={story.id} story={story} locale={locale} />)}
+        <figure className="v85-rivista-voices">
+          <img src="/images/editorial-polish/voices-1920.webp"
+            srcSet="/images/editorial-polish/voices-800.webp 800w, /images/editorial-polish/voices-1920.webp 1920w"
+            sizes="(max-width: 760px) 94vw, 1100px" width={1920} height={1280} loading="lazy" decoding="async"
+            alt={l("Festival guests in conversation in a Berlin cinema courtyard, 2026", "Ospiti del festival in conversazione nel cortile di un cinema berlinese, 2026", "Festivalgäste im Gespräch im Hof eines Berliner Kinos, 2026")[locale]} />
+          <figcaption>{l("Conversations at the 2026 festival", "Conversazioni al festival 2026", "Gespräche beim Festival 2026")[locale]} · Photo: Andrea Briscoli</figcaption>
+        </figure>
         <a className="editorial-link" href={link(locale, "archive")}>{pages.archive[locale]} <ArrowUpRight size={16} aria-hidden="true" /></a>
       </section>
     </section>

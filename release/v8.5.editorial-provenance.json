@@ -1,0 +1,22 @@
+{
+  "source": "8Y2A8935.jpg",
+  "sourceSha256": "7b499c27498c14e5796524f2e833e20cb41a6a42332f9e738bb28a4b468a1820",
+  "sourceDimensions": [
+    6000,
+    4000
+  ],
+  "reference": "VOICES / Media Partners cover, native asset ISFD-7b499c27498c14e5",
+  "credit": "Andrea Briscoli",
+  "authorization": "Direct Owner final editorial polish request: recover and use the original VOICES cover photograph on the public RIVISTA page",
+  "derivatives": "Full-frame 1920px and 800px WebP, quality 90; original unchanged; metadata omitted from web derivatives",
+  "publicFiles": {
+    "images/editorial-polish/voices-1920.webp": {
+      "bytes": 262380,
+      "sha256": "a58da62c989d87c2a6d76d9ecc927de8b00ed13986bf7bc79622207584aa291f"
+    },
+    "images/editorial-polish/voices-800.webp": {
+      "bytes": 63544,
+      "sha256": "01d82b6f2968e29a508222d30673ba1969a26ae0ef702c2e99ef756d3a5791ca"
+    }
+  }
+}
