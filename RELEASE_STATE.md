@@ -6,12 +6,19 @@
 | Live target | [Festival development website](https://italyshortfilmdays2027.rawdrivers.org/) |
 | Production version | V8.5.0 |
 | Deployed | 5 December 2026 |
-| Source commit | `178ff161e6a2164661d35b658f514bedb6094e61` on `main` |
-| Release identifier | `ISFD-V85-R3-20261205-178ff16` |
-| Deployment package SHA-256 | `c073409734fb1144f6641dd026ce23f03ff9ff5374d3f35ea86a5f24d0bd335d` |
-| Live homepage SHA-256 | `018af4d82ca680c4a0aa4ded3a9902b6afc15d1a849b11579eac90a092facb4a` |
-| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85-identity-r3`. |
-| Manifest and package | `work/releases/ISFD-V85-R3-20261205-178ff16/`; Hostinger `.isfd-v85-r3-20261205-178ff16/`. |
+| Source commit | `7d0869c5e170b7a53f124b237d86ce9d5aa0af9a` on `main` |
+| Release identifier | `ISFD-V85-R8-20261205-7d0869c` |
+| Deployment package SHA-256 | `23bcfcef9c3078be5d59ffddab510cd3099b5ed3b5bcdf679394c26c5760a726` |
+| Live homepage SHA-256 | `fee9c497cc139116cc7560687474436a15e45a927d62d10fdb6ae4e7445193d5` |
+| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85-identity-r8`. |
+| Manifest and package | `work/releases/ISFD-V85-R8-20261205-7d0869c/`; Hostinger `.isfd-v85-r8-20261205-7d0869c/`. |
+
+
+## Public V8.5 — Final Identity Refinement R8 published
+
+Published `ISFD-V85-R8-20261205-7d0869c` on 5 December 2026 from source `7d0869c5e170b7a53f124b237d86ce9d5aa0af9a`; all 461 installed files verified. Twelve R8 identities are live. Connected Network is the provisional new-visitor default, with the supplied flat analogue V02 LED and six full-grid sequences, ON/OFF, reduced-motion fallback and hidden-page suspension. Static V.01b remains unchanged; valid preferences and compact composition continuity are preserved. Targeted desktop/mobile, motion, theme, persistence, navigation and live checks passed. Header, hero, typography, Seats & Bookings and frozen Studio remain preserved. Stop for final Owner acceptance; no invitations.
+
+Package `23bcfcef9c3078be5d59ffddab510cd3099b5ed3b5bcdf679394c26c5760a726`; homepage `fee9c497cc139116cc7560687474436a15e45a927d62d10fdb6ae4e7445193d5`. Private archive `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-v85-r8-20261205-7d0869c/candidate.tar.gz`. Verified pre-R8 R3 rollback `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-before-ISFD-V85-R8-20261205-7d0869c-yp3niryt`; archive SHA-256 `93e40aed34d3b685f905bb59d93b642991380f6d87a94041ce780bf02f22b513`. R3 package remains unchanged. Living Identity skill/package integrated in the existing local HQ with source/prototype/production records kept distinct and experimental status indexed. Economics ledger updated with observed, account-wide credit movement and resumed calendar elapsed; exclusive attribution unavailable. Full record: [R8 release report](docs/releases/V8.5_IDENTITY_R8_RELEASE_REPORT.md).
 
 
 ## Public V8.5 — Identity Selector R3 published
