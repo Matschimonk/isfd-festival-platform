@@ -2,7 +2,7 @@
 :root {
   --experience-paper: #f4e9d8;
   --experience-ink: #171211;
-  --experience-accent: #ff6651;
+  --experience-accent: var(--rec-red);
 }
 
 .festival-header {

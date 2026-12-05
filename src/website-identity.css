@@ -1,0 +1,52 @@
+/* Exact six-composition approved Header Viewer adaptation. SVG lettering is immutable. */
+.website-identity { grid-area: brand; display:flex; align-items:center; gap:0; width:246px; height:76px; min-width:0; }
+.identity-home { display:flex; align-items:center; gap:12px; color:inherit; text-decoration:none; min-width:0; }
+.identity-art { display:block; position:relative; width:54px; height:54px; flex-shrink:0; }
+.identity-art img { display:block; width:100%; height:100%; object-fit:contain; }
+.identity-art .identity-night { display:none; }
+:root[data-festival-theme="night"] .identity-art .identity-day { display:none; }
+:root[data-festival-theme="night"] .identity-art .identity-night { display:block; }
+.identity-art--vertical { width:110px; height:70px; }
+.identity-word { font:800 17px/1.04 Archivo,Arial,sans-serif; letter-spacing:-.035em; white-space:nowrap; }
+.identity-sub { display:block; font-size:8px; font-weight:500; letter-spacing:.045em; margin-top:8px; }
+.identity-selector { font:500 11px/1.2 Archivo,Arial,sans-serif; width:116px; min-height:36px; border:1px solid var(--v3-border); border-radius:6px; background:var(--v3-surface); color:var(--v3-ink); padding:6px; cursor:pointer; }
+.identity-selector:focus-visible { outline:2px solid var(--rec-red); outline-offset:3px; }
+/* Reused approved Living REC standby/LED surfaces; illumination has no media APIs. */
+.identity-rec { border:0; background:none; padding:10px; min-width:54px; min-height:44px; margin-right:12px; display:grid; place-items:center; cursor:pointer; flex-shrink:0; }
+.identity-rec span { display:block; width:24px; height:24px; border-radius:50%; background:#a41b20; transition:box-shadow .25s,background .25s; }
+.identity-rec[aria-pressed="true"] span { background:radial-gradient(circle at 35% 30%,#ff5757,#d00 70%); box-shadow:0 0 16px 5px #e51b2850; }
+@media(max-width:1180px) and (min-width:961px) { .festival-header #site-links { display:none; } .festival-header .header-inner { grid-template:"brand tools" auto / minmax(0,1fr) auto; } }
+@media(max-width:760px) {
+  .festival-header .header-inner { column-gap:8px; }
+  .website-identity { width:180px; height:70px; }
+  .identity-home { gap:8px; }
+  .identity-art { width:38px; height:44px; }
+  .identity-art--vertical { width:96px; height:64px; }
+  .identity-word { font-size:12px; }
+  .identity-sub { font-size:5.7px; margin-top:6px; }
+  .identity-rec { min-width:38px; padding:7px; margin-right:8px; }
+  .identity-selector { width:94px; min-height:32px; font-size:10px; }
+}
+@media(max-width:520px) {
+  .festival-header .header-inner { grid-template:"brand tools" auto / minmax(0,1fr) auto; }
+  .festival-header .header-tools { display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end; max-width:142px; }
+  .festival-header .header-tools .identity-selector { order:4; }
+  .festival-header .header-tools .languages { order:5; }
+  .website-identity { width:166px; }
+  .identity-word { font-size:11px; }
+  .identity-sub { font-size:5.2px; }
+}
+@media(prefers-reduced-motion:reduce) { .identity-rec span { transition:none; } }
+/* Exact red accents stay visible while NIGHT link text retains readable ink. */
+:root[data-festival-theme="night"] .festival-header a[aria-current="page"],
+:root[data-festival-theme="night"] .cinematic-card-modal .cinematic-card-actions a,
+:root[data-festival-theme="night"] .rivista-nav a { color:var(--v3-ink); text-decoration-color:var(--rec-red); }
+@media(max-width:360px) {
+  .website-identity { width:138px; }
+  .identity-home { gap:6px; }
+  .identity-art { width:32px; }
+  .identity-art--vertical { width:90px; }
+  .identity-word { font-size:9.5px; }
+  .identity-sub { font-size:4.5px; }
+  .identity-rec { min-width:32px; margin-right:6px; padding:4px; }
+}

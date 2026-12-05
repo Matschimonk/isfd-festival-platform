@@ -1,10 +1,18 @@
+@font-face {
+  font-family: Archivo;
+  src: url('/assets/identity-v85/Archivo-variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
 :root {
-  font-family: "Inter Variable", Arial, sans-serif;
+  --rec-red: #c70000;
+  font-family: Archivo, Arial, sans-serif;
   color: #f4f1ed;
   background: #101010;
   color-scheme: dark;
   font-synthesis: none;
-  --red: #f04843;
+  --red: var(--rec-red);
   --muted: #aaa5a2;
   --line: #2d2928;
   --gutter: clamp(22px, 5.55vw, 100px);
@@ -144,7 +152,7 @@ nav a:hover,
   background: currentColor;
 }
 .hero h1 {
-  font-family: "Barlow Condensed", "Liberation Sans Narrow", Impact, sans-serif;
+  font-family: Archivo, Arial, sans-serif;
   font-size: clamp(64px, 7.65vw, 121px);
   font-weight: 800;
   line-height: 0.82;

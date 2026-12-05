@@ -7,6 +7,7 @@ import {
   type Locale,
   type LocalizedContent,
 } from "./content";
+import { WebsiteIdentity, IdentitySelector } from "./WebsiteIdentity";
 import { FestivalTheme } from "./FestivalTheme";
 import { pages, ui } from "./copy";
 import { experience } from "./experience-content";
@@ -179,8 +180,9 @@ export function Header({
       }}
     >
       <div className="shell header-inner">
-        <Brand locale={locale} />
+        <WebsiteIdentity locale={locale} />
         <div className="header-tools">
+          <IdentitySelector locale={locale} />
           <FestivalTheme locale={locale} />
           <a
             className="ticket-cta"

@@ -36,9 +36,9 @@ export const pages = {
   newsletter: l("Newsletter", "Newsletter", "Newsletter"),
 };
 export const heroHeadline = {
-  en: ["FIVE DAYS", "MANY STORIES"],
-  it: ["CINQUE GIORNI", "TANTE STORIE"],
-  de: ["FÜNF TAGE", "VIELE GESCHICHTEN"],
+  en: ["INDEPENDENT", "CINEMA CULTURE"],
+  it: ["CULTURA DEL", "CINEMA INDIPENDENTE"],
+  de: ["UNABHÄNGIGE", "KINOKULTUR"],
 } as const;
 
 export const ui = {

@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://italyshortfilmdays2027.rawdrivers.org"
 BASELINE_PACKAGES = {
     "8.3.0": "f47938e3e8c0fe25fe2ad22c816ac0546639030fee2bd2e7c12ea3eff095af8d",
+    "8.5.0": "04cdf4d04d6d7c2c19c984641b24b76b251278baa5f6ad41fc3f0cb4b91b4a44",
     "8.4.0": "b5d28e04ee689d0059fdc4a181d095e22385f4f0bce92ecfff780fa4ab085b2f",
 }
 REMAP = {
@@ -62,6 +63,10 @@ def package(baseline, output, release, version, extra_retired):
         for old, new in REMAP.items():
             contents = contents.replace(old, new)
         files[path] = contents
+    for folder in ("images/identity-v85", "assets/identity-v85", "assets/seats-v02"):
+        for asset in (dist / folder).rglob("*"):
+            if asset.is_file():
+                files[asset.relative_to(dist).as_posix()] = asset.read_bytes()
     for path in list(files):
         if not ENTRY.fullmatch(path):
             continue

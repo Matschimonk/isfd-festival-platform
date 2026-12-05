@@ -84,7 +84,7 @@
   border-radius: var(--isfd-radius-control);
   color: #fff;
 }
-.cinematic-card-trigger:focus-visible { outline: 2px solid #ff877f; outline-offset: 3px; }
+.cinematic-card-trigger:focus-visible { outline: 2px solid var(--rec-red); outline-offset: 3px; }
 .cinematic-card-copy {
   position: absolute;
   z-index: 1;
@@ -145,7 +145,7 @@
 }
 .cinematic-card-copy .cinematic-card-actions a { min-height: 25px; }
 .cinematic-card-trigger:focus-visible ~ .cinematic-card-copy .cinematic-card-title {
-  text-decoration: underline 2px #ff877f;
+  text-decoration: underline 2px var(--rec-red);
   text-underline-offset: .23em;
 }
 .cinematic-card:is(:focus-within):not([data-expanded], [data-dismissed]) .cinematic-card-extra {

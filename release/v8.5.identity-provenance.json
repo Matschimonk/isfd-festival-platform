@@ -1,0 +1,62 @@
+{
+  "source": "Approved ISFD V8.5 Header Identity Preview / Creative Studio V0.6.7 R10",
+  "artworkSha256": {
+    "grid-day.svg": "d1657665077f97977311621acd1e93a297c42a6b79bac1e961c65872031dd90c",
+    "hand-day.svg": "62acf97832d47172fcb73c01029da886e1b21077602ec0c31f719fbd5490f5c9",
+    "landmark-day.svg": "c1e68190b437fd6ae35818a348dc2b94d5d4b0304d0f26373322660f299826c6",
+    "landmarkfull-day.svg": "33c7d3e3186646dd0176e870774918a29a3ba82c45b2df2907bc2b49de86981f",
+    "grid-night.svg": "d1657665077f97977311621acd1e93a297c42a6b79bac1e961c65872031dd90c",
+    "hand-night.svg": "addb3fb672bed12c4b7ecead2cb75fafe1190045e654b2831b7a1c99abb32532",
+    "landmark-night.svg": "905adb24069a78cf9bcc83d7e441c23b5702b7d286a8844582dfedaa3d890002",
+    "landmarkfull-night.svg": "01afd939f7d1ae519a6991d576d9f680714dd7a7cf954a6c34d34b7aee410bc5"
+  },
+  "recRed": "#c70000",
+  "font": "Archivo variable, SIL OFL; Antonello moodboard Archivo Black/ExtraBold/Regular/SemiBold, source pages 1\u201313",
+  "fontSha256": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053",
+  "publicFiles": {
+    "images/identity-v85/landmarkfull-night.svg": {
+      "bytes": 23682,
+      "sha256": "01afd939f7d1ae519a6991d576d9f680714dd7a7cf954a6c34d34b7aee410bc5"
+    },
+    "images/identity-v85/hand-night.svg": {
+      "bytes": 20937,
+      "sha256": "addb3fb672bed12c4b7ecead2cb75fafe1190045e654b2831b7a1c99abb32532"
+    },
+    "images/identity-v85/hand-day.svg": {
+      "bytes": 20937,
+      "sha256": "62acf97832d47172fcb73c01029da886e1b21077602ec0c31f719fbd5490f5c9"
+    },
+    "images/identity-v85/grid-night.svg": {
+      "bytes": 4036,
+      "sha256": "d1657665077f97977311621acd1e93a297c42a6b79bac1e961c65872031dd90c"
+    },
+    "images/identity-v85/landmark-night.svg": {
+      "bytes": 8130,
+      "sha256": "905adb24069a78cf9bcc83d7e441c23b5702b7d286a8844582dfedaa3d890002"
+    },
+    "images/identity-v85/landmarkfull-day.svg": {
+      "bytes": 23682,
+      "sha256": "33c7d3e3186646dd0176e870774918a29a3ba82c45b2df2907bc2b49de86981f"
+    },
+    "images/identity-v85/grid-day.svg": {
+      "bytes": 4036,
+      "sha256": "d1657665077f97977311621acd1e93a297c42a6b79bac1e961c65872031dd90c"
+    },
+    "images/identity-v85/landmark-day.svg": {
+      "bytes": 8130,
+      "sha256": "c1e68190b437fd6ae35818a348dc2b94d5d4b0304d0f26373322660f299826c6"
+    },
+    "assets/identity-v85/Archivo-variable.ttf": {
+      "bytes": 658596,
+      "sha256": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053"
+    },
+    "assets/identity-v85/Archivo-OFL.txt": {
+      "bytes": 4388,
+      "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b"
+    },
+    "assets/seats-v02/ISFD_SEATS_AND_BOOKINGS_V02.html": {
+      "bytes": 238649,
+      "sha256": "5d8cab6134d2af846ab1a7a2e32683e261235d13d77747f04fa3dd63cb47f898"
+    }
+  }
+}

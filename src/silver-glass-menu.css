@@ -10,7 +10,7 @@
   --silver-bracket: rgb(223 233 255 / 80%);
   --silver-sheen: linear-gradient(125deg, transparent 12%, rgb(240 245 255 / 13%) 42%, transparent 72%);
   --silver-hover: linear-gradient(110deg, rgb(211 223 243 / 16%), rgb(176 197 225 / 6%) 54%, transparent);
-  --silver-active: linear-gradient(110deg, rgb(255 135 127 / 16%), rgb(255 135 127 / 4%) 73%, transparent);
+  --silver-active: linear-gradient(110deg, rgb(199 0 0 / 16%), rgb(199 0 0 / 4%) 73%, transparent);
   --silver-active-ink: var(--v3-action);
   --silver-reflection: linear-gradient(127deg, transparent 22%, rgb(220 232 255 / 6%) 44%, transparent 64%),
     radial-gradient(ellipse at 2% 0%, rgb(217 231 255 / 10%), transparent 48%);
@@ -49,7 +49,7 @@
   --silver-bracket: #52657e;
   --silver-sheen: linear-gradient(125deg, transparent 12%, rgb(255 255 255 / 34%) 42%, transparent 72%);
   --silver-hover: linear-gradient(125deg, rgb(87 106 128 / 16%), rgb(255 255 255 / 34%) 46%, transparent 88%);
-  --silver-active: linear-gradient(110deg, rgb(255 166 160 / 32%), rgb(255 135 127 / 7%) 72%, transparent);
+  --silver-active: linear-gradient(110deg, rgb(199 0 0 / 32%), rgb(199 0 0 / 7%) 72%, transparent);
   --silver-active-ink: #751422;
   --silver-reflection: linear-gradient(122deg, transparent 12%, rgb(255 255 255 / 23%) 29%, rgb(228 236 246 / 15%) 45%, transparent 63%),
     radial-gradient(ellipse at 0% 0%, rgb(255 255 255 / 35%), transparent 54%),

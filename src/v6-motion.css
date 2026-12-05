@@ -151,7 +151,7 @@
 }
 .v6-card-title:is(:hover, :focus-visible) {
   text-decoration: underline 2px;
-  text-decoration-color: #ff877f;
+  text-decoration-color: var(--rec-red);
   text-underline-offset: .22em;
 }
 .v6-film-image[data-matching] img { opacity: .22; }
@@ -267,7 +267,7 @@
   outline: 2px solid var(--v6-focus);
   outline-offset: 3px;
 }
-.v6-card-title:focus-visible { outline-color: #ff877f; }
+.v6-card-title:focus-visible { outline-color: var(--rec-red); }
 @media (max-width: 760px) {
   .v6-people { grid-template-columns: minmax(0, 1fr); }
 }

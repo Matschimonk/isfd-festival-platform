@@ -20,6 +20,7 @@ import "./cinematic-polish.css";
 import "./public-experience.css";
 import "./beyond-the-screen.css";
 import "./mobile-experience.css";
+import "./website-identity.css";
 import { releaseV61, v6Development } from "./release-mode";
 import { installVideoPlayback } from "./video-playback";
 import { installDiscoveryScroll } from "./discovery-scroll";
