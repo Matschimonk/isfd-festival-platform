@@ -9,7 +9,7 @@ import { HeadlineReveal, SilverCard } from "./PublicMotion";
 import { releasePlayback, startVideo, whenPlaybackIdle } from "./video-playback";
 
 const media = "/v61-media/";
-const awardLabel = l("The Award", "Il premio", "Der Preis");
+const awardLabel = l("The Award", "The Award", "Der Preis");
 const bestFilm = l("Best Film · 2026", "Miglior film · 2026", "Bester Film · 2026");
 const trophyCredit = "Kevin Anthony Lavandero & Glenn Beekhof";
 const trophyBy = l("Trophy by", "Statuetta di", "Trophäe von");

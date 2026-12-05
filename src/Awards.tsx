@@ -1,3 +1,4 @@
+import { EditorialHeadline } from "./EditorialRec";
 import { photoReviewEnabled, ReviewPhoto } from "./ReviewPhoto";
 import { ArrowUpRight } from "lucide-react";
 import { ArchiveFilmVisual, ArchiveVisual } from "./ArchiveVisuals";
@@ -9,7 +10,7 @@ import { CeremonyCinema } from "./CinematicMedia";
 import { TrophyReveal } from "./TrophyReveal";
 
 const copy = {
-  trophy: l("The Award", "Il premio", "Der Preis"),
+  trophy: l("The Award", "The Award", "Der Preis"),
   sculpture: l("Gold cameraman-shaped TaxiDrivers Award statuette", "Statuetta dorata del TaxiDrivers Award a forma di operatore cinematografico", "Goldene Statuette des TaxiDrivers Award in Form eines Kameramanns"),
   makers: l("Trophy created by", "Statuetta realizzata da", "Trophäe gestaltet von"),
   winners: l("Winners 2026", "Vincitori 2026", "Preisträger 2026"),
@@ -67,8 +68,8 @@ export function Awards({ data, locale }: { data: Festival; locale: Locale }) {
       <section className="awards-hero v8-awards-cinema" aria-labelledby="award-object">
         <div>
           <p className="eyebrow">Italy Short Film Days Berlin 2026</p>
-          <h1 id="award-object"><span className="award-rec-dot" aria-hidden="true" /><span>{copy.trophy[locale]}</span></h1>
-          <p>{taxiDriversAward}</p>
+          <EditorialHeadline as="h1" id="award-object">{copy.trophy[locale]}</EditorialHeadline>
+          <EditorialHeadline as="p" className="award-brand-headline">{taxiDriversAward}</EditorialHeadline>
           <p className="awards-credit">{copy.makers[locale]} Kevin Anthony Lavandero &amp; Glenn Beekhof.</p>
           <a className="editorial-link awards-winners-jump" href="#winners-2026">{copy.winners[locale]} <ArrowUpRight size={16} aria-hidden="true" /></a>
         </div>
@@ -159,7 +160,7 @@ export function AwardsPreview({ data, locale }: { data: Festival; locale: Locale
     <img src="/images/v62/trophy-small.webp" alt={copy.sculpture[locale]} width={480} height={480} loading="lazy" />
     <div>
       <p className="eyebrow">ISFD · 2026</p>
-      <h2 id="discover-awards-title">{taxiDriversAward}</h2>
+      <EditorialHeadline id="discover-awards-title">{taxiDriversAward}</EditorialHeadline>
       {winner && <p>{winner.title[locale]} · {film?.title ?? winner.recipient}</p>}
       <a className="editorial-link" href={link(locale, "awards") + "#winners-2026"}>
         {copy.winners[locale]} <ArrowUpRight size={16} aria-hidden="true" />

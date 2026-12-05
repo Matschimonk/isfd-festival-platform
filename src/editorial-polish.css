@@ -3,8 +3,6 @@
   .festival-header #main-nav { font-size:14.17px; }
 }
 /* Exact REC Red dates and controls; light NIGHT labels preserve small-text contrast. */
-.editorial-week summary .eyebrow { color:var(--rec-red); background:light-dark(transparent,#f5f3f1); border-radius:4px; padding:4px 6px; }
-.editorial-week .week-indicator::before { color:var(--rec-red); background:light-dark(transparent,#f5f3f1); display:grid; place-items:center; min-width:24px; min-height:32px; border-radius:4px; }
 .unified-programme { --v3-action:var(--rec-red); --v3-action-ink:#fff; }
 .unified-programme button:is([aria-pressed="true"],[aria-checked="true"],[aria-checked="mixed"]),
 .unified-programme .planner-save[aria-pressed="true"] { color:#fff; border-color:var(--rec-red); background:var(--rec-red); box-shadow:none; }
@@ -18,6 +16,5 @@
 .v85-rivista-voices img { display:block; width:100%; height:auto; }
 .v85-rivista-voices figcaption { margin-top:10px; font-size:.75rem; line-height:1.5; color:#5b5e65; }
 /* Dedicated editorial mark, outside the lettering; no motion or glossy material. */
-.awards-hero #award-object { display:grid; grid-template-columns:clamp(18px,2vw,28px) minmax(0,1fr); align-items:start; gap:clamp(12px,1.8vw,22px); margin:0 0 1.25rem; text-transform:none; letter-spacing:-.04em; }
-.award-rec-dot { display:block; margin-top:.31em; width:100%; aspect-ratio:1; border-radius:50%; background:var(--rec-red); }
+.awards-hero #award-object { margin:0 0 1.25rem; text-transform:none; letter-spacing:-.04em; }
 @media(prefers-reduced-motion:reduce) { .v8-rivista-masthead h1,.v8-magazine-header > a { transition:none; } }

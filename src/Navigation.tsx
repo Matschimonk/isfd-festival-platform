@@ -8,6 +8,7 @@ import {
   type LocalizedContent,
 } from "./content";
 import { WebsiteIdentity, IdentitySelector } from "./WebsiteIdentity";
+import { EditorialRecSwitch } from "./EditorialRec";
 import { FestivalTheme } from "./FestivalTheme";
 import { pages, ui } from "./copy";
 import { experience } from "./experience-content";
@@ -183,6 +184,7 @@ export function Header({
         <WebsiteIdentity locale={locale} />
         <div className="header-tools">
           <IdentitySelector locale={locale} />
+          <EditorialRecSwitch locale={locale} />
           <FestivalTheme locale={locale} />
           <a
             className="ticket-cta"

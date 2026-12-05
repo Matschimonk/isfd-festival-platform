@@ -1,3 +1,4 @@
+import { EditorialHeadline } from "./EditorialRec";
 import { FestivalLife } from "./FestivalEditorial";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import {
@@ -52,7 +53,7 @@ type Titled = { title: string; children: ReactNode; id?: string };
 function EditorialSection({ title, children, id }: Titled) {
   return (
     <section className="editorial-section" id={id}>
-      <h2>{title}</h2>
+      {id === "week" || id === "beyond-cinema" ? <EditorialHeadline>{title}</EditorialHeadline> : <h2>{title}</h2>}
       {children}
     </section>
   );
@@ -709,7 +710,7 @@ export function HomeFestivalFootage({ locale }: { locale: Locale }) {
   return <section className="archive-promo v8-festival-footage" id="beyond-the-screen">
     {cinematicReview ? <DocumentaryExcerpt clip="discussion" locale={locale} /> : <ArchiveTrailer locale={locale} />}
     <div>
-      <h2>{l("Beyond the Screen", "Oltre lo schermo", "Jenseits der Leinwand")[locale]}</h2>
+      <EditorialHeadline>{l("Beyond the Screen", "Oltre lo schermo", "Jenseits der Leinwand")[locale]}</EditorialHeadline>
       <p className="archive-display-intro">{x.archiveIntro[locale]}</p>
       <EditorialLink href={link(locale, "archive")}>{x.archiveMedia[locale]}</EditorialLink>
     </div>

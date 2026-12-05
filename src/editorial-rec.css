@@ -1,0 +1,31 @@
+/* Independent temporary editorial switch; no identity/theme/motion state is shared. */
+.editorial-rec-switch { display:inline-grid; place-items:center; flex:0 0 36px; width:36px; min-width:36px; height:36px; padding:0; border:1px solid var(--v3-border); border-radius:8px; background:var(--v3-surface); cursor:pointer; }
+.editorial-rec-led { display:block; width:12px; height:12px; border-radius:50%; background:#98000a; }
+.editorial-rec-switch[aria-checked="true"] .editorial-rec-led { background:#ff2118; box-shadow:0 0 7px #ff211860,0 0 2px #ff2118aa; }
+.editorial-rec-switch:focus-visible { outline:2px solid var(--v3-ink); outline-offset:3px; }
+/* Opt-in principal headings only; excluded titles never receive this component. */
+.editorial-headline { --editorial-dot-size:clamp(8px,.311111em,31.36px); --editorial-dot-gap:clamp(10px,.2em,22px); }
+:root:not([data-editorial-rec="off"]) .editorial-headline { display:grid; grid-template-columns:var(--editorial-dot-size) minmax(0,1fr); align-items:start; column-gap:var(--editorial-dot-gap); }
+.editorial-rec-mark { display:block; width:var(--editorial-dot-size); aspect-ratio:1; margin-top:.31em; border-radius:50%; background:var(--rec-red); box-shadow:none; filter:none; animation:none; }
+.editorial-headline-text { min-width:0; }
+#award-object { --editorial-dot-size:clamp(20.16px,2.24vw,31.36px); --editorial-dot-gap:clamp(12px,1.8vw,22px); }
+:root[data-editorial-rec="off"] .editorial-headline { display:block; }
+:root[data-editorial-rec="off"] .editorial-rec-mark { display:none; }
+:root[data-editorial-rec="off"] .editorial-headline-text { display:contents; }
+/* Transparent programme dates/controls. Bold enlarged dates qualify as large text. */
+.editorial-week details[open] { background:none; }
+.editorial-week summary { min-height:68px; }
+.editorial-week summary .eyebrow { color:var(--rec-red); font-family:Archivo,Arial,sans-serif; font-size:clamp(1.17rem,1.9vw,1.4rem); font-weight:800; letter-spacing:.025em; line-height:1.35; padding:0; border:0; border-radius:0; background:none; box-shadow:none; }
+.editorial-week .week-indicator::before { display:grid; place-items:center; min-width:44px; min-height:44px; color:var(--rec-red); background:none; border:0; border-radius:0; box-shadow:none; font-size:28px; font-weight:600; }
+.editorial-week summary { grid-template-columns:minmax(108px,22%) minmax(0,1fr) 44px; gap:12px; }
+.editorial-week summary strong { color:light-dark(#2b2b2b,#c2c2bf); }
+.editorial-week summary:focus-visible { outline:2px solid var(--v3-ink); outline-offset:3px; }
+@media(max-width:760px) { .editorial-week summary { grid-template-columns:minmax(108px,35%) minmax(0,1fr) 44px; } }
+@media(max-width:520px) {
+  .festival-header .header-tools .ticket-cta { order:0; }
+  .festival-header .header-tools .menu-toggle { order:1; }
+  .festival-header .header-tools .identity-selector { order:2; width:92px; }
+  .festival-header .header-tools .editorial-rec-switch { order:3; flex-basis:44px; width:44px; min-width:44px; height:44px; }
+  .festival-header .header-tools .v3-theme { order:4; }
+  .festival-header .header-tools .languages { order:5; }
+}
