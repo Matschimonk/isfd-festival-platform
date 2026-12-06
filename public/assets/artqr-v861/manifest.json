@@ -1,0 +1,111 @@
+{
+  "version": "8.6.1-artistic-prototype",
+  "source": "Original ARTQR Collection V02 + chromatic lab + owner download-7 through download-11 references",
+  "editions": [
+    {
+      "id": "01",
+      "sourceEdition": "01",
+      "payload": "https://italyshortfilmdays2027.rawdrivers.org/#artqr=01",
+      "asset": "/assets/artqr-v861/ARTQR_01_ART.svg",
+      "asset_sha256": "c3179d136ff2ba1902a2246111018a1abee2b2dca3dc3a63bb37110784c64cd1",
+      "fallback": "/assets/artqr-v86/ARTQR_01.svg",
+      "fallback_sha256": "2143f5b3b1a04cb76bdfef685517f4ac53a392b935bdaea93ea5ce8ccc87df03",
+      "version": 6,
+      "errorCorrection": "H",
+      "mask": 0,
+      "quietZoneModules": 4,
+      "palette": [
+        "#c70000",
+        "#922477",
+        "#2449a6"
+      ],
+      "style": "network",
+      "admission": false,
+      "payment": false
+    },
+    {
+      "id": "07",
+      "sourceEdition": "07",
+      "payload": "https://italyshortfilmdays2027.rawdrivers.org/#artqr=07",
+      "asset": "/assets/artqr-v861/ARTQR_07_ART.svg",
+      "asset_sha256": "f5b385963994424489f9f528081fff82c37825c13822915382e7ef710777e666",
+      "fallback": "/assets/artqr-v86/ARTQR_07.svg",
+      "fallback_sha256": "5f00bcd635b77aab415ac61f084cf9680257e8067fd74caf3731ae00a33253d0",
+      "version": 6,
+      "errorCorrection": "H",
+      "mask": 0,
+      "quietZoneModules": 4,
+      "palette": [
+        "#006f70",
+        "#3a42a0",
+        "#a32f78"
+      ],
+      "style": "network",
+      "admission": false,
+      "payment": false
+    },
+    {
+      "id": "09",
+      "sourceEdition": "09",
+      "payload": "https://italyshortfilmdays2027.rawdrivers.org/#artqr=09",
+      "asset": "/assets/artqr-v861/ARTQR_09_ART.svg",
+      "asset_sha256": "d55bf9c629ad9457264f8f1ad78304ac431c3ceb904667dc3cfa3e680b7b073e",
+      "fallback": "/assets/artqr-v86/ARTQR_09.svg",
+      "fallback_sha256": "f49591efd4aece7b331dfc9772df95fb7a397ea592743e4c8287093f6526938e",
+      "version": 6,
+      "errorCorrection": "H",
+      "mask": 0,
+      "quietZoneModules": 4,
+      "palette": [
+        "#252a35",
+        "#596173",
+        "#282a34"
+      ],
+      "style": "network",
+      "admission": false,
+      "payment": false
+    },
+    {
+      "id": "11",
+      "sourceEdition": "11",
+      "payload": "ISFD SEED 001 | Independent cinema culture. REC MORE.",
+      "asset": "/assets/artqr-v861/ARTQR_11_ART.svg",
+      "asset_sha256": "7cd16f7b420803094dbee1b4bdb3625f0a6d1191162c4208d3de353e8408dfc4",
+      "fallback": "/assets/artqr-v86/ARTQR_11.svg",
+      "fallback_sha256": "560188d6d21ac526623bfb5aeded31965d02bdb5df22602261fd08c4374b09a3",
+      "version": 6,
+      "errorCorrection": "H",
+      "mask": 0,
+      "quietZoneModules": 4,
+      "palette": [
+        "#9c4516",
+        "#a12463",
+        "#483d9e"
+      ],
+      "style": "vertical",
+      "admission": false,
+      "payment": false
+    },
+    {
+      "id": "support",
+      "sourceEdition": "01",
+      "payload": "https://italyshortfilmdays2027.rawdrivers.org/#artqr=01",
+      "asset": "/assets/artqr-v861/ARTQR_support_ART.svg",
+      "asset_sha256": "abaccdad03fc180f6fe56474f39b87bb86ed98bb5b2fa94ada2cd9a54beb9863",
+      "fallback": "/assets/artqr-v86/ARTQR_01.svg",
+      "fallback_sha256": "2143f5b3b1a04cb76bdfef685517f4ac53a392b935bdaea93ea5ce8ccc87df03",
+      "version": 6,
+      "errorCorrection": "H",
+      "mask": 0,
+      "quietZoneModules": 4,
+      "palette": [
+        "#9c4516",
+        "#9a326d",
+        "#5540a5"
+      ],
+      "style": "network",
+      "admission": false,
+      "payment": false
+    }
+  ]
+}

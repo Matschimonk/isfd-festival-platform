@@ -93,3 +93,41 @@
 /* Keep the destination title below the preserved sticky festival header. */
 :is(#seats,#ticket-options,#festival-pass,#invite-friends,#support-cinema,.artqr-edition) {scroll-margin-top:160px}
 @media(max-width:600px) {:is(#seats,#ticket-options,#festival-pass,#invite-friends,#support-cinema,.artqr-edition) {scroll-margin-top:210px}}
+/* V8.6.1 — source-led chromatic collectibles and shared cinema invitation. */
+.artqr-edition {position:relative;background:linear-gradient(145deg,#191a21,#36182e 60%,#293854);border-color:#a9a9b5;box-shadow:inset 0 1px 0 #f6f5ff80,inset 0 -1px 0 #0008}
+.artqr-edition.lagoon {background:linear-gradient(145deg,#10292e,#303153 55%,#482b46)}
+.artqr-edition.silver {background:linear-gradient(125deg,#a4a8b1 0%,#343842 20%,#555b69 52%,#282d38 76%,#adb5c2 100%);border:2px solid #dfe2e7}
+.artqr-edition.seed {background:linear-gradient(145deg,#413020,#49273e 55%,#30284b)}
+.artqr-matrix {background:transparent;border-radius:10px}
+.artqr-fallback img {display:block;width:100%;height:auto;background:#faf8f3;border-radius:4px;margin:12px 0}
+.artqr-fallback a {display:inline-flex;min-height:44px;align-items:center}
+.support-culture figure {background:linear-gradient(140deg,#edbd70,#d77d9d 35%,#8176ce 70%,#60bdc0);border:1px solid #aeb1b9;box-shadow:inset 0 1px 0 #ffffffa0}
+.invite-editorial {padding:clamp(20px,3vw,40px)}
+.invite-editorial-intro {display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,50px);align-items:center}
+.invite-editorial-intro h2 {font-size:clamp(36px,4.6vw,64px);line-height:1.04;letter-spacing:-.04em;margin:0 0 24px}
+.invite-editorial .invite-introduction {font-size:clamp(17px,1.6vw,21px);line-height:1.6;max-width:38ch;margin:0 0 24px}
+.invite-kicker {display:inline-block;font-size:11px;font-weight:750;letter-spacing:.13em;color:var(--muted)}
+.invite-archive-photo .v8-review-photo {margin:0!important}
+.invite-archive-photo .v8-review-photo img {width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:9px}
+.invite-archive-photo figcaption,.invite-archive-photo>span {font-size:11px;line-height:1.5;color:var(--muted);margin:7px 0;display:block}
+.invite-cards {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:30px 0}
+.invite-card {display:flex;flex-direction:column;align-items:start;padding:20px;min-width:0;border:1px solid var(--v3-border);border-radius:11px;background:linear-gradient(135deg,light-dark(#fff9,#c8d8ff0c),var(--v3-surface) 75%);text-decoration:none;transition:border-color .22s,box-shadow .22s,background .22s;color:var(--v3-ink)}
+.invite-card>svg {margin-bottom:20px;color:var(--v3-ink)}
+.invite-card h3 {font-size:21px;line-height:1.12;letter-spacing:-.025em;margin:0 0 12px;color:var(--v3-ink)}
+.invite-card p {font-size:14px;line-height:1.55;margin:0 0 20px;color:var(--muted)}
+.invite-card>span {display:flex;align-items:center;justify-content:space-between;gap:8px;align-self:stretch;font-size:12px;line-height:1.4;font-weight:650;margin-top:auto;min-height:44px}
+.invite-card:focus-visible {outline:2px solid var(--v3-ink);outline-offset:3px}
+.invite-footer {border-top:1px solid var(--v3-border);padding-top:20px}
+.invite-editorial .invite-offer-note {font-size:13px;line-height:1.6;color:var(--muted);max-width:82ch;margin:0 0 20px}
+.share-compact {align-items:center;gap:16px;margin-top:0}
+.share-compact>.v3-cta {display:inline-flex;align-items:center;gap:10px}
+.share-link-details {min-width:0;max-width:100%;font-size:13px}
+.share-link-details summary {cursor:pointer;min-height:44px;display:list-item;align-content:center}
+.share-link-details label {display:grid;gap:8px;margin:12px 0;max-width:100%}
+.share-link-details input {width:min(480px,100%);max-width:100%;min-width:0}
+.share-link-details a {display:inline-flex;align-items:center;min-height:44px}
+.share-status {font-size:13px;min-height:1.6em;margin-bottom:0}
+@media(hover:hover) {.invite-card:hover {border-color:light-dark(#8a7b86,#9495a6);box-shadow:0 0 24px light-dark(#9a789015,#a8baff12),inset 0 1px 0 #ffffff20;background:linear-gradient(135deg,light-dark(#fff,#bbc7f21c),var(--v3-surface) 90%)}}
+@media(max-width:1050px) {.invite-cards {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px) {.invite-editorial-intro {grid-template-columns:1fr}.invite-editorial-intro h2 {font-size:36px}.invite-cards {grid-template-columns:1fr}.invite-card {padding:18px}.invite-card>svg {margin-bottom:14px}.invite-card h3 {font-size:22px}.share-compact {align-items:start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce) {.invite-card {transition:none}}

@@ -97,7 +97,7 @@ export function validateBuildInputs({ withMedia = false } = {}) {
   for (const [input, [directory, filename]] of Object.entries(sources)) {
     const files = listFiles(directory);
     const expected = media.assets.filter((asset) => asset.input === input);
-    const identity = input === "tracked-public" ? { ...readJson(join(root, "release/v8.5.identity-provenance.json")).publicFiles, ...readJson(join(root, "release/v8.5.editorial-provenance.json")).publicFiles, ...readJson(join(root, "release/v8.6.artqr-provenance.json")).publicFiles } : {};
+    const identity = input === "tracked-public" ? { ...readJson(join(root, "release/v8.5.identity-provenance.json")).publicFiles, ...readJson(join(root, "release/v8.5.editorial-provenance.json")).publicFiles, ...readJson(join(root, "release/v8.6.artqr-provenance.json")).publicFiles, ...readJson(join(root, "release/v8.6.1.artqr-provenance.json")).publicFiles } : {};
     for (const [path, metadata] of Object.entries(identity)) verifyFile(join(directory, path), metadata);
     requireCondition(files.length === expected.length + Object.keys(identity).length, `Unexpected files in ${directory}`);
     for (const asset of expected) verifyFile(join(directory, filename(asset.hostingerPath)), asset);

@@ -1,0 +1,30 @@
+{
+  "status": "artistic prototype; Owner acceptance pending",
+  "source": "ARTQR Collection V02, Chromatic Lab, download-7 through download-11; Communication Capsule V02",
+  "publicFiles": {
+    "assets/artqr-v861/ARTQR_support_ART.svg": {
+      "bytes": 66915,
+      "sha256": "abaccdad03fc180f6fe56474f39b87bb86ed98bb5b2fa94ada2cd9a54beb9863"
+    },
+    "assets/artqr-v861/ARTQR_07_ART.svg": {
+      "bytes": 74244,
+      "sha256": "f5b385963994424489f9f528081fff82c37825c13822915382e7ef710777e666"
+    },
+    "assets/artqr-v861/manifest.json": {
+      "bytes": 3584,
+      "sha256": "7b9bc87d64f3e6eac8eebddeba83bd9faf03803e7fca42519e5e62c0393cda7f"
+    },
+    "assets/artqr-v861/ARTQR_01_ART.svg": {
+      "bytes": 66879,
+      "sha256": "c3179d136ff2ba1902a2246111018a1abee2b2dca3dc3a63bb37110784c64cd1"
+    },
+    "assets/artqr-v861/ARTQR_11_ART.svg": {
+      "bytes": 48082,
+      "sha256": "7cd16f7b420803094dbee1b4bdb3625f0a6d1191162c4208d3de353e8408dfc4"
+    },
+    "assets/artqr-v861/ARTQR_09_ART.svg": {
+      "bytes": 74087,
+      "sha256": "d55bf9c629ad9457264f8f1ad78304ac431c3ceb904667dc3cfa3e680b7b073e"
+    }
+  }
+}
