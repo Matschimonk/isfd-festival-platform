@@ -4,15 +4,21 @@
 |---|---|
 | Repository | [Matschimonk/isfd-festival-platform](https://github.com/Matschimonk/isfd-festival-platform) |
 | Live target | [Festival development website](https://italyshortfilmdays2027.rawdrivers.org/) |
-| Production version | V8.6.0 |
+| Production version | V8.6.1 |
 | Deployed | 6 December 2026 |
-| Source commit | `caa75dce9ef461c467baceb2ca897eba05b289ba` on `main` |
-| Release identifier | `ISFD-V86-20261206-caa75dc` |
-| Deployment package SHA-256 | `c685d57759d02f11e1d6311cca3b7b2ffdc7f64c0faa96a903be45a9e3b14e86` |
-| Live homepage SHA-256 | `7832b5ffede6774e88766ba5f816fa1a22cd2eaa5a74a3d3f41570201b05f66f` |
-| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v86-experience`. |
-| Manifest and package | `work/releases/ISFD-V86-20261206-caa75dc/`; Hostinger `.isfd-v86-20261206-caa75dc/`. |
+| Source commit | `77506f13a7622dc476690ce2391c335b5f6458e7` on `main` |
+| Release identifier | `ISFD-V861-20261206-77506f1` |
+| Deployment package SHA-256 | `371fc007a4068b24b879564058b1d471b477b946285c852b9f8e0b2441a4b478` |
+| Live homepage SHA-256 | `fd7ff15a086f8994a449fa5242dc643b5a4467f32474df21be251cd982715d79` |
+| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v861-polish`. |
+| Manifest and package | `work/releases/ISFD-V861-20261206-77506f1/`; Hostinger `.isfd-v861-20261206-77506f1/`. |
 
+
+## Public V8.6.1 — Final Creative Polish published
+
+Owner accepted V8.6 functionality as the baseline. Published `ISFD-V861-20261206-77506f1` on 6 December 2026 from source `77506f13a7622dc476690ce2391c335b5f6458e7`; all 475 installed files verified. Only artistic ARTQR and Invite Friends refinements: valid chromatic/rounded/connected/silver-lined QR variants with immutable payloads and original fallbacks, plus authorized archive photography, four editorial action cards and compact sharing. Targeted EN/IT desktop/mobile, both themes, QR decoding, share-link/denied-clipboard fallback, retained visitor selections and live resource checks passed. All 227 existing assets unchanged. No private Studio, confidential source disclosure, live payment, ticket issuance or invitation. Stop for final Owner acceptance before V8.6 freeze.
+
+Package `371fc007a4068b24b879564058b1d471b477b946285c852b9f8e0b2441a4b478`; homepage `fd7ff15a086f8994a449fa5242dc643b5a4467f32474df21be251cd982715d79`. Private archive `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-v861-20261206-77506f1/candidate.tar.gz`. Immediate verified accepted V8.6 rollback `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-before-ISFD-V861-20261206-77506f1-iv10t9i0`; archive SHA-256 `a5d32fa66524505daf333b5e66bd942710a2b7bae7648ff975f40da7c8fd74f1`. V8.6 package/Git checkpoint retained; remaining Communication references retained locally for a later Studio update. Available economics recorded. Full report: [V8.6.1 creative polish](docs/releases/V8.6.1_FINAL_CREATIVE_POLISH_RELEASE_REPORT.md).
 
 ## Public V8.6 — Festival Experience & ARTQR prototype published
 
