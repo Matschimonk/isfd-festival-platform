@@ -91,5 +91,5 @@
 @media(max-width:1050px) {.week-activity-cards {grid-template-columns:1fr}.artqr-collection {grid-template-columns:repeat(2,minmax(0,1fr))}.seat-layout {grid-template-columns:1fr}}
 @media(max-width:600px) {.editorial-week summary .eyebrow {font-size:19px}.week-activity-card {grid-template-columns:86px minmax(0,1fr)}.week-activity-info {padding:12px}.week-activity-info h3 {font-size:18px}.week-activity-info p {font-size:13px}.week-activity-photo .v8-review-photo figcaption {font-size:8px}.artqr-collection {grid-template-columns:1fr}.artqr-edition {max-width:420px;width:100%;margin-inline:auto}.artqr-matrix {max-width:300px;margin-inline:auto}.support-culture {grid-template-columns:1fr}.support-culture figure {max-width:360px}.invite-friends ul {grid-template-columns:1fr}.festival-journey a {font-size:12px;padding:8px}.festival-journey {gap:5px}.festival-journey small {display:none}}
 /* Keep the destination title below the preserved sticky festival header. */
-:is(#seats,#ticket-options,#festival-pass,#invite-friends,#support-cinema) {scroll-margin-top:160px}
-@media(max-width:600px) {:is(#seats,#ticket-options,#festival-pass,#invite-friends,#support-cinema) {scroll-margin-top:210px}}
+:is(#seats,#ticket-options,#festival-pass,#invite-friends,#support-cinema,.artqr-edition) {scroll-margin-top:160px}
+@media(max-width:600px) {:is(#seats,#ticket-options,#festival-pass,#invite-friends,#support-cinema,.artqr-edition) {scroll-margin-top:210px}}

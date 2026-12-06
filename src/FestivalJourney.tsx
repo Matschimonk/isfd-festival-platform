@@ -17,6 +17,15 @@ const c = {
   preview:l("Preview · not valid for admission", "Anteprima · non valido per l’ingresso", "Vorschau · nicht zum Einlass gültig"),
 };
 export function JourneyNav({locale,active}:{locale:Locale;active:string}) {
+  useEffect(() => {
+    let mounted = true;
+    // The existing display fonts can change the intro height after native fragment navigation.
+    void document.fonts.ready.then(() => {
+      if (mounted && /^(#seats|#ticket-options|#festival-pass|#invite-friends|#support-cinema|#artqr-(01|07|09))$/.test(location.hash))
+        document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
+    });
+    return () => { mounted = false; };
+  }, []);
   const steps=[['programme',c.programme,link(locale,'programme')],['my-festival',c.my,link(locale,'my-festival')],['seats',c.seats,link(locale,'tickets')+'#seats'],['tickets',c.tickets,link(locale,'tickets')+'#ticket-options'],['artqr',l('ARTQR','ARTQR','ARTQR'),link(locale,'tickets')+'#festival-pass']] as const;
   return <nav className="festival-journey" aria-label={l('Your festival journey','Il percorso del tuo festival','Dein Festivalweg')[locale]}>{steps.map(([id,label,href],i)=><a key={id} href={href} aria-current={active===id?'step':undefined}><small>0{i+1}</small>{label[locale]}<span aria-hidden="true">→</span></a>)}</nav>;
 }
