@@ -1,0 +1,26 @@
+{
+  "status": "exact artistic references; functional scan versions remain separate",
+  "source": "Owner-supplied SVG originals in artifacts/QRCODE REC",
+  "publicFiles": {
+    "assets/artqr-v862/CONNECTED_STORIES.svg": {
+      "bytes": 4246,
+      "sha256": "8a964b77c42eec6ca16b566ea19b1905a898d15f206ea369feabee5b59e0ac20"
+    },
+    "assets/artqr-v862/SCROLL_LESS.svg": {
+      "bytes": 3193,
+      "sha256": "32e3fe2019cd612db933e37c7ac04628694b483343ad301662fd8ea7f56e8291"
+    },
+    "assets/artqr-v862/CINEMA_CULTURE.svg": {
+      "bytes": 3961,
+      "sha256": "1058616ea4b5649a2d661c2de8dcbdb802151bf0d1148b01f10329d99ae38173"
+    },
+    "assets/artqr-v862/DAY_PASS.svg": {
+      "bytes": 3686,
+      "sha256": "d860c288acdea17ac07485430f9f3e33a17cff39f22768324dc0fefde51420e5"
+    },
+    "assets/artqr-v862/REC_MORE.svg": {
+      "bytes": 2854,
+      "sha256": "4371bab84afcc563561397edb0b97145435570b82877a4d69b01fbe36dbcb8f4"
+    }
+  }
+}

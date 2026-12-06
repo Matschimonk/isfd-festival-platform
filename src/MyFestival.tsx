@@ -1,3 +1,4 @@
+import { ticketCategories } from "./TicketSelection";
 import { JourneyNav, InviteFriends } from "./FestivalJourney";
 import { festivalDayDate, festivalDayLabel, festivalDays, festivalLength } from "./festival-dates";
 import { useEffect, useRef, useState } from "react";
@@ -73,6 +74,13 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
   const [venueId, setVenueId] = useState("");
   const [genre, setGenre] = useState<FilmGenre | "">("");
   const [confirmClear, setConfirmClear] = useState(false);
+  useEffect(() => {
+    const requested = new URLSearchParams(location.search).get("ticket");
+    const choice = ticketCategories.find(c => c.id === requested);
+    if (!choice) return;
+    if (choice.kind === "screenings" || choice.kind === "workshops") setCategory(choice.kind);
+    if (choice.kind === "day" && choice.day !== undefined) { setDay(choice.day); setView("day"); }
+  }, []);
   const heading = useRef<HTMLHeadingElement>(null);
   const dayTrack = useRef<HTMLDivElement>(null);
   const source = plannedEvents(data).sort(comparePlannerEvents);

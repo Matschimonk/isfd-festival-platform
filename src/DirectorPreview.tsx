@@ -1,3 +1,4 @@
+import { TicketCategorySelection } from "./TicketSelection";
 import { JourneyNav, SeatExperience, ArtqrPass, InviteFriends, SupportCulture, SavedJourneySelection } from "./FestivalJourney";
 import { FestivalPartners } from "./FestivalPartners";
 import { festivalDayLabel, festivalDays } from "./festival-dates";
@@ -348,32 +349,6 @@ export function NewsletterPreview({ locale }: { locale: Locale }) {
   );
 }
 
-const ticketCategories = [
-  { label: l("Single screening", "Singola proiezione", "Einzelvorführung") },
-  { label: l("Five-day Festival Pass", "Pass festival di cinque giorni", "Festivalpass für fünf Tage") },
-  ...festivalDays.map(({ date }) => ({
-    date,
-    label: l(
-      `${festivalDayLabel(date, "en")} Day Pass`,
-      `Pass giornaliero · ${festivalDayLabel(date, "it")}`,
-      `Tagespass · ${festivalDayLabel(date, "de")}`,
-    ),
-  })),
-  {
-    label: l(
-      "Workshop registration",
-      "Iscrizione ai laboratori",
-      "Workshop-Anmeldung",
-    ),
-  },
-] as {
-  label: ReturnType<typeof l>;
-  date?: string;
-  paymentLink?: `https://buy.stripe.com/${string}`;
-}[];
-
-// The director's preview never enables checkout. Future releases must review this gate.
-const checkoutEnabled: boolean = false;
 export function TicketsPreview({ locale }: { locale: Locale }) {
   const [qr, setQr] = useState<string>();
   const [status, setStatus] = useState<"idle" | "loading" | "error">("idle");
@@ -413,7 +388,8 @@ export function TicketsPreview({ locale }: { locale: Locale }) {
       <section className="v3-chapter-card" id="ticket-options">
         <h2>{l("Tickets · Preview", "Biglietti · Anteprima", "Tickets · Vorschau")[locale]}</h2>
         <p>{l("Ticket sales, prices and admission credentials await production approval. Your saved programme and simulated seats stay on this device.", "Vendite, prezzi e credenziali d’ingresso attendono l’approvazione per la produzione. Il programma salvato e i posti simulati restano su questo dispositivo.", "Ticketverkauf, Preise und Einlassnachweise stehen noch aus. Programm und simulierte Plätze bleiben auf diesem Gerät.")[locale]}</p>
-        <a className="editorial-link" href="#festival-pass">ARTQR Festival Pass →</a>
+        <TicketCategorySelection locale={locale} />
+        <a className="editorial-link" href="#festival-pass">ARTQR →</a>
       </section>
       <ArtqrPass locale={locale} />
       <InviteFriends locale={locale} />
@@ -424,20 +400,6 @@ export function TicketsPreview({ locale }: { locale: Locale }) {
         <p>{l("Try seat selection, booking for friends and demo QR tickets. No real reservations or payments. Demo tickets are not valid for admission.", "Prova la scelta dei posti, la prenotazione per amici e i biglietti QR demo. Nessuna prenotazione o pagamento reale. I biglietti demo non sono validi per l’ingresso.", "Sitzplätze auswählen, für Freunde buchen und Demo-QR-Tickets ausprobieren. Keine echten Reservierungen oder Zahlungen. Demo-Tickets berechtigen nicht zum Einlass.")[locale]}</p>
         <a className="v3-cta" href="/assets/seats-v02/ISFD_SEATS_AND_BOOKINGS_V02.html" target="_blank" rel="noopener noreferrer">{l("Open booking simulation", "Apri la simulazione", "Buchungssimulation öffnen")[locale]}</a>
       </details>
-      <div className="editorial-grid v3-formats">
-        {ticketCategories.map((category) => (
-          <article className="v3-chapter-card" key={category.label.en}>
-            <h2>{category.label[locale]}</h2>
-            {checkoutEnabled && category.paymentLink ? (
-              <a className="v3-cta" href={category.paymentLink}>
-                {ui.ticket[locale]}
-              </a>
-            ) : (
-              <p>{category.date ? festivalDayLabel(category.date, locale, "full") : ui.dates[locale]}</p>
-            )}
-          </article>
-        ))}
-      </div>
       <section className="v3-chapter-card">
         <h2>{l("Saturday Afterparty", "Afterparty del sabato", "Afterparty am Samstag")[locale]}</h2>
         <p>{afterpartyAccess[locale]}</p>
