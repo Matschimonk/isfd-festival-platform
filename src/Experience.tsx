@@ -1,3 +1,4 @@
+import { ProgrammeActivityCards } from "./FestivalJourney";
 import { EditorialHeadline } from "./EditorialRec";
 import { FestivalLife } from "./FestivalEditorial";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
@@ -91,13 +92,9 @@ export function WeekOverview({ data, locale }: Props) {
             </summary>
             <div className="week-story">
               <p>{line[locale]}</p>
-                {events.some((event) => event.day === i) && <ul className="v8-week-entries">
-                  {events.filter((event) => event.day === i).slice(0, 2).map((event) =>
-                    <li key={event.id}>{event.title[locale]}</li>
-                  )}
-                </ul>}
+                <ProgrammeActivityCards events={events.filter(event => event.day === i)} locale={locale} />
               <EditorialLink href={link(locale, "programme") + "#day-" + i}>
-                {x.exploreDay[locale]}
+                {l("Explore Programme / Build your festival", "Esplora il Programma / Crea il tuo festival", "Programm entdecken / Festival planen")[locale]}
               </EditorialLink>
             </div>
           </details>
@@ -687,7 +684,7 @@ export function HomeActivities({ locale }: { locale: Locale }) {
     },
   ];
   return (
-    <EditorialSection id="beyond-cinema" title={l("Beyond Cinema", "Oltre il cinema", "Jenseits des Kinos")[locale]}>
+    <EditorialSection id="beyond-cinema" title={l("Festival Experience", "Esperienza festival", "Festival erleben")[locale]}>
       <div className="editorial-grid home-features">
         {cards.map(({ title, href, Icon, proposed }) => (
           <a className="feature-card" href={href} key={href}>
@@ -710,7 +707,7 @@ export function HomeFestivalFootage({ locale }: { locale: Locale }) {
   return <section className="archive-promo v8-festival-footage" id="beyond-the-screen">
     {cinematicReview ? <DocumentaryExcerpt clip="discussion" locale={locale} /> : <ArchiveTrailer locale={locale} />}
     <div>
-      <EditorialHeadline>{l("Beyond the Screen", "Oltre lo schermo", "Jenseits der Leinwand")[locale]}</EditorialHeadline>
+      <h3>{l("Conversations from 2026", "Conversazioni dal 2026", "Gespräche aus 2026")[locale]}</h3>
       <p className="archive-display-intro">{x.archiveIntro[locale]}</p>
       <EditorialLink href={link(locale, "archive")}>{x.archiveMedia[locale]}</EditorialLink>
     </div>

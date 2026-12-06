@@ -23,6 +23,7 @@ import "./mobile-experience.css";
 import "./website-identity.css";
 import "./editorial-polish.css";
 import "./editorial-rec.css";
+import "./festival-journey.css";
 import { releaseV61, v6Development } from "./release-mode";
 import { installVideoPlayback } from "./video-playback";
 import { installDiscoveryScroll } from "./discovery-scroll";
@@ -47,6 +48,12 @@ async function start() {
     ? legacyRoute(params, savedLocale())
     : (pathRoute(location.pathname) ?? { locale: savedLocale(), route: null });
   const { locale, route } = requested;
+  // Original verified collectible codes keep their immutable public payloads.
+  const artqr = /^#artqr=(01|07|09)$/.exec(location.hash);
+  if (artqr && route?.page !== "tickets") {
+    location.replace(link(locale, "tickets") + "#artqr-" + artqr[1]);
+    return;
+  }
   const data = await repository.getFestival();
   const { missing } = resolvePage(data, route);
   if (

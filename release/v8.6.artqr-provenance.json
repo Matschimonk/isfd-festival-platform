@@ -1,0 +1,34 @@
+{
+  "status": "public prototype; Owner acceptance pending",
+  "source": "ISFD_V86_WEBSITE_ARTQR_HANDOVER.zip",
+  "primaryCreativeReferences": [
+    "ISFD_COMMUNICATION_CAPSULE_V01_R1.html",
+    "ISFD_ARTQR_COLLECTION_V02.html"
+  ],
+  "publicFiles": {
+    "assets/artqr-v86/ARTQR_09.svg": {
+      "bytes": 83430,
+      "sha256": "f49591efd4aece7b331dfc9772df95fb7a397ea592743e4c8287093f6526938e"
+    },
+    "assets/artqr-v86/support-concept.svg": {
+      "bytes": 3941,
+      "sha256": "a66f28d1e2fd5c820c685d6e8d8971b2746ec9726604e276e0071a4292ba2adf"
+    },
+    "assets/artqr-v86/manifest.json": {
+      "bytes": 3694,
+      "sha256": "208eb474c55213088906185512f9467dc4272543391dc8755fec5b9260586df8"
+    },
+    "assets/artqr-v86/ARTQR_11.svg": {
+      "bytes": 35200,
+      "sha256": "560188d6d21ac526623bfb5aeded31965d02bdb5df22602261fd08c4374b09a3"
+    },
+    "assets/artqr-v86/ARTQR_07.svg": {
+      "bytes": 40733,
+      "sha256": "5f00bcd635b77aab415ac61f084cf9680257e8067fd74caf3731ae00a33253d0"
+    },
+    "assets/artqr-v86/ARTQR_01.svg": {
+      "bytes": 76039,
+      "sha256": "2143f5b3b1a04cb76bdfef685517f4ac53a392b935bdaea93ea5ce8ccc87df03"
+    }
+  }
+}

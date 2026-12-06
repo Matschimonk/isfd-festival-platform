@@ -1,0 +1,149 @@
+{
+  "version": "8.6-prototype",
+  "provenance": "ISFD_V86_WEBSITE_ARTQR_HANDOVER.zip / verified-prototypes",
+  "admission": false,
+  "editions": [
+    {
+      "id": "01",
+      "name": "REC MORE",
+      "family": "Statement",
+      "style": "network",
+      "palette": [
+        "#bd0017",
+        "#852477",
+        "#3245ac"
+      ],
+      "center": "phrase",
+      "statement": [
+        "REC",
+        "MORE"
+      ],
+      "purpose": "Trailer discovery",
+      "payload": "https://italyshortfilmdays2027.rawdrivers.org/#artqr=01",
+      "mask": 0,
+      "checks": {
+        "720_native": {
+          "zbar": true,
+          "opencv": true
+        },
+        "320_native": {
+          "zbar": true,
+          "opencv": true
+        },
+        "220_native": {
+          "zbar": true,
+          "opencv": true
+        }
+      },
+      "score": 6,
+      "production_status": "prototype only",
+      "asset_sha256": "2143f5b3b1a04cb76bdfef685517f4ac53a392b935bdaea93ea5ce8ccc87df03",
+      "asset": "/assets/artqr-v86/ARTQR_01.svg"
+    },
+    {
+      "id": "07",
+      "name": "Connected Stories / Lagoon",
+      "family": "Identity",
+      "style": "horizontal",
+      "palette": [
+        "#007f75",
+        "#276da1",
+        "#5342b1"
+      ],
+      "center": "logo",
+      "statement": [],
+      "purpose": "Festival discovery",
+      "payload": "https://italyshortfilmdays2027.rawdrivers.org/#artqr=07",
+      "mask": 0,
+      "checks": {
+        "720_native": {
+          "zbar": true,
+          "opencv": true
+        },
+        "320_native": {
+          "zbar": true,
+          "opencv": true
+        },
+        "220_native": {
+          "zbar": true,
+          "opencv": true
+        }
+      },
+      "score": 6,
+      "production_status": "prototype only",
+      "asset_sha256": "5f00bcd635b77aab415ac61f084cf9680257e8067fd74caf3731ae00a33253d0",
+      "asset": "/assets/artqr-v86/ARTQR_07.svg"
+    },
+    {
+      "id": "09",
+      "name": "Silver Lining",
+      "family": "Limited edition",
+      "style": "network",
+      "palette": [
+        "#24272d",
+        "#59616d",
+        "#30323a"
+      ],
+      "center": "logo",
+      "statement": [],
+      "purpose": "Numbered day pass concept",
+      "payload": "https://italyshortfilmdays2027.rawdrivers.org/#artqr=09",
+      "mask": 0,
+      "checks": {
+        "720_native": {
+          "zbar": true,
+          "opencv": true
+        },
+        "320_native": {
+          "zbar": true,
+          "opencv": true
+        },
+        "220_native": {
+          "zbar": true,
+          "opencv": true
+        }
+      },
+      "score": 6,
+      "production_status": "prototype only",
+      "asset_sha256": "f49591efd4aece7b331dfc9772df95fb7a397ea592743e4c8287093f6526938e",
+      "asset": "/assets/artqr-v86/ARTQR_09.svg"
+    },
+    {
+      "id": "11",
+      "name": "SEED / 001",
+      "family": "Offline seed",
+      "style": "vertical",
+      "palette": [
+        "#a04717",
+        "#9a326d",
+        "#5540a5"
+      ],
+      "center": "phrase",
+      "statement": [
+        "SEED",
+        "001"
+      ],
+      "purpose": "Literal offline statement",
+      "payload": "ISFD SEED 001 | Independent cinema culture. REC MORE.",
+      "mask": 0,
+      "checks": {
+        "720_native": {
+          "zbar": true,
+          "opencv": true
+        },
+        "320_native": {
+          "zbar": true,
+          "opencv": true
+        },
+        "220_native": {
+          "zbar": true,
+          "opencv": true
+        }
+      },
+      "score": 6,
+      "production_status": "prototype only",
+      "asset_sha256": "560188d6d21ac526623bfb5aeded31965d02bdb5df22602261fd08c4374b09a3",
+      "asset": "/assets/artqr-v86/ARTQR_11.svg"
+    }
+  ]
+}

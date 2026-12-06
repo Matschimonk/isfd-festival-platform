@@ -1,6 +1,7 @@
+import { JourneyNav, InviteFriends } from "./FestivalJourney";
 import { festivalDayDate, festivalDayLabel, festivalDays, festivalLength } from "./festival-dates";
 import { useEffect, useRef, useState } from "react";
-import { Bookmark, CalendarDays, Check, List, Minus, Moon, Sun } from "lucide-react";
+import { CalendarDays, List, Moon, Sun } from "lucide-react";
 import { categories, isConfirmedEvent, l, plannedEvents, visible, type Category, type FilmGenre, type Festival, type Locale } from "./content";
 import { SaveEvent, updateSavedEvents, useSavedEvents } from "./planner-saved";
 import { selectionId, toggleWeekday, weekdaySelection } from "./planner-selection";
@@ -42,7 +43,7 @@ const copy = {
   view: l("Planner view", "Vista del planner", "Planeransicht"),
   saved: l("Saved events", "Eventi salvati", "Gespeicherte Termine"),
   empty: l("Your festival starts here.", "Il tuo festival inizia qui.", "Dein Festival beginnt hier."),
-  emptyBody: l("Save events using the bookmarks in Programme to build your personal festival selection.", "Salva gli eventi con i segnalibri nel Programma per creare la tua selezione personale.", "Merke dir Termine im Programm, um deine persönliche Festivalauswahl zusammenzustellen."),
+  emptyBody: l("Save events with the REC controls in Programme to build your festival selection.", "Salva gli eventi con i controlli REC nel Programma per creare la tua selezione personale.", "Speichere mit REC im Programm deine Festivalauswahl."),
   explore: l("Explore Programme", "Esplora il Programma", "Programm entdecken"),
   noDay: l("No saved events.", "Nessun evento salvato.", "Keine gespeicherten Termine."),
   unscheduled: l("To be scheduled", "Da programmare", "Noch einzuplanen"),
@@ -56,7 +57,7 @@ const copy = {
 };
 
 export function MyFestival(props: { data: Festival; locale: Locale }) {
-  return <SharedProgramme {...props} initialSavedOnly />;
+  return <><SharedProgramme {...props} initialSavedOnly /><InviteFriends locale={props.locale} /></>;
 }
 
 export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
@@ -123,6 +124,7 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
   const visibleCount = matches.filter(event => view !== "day" || plannerDay(event) === day).length;
   function explore(index: number) { setSavedOnly(false); changeView("day", index); }
   return <section id="planner" className="my-festival unified-programme planner" aria-labelledby="my-festival-heading">
+    <JourneyNav locale={locale} active={savedOnly ? "my-festival" : "programme"} />
     <div className="my-festival-heading">
       <div><h2 id="my-festival-heading" ref={heading} tabIndex={-1}>{copy.title[locale]}</h2>
         <p role="status" aria-live="polite">{copy.saved[locale]} · {selected.length}</p></div>
@@ -184,7 +186,7 @@ export function SharedProgramme({ data, locale, initialSavedOnly = false }: {
               <div><span>{state.count}/{allDay.length}</span><button type="button" role="checkbox" aria-checked={state.checked} disabled={!allDay.length}
                 aria-label={(dayLabel) + " · " + copy.bulk[locale]}
                 onClick={() => updateSavedEvents(current => toggleWeekday(allDay, current))}>
-                {state.checked === "mixed" ? <Minus size={15} aria-hidden="true" /> : state.checked ? <Check size={15} aria-hidden="true" /> : <Bookmark size={15} aria-hidden="true" />}
+                <span className="save-rec-led" data-on={state.checked !== false} data-mixed={state.checked === "mixed"} aria-hidden="true"><i /></span>
               </button></div>
             </div>
             {!entries.length && <div className="my-festival-no-events"><p>{(savedOnly ? copy.noDay : copy.noMatch)[locale]}</p>

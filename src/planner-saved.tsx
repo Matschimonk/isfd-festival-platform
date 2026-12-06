@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import { Bookmark } from "lucide-react";
+
 import { l, type FestivalEvent, type Locale } from "./content";
 const copy = {
   myFestival: l("My Festival", "Il mio festival", "Mein Festival"),
@@ -84,11 +84,7 @@ export function SaveEvent({
         if (removed) afterRemove?.();
       }}
     >
-      <Bookmark
-        size={17}
-        aria-hidden="true"
-        fill={saved ? "currentColor" : "none"}
-      />
+      <span className="save-rec-led" aria-hidden="true"><i /></span>
       {showText && copy.myFestival[locale]}
     </button>
   );

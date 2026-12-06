@@ -1,3 +1,4 @@
+import { JourneyNav, SeatExperience, ArtqrPass, InviteFriends, SupportCulture, SavedJourneySelection } from "./FestivalJourney";
 import { FestivalPartners } from "./FestivalPartners";
 import { festivalDayLabel, festivalDays } from "./festival-dates";
 import { ReviewPhoto, photoReviewEnabled } from "./ReviewPhoto";
@@ -406,11 +407,23 @@ export function TicketsPreview({ locale }: { locale: Locale }) {
           <p className="eyebrow">{l("2026 festival audience", "Pubblico del festival 2026", "Festivalpublikum 2026")[locale]}</p>
         </div>}
       </div>
-      <section className="v3-chapter-card" id="booking-preview">
+      <JourneyNav locale={locale} active="tickets" />
+      <SavedJourneySelection locale={locale} />
+      <SeatExperience locale={locale} />
+      <section className="v3-chapter-card" id="ticket-options">
+        <h2>{l("Tickets · Preview", "Biglietti · Anteprima", "Tickets · Vorschau")[locale]}</h2>
+        <p>{l("Ticket sales, prices and admission credentials await production approval. Your saved programme and simulated seats stay on this device.", "Vendite, prezzi e credenziali d’ingresso attendono l’approvazione per la produzione. Il programma salvato e i posti simulati restano su questo dispositivo.", "Ticketverkauf, Preise und Einlassnachweise stehen noch aus. Programm und simulierte Plätze bleiben auf diesem Gerät.")[locale]}</p>
+        <a className="editorial-link" href="#festival-pass">ARTQR Festival Pass →</a>
+      </section>
+      <ArtqrPass locale={locale} />
+      <InviteFriends locale={locale} />
+      <SupportCulture locale={locale} />
+      <details className="v3-chapter-card" id="booking-preview">
+        <summary>{l("Original seat study · English", "Studio originale dei posti · Inglese", "Originale Sitzplatzstudie · Englisch")[locale]}</summary>
         <h2>{l("Seats & Bookings · Simulation", "Posti e prenotazioni · Simulazione", "Sitzplätze & Buchungen · Simulation")[locale]}</h2>
         <p>{l("Try seat selection, booking for friends and demo QR tickets. No real reservations or payments. Demo tickets are not valid for admission.", "Prova la scelta dei posti, la prenotazione per amici e i biglietti QR demo. Nessuna prenotazione o pagamento reale. I biglietti demo non sono validi per l’ingresso.", "Sitzplätze auswählen, für Freunde buchen und Demo-QR-Tickets ausprobieren. Keine echten Reservierungen oder Zahlungen. Demo-Tickets berechtigen nicht zum Einlass.")[locale]}</p>
         <a className="v3-cta" href="/assets/seats-v02/ISFD_SEATS_AND_BOOKINGS_V02.html" target="_blank" rel="noopener noreferrer">{l("Open booking simulation", "Apri la simulazione", "Buchungssimulation öffnen")[locale]}</a>
-      </section>
+      </details>
       <div className="editorial-grid v3-formats">
         {ticketCategories.map((category) => (
           <article className="v3-chapter-card" key={category.label.en}>
