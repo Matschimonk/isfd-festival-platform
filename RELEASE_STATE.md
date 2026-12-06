@@ -4,15 +4,21 @@
 |---|---|
 | Repository | [Matschimonk/isfd-festival-platform](https://github.com/Matschimonk/isfd-festival-platform) |
 | Live target | [Festival development website](https://italyshortfilmdays2027.rawdrivers.org/) |
-| Production version | V8.6.1 |
+| Production version | V8.6.2 |
 | Deployed | 6 December 2026 |
-| Source commit | `77506f13a7622dc476690ce2391c335b5f6458e7` on `main` |
-| Release identifier | `ISFD-V861-20261206-77506f1` |
-| Deployment package SHA-256 | `371fc007a4068b24b879564058b1d471b477b946285c852b9f8e0b2441a4b478` |
-| Live homepage SHA-256 | `fd7ff15a086f8994a449fa5242dc643b5a4467f32474df21be251cd982715d79` |
-| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v861-polish`. |
-| Manifest and package | `work/releases/ISFD-V861-20261206-77506f1/`; Hostinger `.isfd-v861-20261206-77506f1/`. |
+| Source commit | `35fc60f7c54da4171d09a98e4803c04ae3870e6d` on `main` |
+| Release identifier | `ISFD-V862-20261206-35fc60f` |
+| Deployment package SHA-256 | `683bde29085d49d93eb60d57ca742bf9b64a7ef8ce66f94cf4e0c15c2ef36fa2` |
+| Live homepage SHA-256 | `abaa916e99d42442bafa328e408f5a1a6c3ca34ec4a816419726b334d9628d16` |
+| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v862-refinement`. |
+| Manifest and package | `work/releases/ISFD-V862-20261206-35fc60f/`; Hostinger `.isfd-v862-20261206-35fc60f/`. |
 
+
+## Public V8.6.2 — ARTQR, Support and existing ticket selection published
+
+Published `ISFD-V862-20261206-35fc60f` on 6 December 2026 from source `35fc60f7c54da4171d09a98e4803c04ae3870e6d`; all 480 installed files verified. Exact supplied square ARTQR artworks presented directly with discreet selection/download and separate validated scan/fallback versions; ARTQR headline and updated visible statements. Support hierarchy and three Silver Glass cards refined. Additional Owner instruction implemented all eight existing ticket categories, including five Day Passes, as persistent REC/Stop Square whole-card selections guiding the existing programme/My Festival/seat simulation. Existing booking study and availability logic retained; conditions remain provisional. Accepted Invite Friends component/styles unchanged. Targeted EN/IT desktop/mobile, artwork/scan, category journey, preferences and live checks passed; all 233 previous assets unchanged. No Studio, payment, reservation, issuance or invitation changes. Final Owner acceptance pending.
+
+Package `683bde29085d49d93eb60d57ca742bf9b64a7ef8ce66f94cf4e0c15c2ef36fa2`; homepage `abaa916e99d42442bafa328e408f5a1a6c3ca34ec4a816419726b334d9628d16`. Private archive `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-v862-20261206-35fc60f/candidate.tar.gz`. Immediate verified V8.6.1 rollback `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-before-ISFD-V862-20261206-35fc60f-71yz13gk`; archive SHA-256 `f7fa38d677ec084690468b666c4d4699ee0f86193b4523736643e2f9aaa139ca`. Prior package/Git checkpoint retained; incremental economics recorded. Full report: [V8.6.2 final refinement](docs/releases/V8.6.2_FINAL_REFINEMENT_RELEASE_REPORT.md). Remaining production booking stages: [checkpoint](docs/backlog/V8.6.2_SEATS_BOOKINGS_CHECKPOINT.md).
 
 ## Public V8.6.1 — Final Creative Polish published
 
