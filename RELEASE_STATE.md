@@ -4,15 +4,21 @@
 |---|---|
 | Repository | [Matschimonk/isfd-festival-platform](https://github.com/Matschimonk/isfd-festival-platform) |
 | Live target | [Festival development website](https://italyshortfilmdays2027.rawdrivers.org/) |
-| Production version | V8.5.0 |
+| Production version | V8.6.0 |
 | Deployed | 6 December 2026 |
-| Source commit | `c6a5d4f152dd342bdef91b69754a5d4e57aee290` on `main` |
-| Release identifier | `ISFD-V85-REC-20261206-c6a5d4f` |
-| Deployment package SHA-256 | `2242cbe9d36a04ed2fe3c5172f3aea7821878d2a63b31d291d523dc2951e0e63` |
-| Live homepage SHA-256 | `21b617aee7e7fdc08d2c468dcbd9d60278748070df33ddf4db76c45c44de66e6` |
-| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v85-rec-switch`. |
-| Manifest and package | `work/releases/ISFD-V85-REC-20261206-c6a5d4f/`; Hostinger `.isfd-v85-rec-20261206-c6a5d4f/`. |
+| Source commit | `caa75dce9ef461c467baceb2ca897eba05b289ba` on `main` |
+| Release identifier | `ISFD-V86-20261206-caa75dc` |
+| Deployment package SHA-256 | `c685d57759d02f11e1d6311cca3b7b2ffdc7f64c0faa96a903be45a9e3b14e86` |
+| Live homepage SHA-256 | `7832b5ffede6774e88766ba5f816fa1a22cd2eaa5a74a3d3f41570201b05f66f` |
+| Source directory | Canonical GitHub main; local release checkout `work/releases/isfd-v86-experience`. |
+| Manifest and package | `work/releases/ISFD-V86-20261206-caa75dc/`; Hostinger `.isfd-v86-20261206-caa75dc/`. |
 
+
+## Public V8.6 — Festival Experience & ARTQR prototype published
+
+Published `ISFD-V86-20261206-caa75dc` on 6 December 2026 from source `caa75dce9ef461c467baceb2ca897eba05b289ba`; all 469 installed files verified. Builds on the final V8.5 REC editorial switch. Festival Experience umbrella, transparent larger programme dates, native expanded activity cards, shared REC save treatment and persistent Programme → My Festival → Seats → Tickets → ARTQR journey installed. Four original V02 collectible artworks, independent edition choice/draw, Invite Friends preview and separate coming-soon support option added in EN/IT. Existing identities/network/theme/header/media and frozen Studio preserved. No payment, referral entitlement, ticket issuance, admission validation or invitation activated. Final Owner acceptance pending.
+
+Package `c685d57759d02f11e1d6311cca3b7b2ffdc7f64c0faa96a903be45a9e3b14e86`; homepage `7832b5ffede6774e88766ba5f816fa1a22cd2eaa5a74a3d3f41570201b05f66f`. Private archive `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-v86-20261206-caa75dc/candidate.tar.gz`. Immediate verified V8.5 rollback `/home/u477399898/domains/italyshortfilmdays2027.rawdrivers.org/.isfd-before-ISFD-V86-20261206-caa75dc-_xgd4qld`; archive SHA-256 `c79b927f53a3db63c0bdc2e39afe21b436e91e5fb8208394a736bfd09a52857e`. Existing V8.5 package/Git checkpoint retained. Complete ARTQR source preservation, generic experimental skill, research/reuse indexes and available economics recorded in local HQ. Full validation, decoder limitations, recovery and economics: [V8.6 release report](docs/releases/V8.6_FESTIVAL_EXPERIENCE_ARTQR_RELEASE_REPORT.md).
 
 ## Public V8.5 — Final REC Editorial Switch published, freeze pending Owner acceptance
 
