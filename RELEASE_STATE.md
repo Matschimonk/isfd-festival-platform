@@ -14,6 +14,10 @@
 | Manifest and package | `work/releases/ISFD-V862-20261206-35fc60f/`; Hostinger `.isfd-v862-20261206-35fc60f/`. |
 
 
+## Public V8.6.2 — Owner accepted and frozen
+
+6 December 2026: Owner accepted `ISFD-V862-20261206-35fc60f` and instructed public website freeze. Production source/package, Git checkpoint, validation, V8.6.1 rollback and economics retained unchanged. No public rebuild/deployment. [Freeze record](docs/releases/V8.6.2_FREEZE.md). Further work is the separately authorized protected Studio consolidation.
+
 ## Public V8.6.2 — ARTQR, Support and existing ticket selection published
 
 Published `ISFD-V862-20261206-35fc60f` on 6 December 2026 from source `35fc60f7c54da4171d09a98e4803c04ae3870e6d`; all 480 installed files verified. Exact supplied square ARTQR artworks presented directly with discreet selection/download and separate validated scan/fallback versions; ARTQR headline and updated visible statements. Support hierarchy and three Silver Glass cards refined. Additional Owner instruction implemented all eight existing ticket categories, including five Day Passes, as persistent REC/Stop Square whole-card selections guiding the existing programme/My Festival/seat simulation. Existing booking study and availability logic retained; conditions remain provisional. Accepted Invite Friends component/styles unchanged. Targeted EN/IT desktop/mobile, artwork/scan, category journey, preferences and live checks passed; all 233 previous assets unchanged. No Studio, payment, reservation, issuance or invitation changes. Final Owner acceptance pending.
