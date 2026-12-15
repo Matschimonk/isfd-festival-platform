@@ -186,3 +186,8 @@ Published `ISFD-STUDIO-20261205-V067-R10-ARTIFACTS-R1` at `2026-12-05T18:45:06.8
 Owner explicitly accepted `ISFD-STUDIO-20261205-V067-R10-ARTIFACTS-R1` as the stable baseline on 5 December 2026. All 840 installed files retained; no redeployment. Content-addressed Git checkpoint/tag: `isfd-studio-v0.6.7-accepted-20261205`. Final handover: `STUDIO_V067_FINAL_HANDOVER.md`; acceptance and complete file manifest: `work/partnership-studio/v067-accepted/`. Existing recovery lineage remains intact. Public V8.4 unchanged, V8.5 requires separate approval. Seats & Bookings remains simulation only. No invitations.
 
 Freeze Git commit: `2ec25c173d173359cde6f99c951ddc7409ccb3b2`; annotated local tag `isfd-studio-v0.6.7-accepted-20261205`; isolated branch `codex/studio-v067-accepted-freeze`. Three safe documentation/manifest files only; no push, checkout, staging of unrelated changes or production writes. Exact Git evidence: `work/partnership-studio/v067-accepted/GIT_CHECKPOINT.json`.
+
+
+## 15 December 2026 — Creative Studio M03-R3 deployed
+
+Protected release `ISFD-STUDIO-20261215-M03-R3-D1` activated at 11:49:52 CET; 1458 files verified. Manifest `3a319522545ae178fe389b688839872cd4d9a05e49fdc76c37b651ae5d22a5cf`. Public Website R11 unchanged. Real account registry, native state and revision history preserved. V17.2 active; V18.1 DRAFT. Owner live browser and Collaborator server permission checks passed; separate live Collaborator browser session not observed. D1 corrects a protected R11 mirror pathname issue after verified R5 rollback. Consumption UNKNOWN. See [production record](docs/releases/M03_R3_PRODUCTION_RELEASE.md). Full private report and rollback evidence: `work/creative-studio-evolution/m03/production-release/RELEASE_REPORT_IT.md`.
